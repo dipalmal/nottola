@@ -462,6 +462,17 @@ main {
 .feedback-stars.best { color: var(--green-deep); }
 .feedback-stars.good { color: #a86b00; }
 .feedback-text { margin: 0; font-size: 1.04rem; line-height: 1.55; color: #24403a; font-weight: 600; }
+.feedback-why {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #fffdf5;
+  border: 2px dashed #e6cf94;
+  border-radius: 14px;
+}
+.feedback-why[hidden] { display: none; }
+.why-label { margin: 0 0 2px; font-size: .78rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #a86b00; }
+.why-q { margin: 0 0 2px; font-weight: 900; color: #37356b; line-height: 1.4; }
+.why-a { margin: 0; color: #37356b; line-height: 1.5; }
 #nextBtn { margin-left: auto; display: flex; }
 
 /* ---------- schermata finale ---------- */
@@ -535,6 +546,11 @@ main {
   cursor: pointer;
 }
 .modal-close:hover { background: #f3dfb4; }
+.about-whys-title { margin: 16px 0 8px; font-size: 1.05rem; font-weight: 900; color: var(--ink); }
+.about-whys { display: grid; gap: 8px; margin-bottom: 14px; }
+.about-why { background: #fff7e4; border: 2px dashed #e6cf94; border-radius: 14px; padding: 10px 12px; }
+.modal-box .about-why p { margin: 0; }
+.modal-box .about-why .why-q { margin: 0 0 2px; font-weight: 900; }
 .about-tips { margin: 6px 0 14px; padding-left: 20px; color: #37356b; line-height: 1.55; }
 .about-tips li { margin-bottom: 6px; }
 .about-credit { font-size: .88rem; color: var(--ink-soft); border-top: 2px dashed #e6d6b4; padding-top: 12px; }
