@@ -1,0 +1,19 @@
+{
+  "name": "Gufo Perché — Filosofia per bambini",
+  "short_name": "Gufo Perché",
+  "description": "Gioco educativo di filosofia ed etica per i bambini della scuola primaria: dilemmi, grandi domande e pensiero critico. Funziona senza internet.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#2b2a5e",
+  "theme_color": "#2b2a5e",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
