@@ -174,7 +174,16 @@
 
   function renderAbout() {
     var a = content.about;
-    var html = '<p>' + escapeHtml(a.p1) + '</p><p>' + escapeHtml(a.p2) + '</p><p>' + escapeHtml(a.p3) + '</p>';
+    var html = '<p>' + escapeHtml(a.p1) + '</p><p>' + escapeHtml(a.p2) + '</p>';
+    if (a.whys && a.whys.length) {
+      html += '<h3 class="about-whys-title">' + escapeHtml(a.whysTitle || "") + '</h3><div class="about-whys">';
+      a.whys.forEach(function (w) {
+        html += '<div class="about-why"><p class="why-q">' + escapeHtml(w.q) + '</p>' +
+          '<p class="why-a">' + escapeHtml(w.a) + '</p></div>';
+      });
+      html += '</div>';
+    }
+    html += '<p>' + escapeHtml(a.p3) + '</p>';
     html += '<ul class="about-tips">';
     a.tips.forEach(function (tip) { html += '<li>' + escapeHtml(tip) + '</li>'; });
     html += '</ul><p class="about-credit">' + escapeHtml(a.credit) + '</p>';
@@ -268,7 +277,7 @@
         b.textContent = "🔒";
         b.setAttribute("aria-label", c.title + " (bloccata)");
       } else {
-        b.textContent = isDone
+        b.textContent = isDone && state.choices[c.id] !== undefined
           ? (list[i].options[state.choices[c.id]].stars === 2 ? "★" : "✓")
           : String(i + 1);
         b.setAttribute("aria-label", c.title);
@@ -348,6 +357,14 @@
     $("feedbackStars").textContent = (opt.stars === 2 ? t("bestChoice") : t("goodChoice")) + " " + starRow;
     $("feedbackStars").className = "feedback-stars " + (opt.stars === 2 ? "best" : "good");
     $("feedbackText").textContent = opt.feedback;
+    var whyBox = $("feedbackWhy");
+    if (c.why && whyBox) {
+      $("feedbackWhyQ").textContent = c.why.q;
+      $("feedbackWhyA").textContent = c.why.a;
+      whyBox.hidden = false;
+    } else if (whyBox) {
+      whyBox.hidden = true;
+    }
     if (animate) {
       fb.classList.remove("pop");
       void fb.offsetWidth;
