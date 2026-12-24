@@ -8,7 +8,7 @@ Il nome nasce da **Atena**, dea greca della sapienza, e dalla **civetta di Miner
 ## Come si gioca
 
 Il bambino percorre un sentiero di 10 tappe: amicizia, verità, giustizia, regole, coraggio, diversità, natura, promesse, conoscenza, felicità.
-A ogni tappa legge un piccolo dilemma, sceglie tra tre possibilità e riceve una spiegazione che apre una nuova domanda. Non esistono risposte da imparare a memoria: si guadagnano stelle (1 o 2) per ogni riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta dati.
+A ogni tappa legge un piccolo dilemma, sceglie tra tre possibilità e riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole semplici. Nella sezione «Per genitori e insegnanti» ci sono tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano stelle (1 o 2) per ogni riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta dati.
 
 ## Struttura del progetto
 
@@ -30,7 +30,7 @@ Non ci sono dipendenze né passaggi di build: è un sito statico puro.
 
 1. Copia `js/content.it.js` in `js/content.xx.js` e traduci testi e dilemmi.
 2. Aggiungi `"xx"` in `window.GUFO_LANGS` dentro `js/content.js`.
-3. Aggiungi lo script in `index.html`, il pulsante in `#langSwitch`, il file in `APP_SHELL` dentro `sw.js`.
+3. Aggiungi lo script in `index.html`, il pulsante in `#langSwitch`, il file in `APP_SHELL` dentro `sw.js` e la voce `"xx"` in `js/app.js` (`detectLang` usa i primi due caratteri della lingua del browser).
 4. Aumenta `VERSION` in `sw.js`.
 
 ## Pubblicare online (hosting gratuito)
