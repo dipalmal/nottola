@@ -613,6 +613,15 @@ main {
 .modal-box .about-why .why-q { margin: 0 0 2px; font-weight: 900; }
 .about-tips { margin: 6px 0 14px; padding-left: 20px; color: #37356b; line-height: 1.55; }
 .about-tips li { margin-bottom: 6px; }
+.about-license {
+  font-size: .92rem;
+  color: #37356b;
+  background: #fff7e4;
+  border: 2px dashed #e6cf94;
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+.modal-box .about-license { margin: 0 0 14px; }
 .about-credit { font-size: .88rem; color: var(--ink-soft); border-top: 2px dashed #e6d6b4; padding-top: 12px; }
 
 /* Link ai filosofi su Wikipedia */

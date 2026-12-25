@@ -54,6 +54,8 @@ window.GUFO_I18N.it = {
       "Non esiste una risposta sbagliata: ogni scelta riceve una spiegazione.",
       "Riprendete i dilemmi a scuola o a cena per allenare il confronto."
     ],
+    license: "Gufo Perché è un progetto educativo gratuito e senza scopo di lucro. I contenuti e le immagini sono con licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 (CC BY-NC-SA 4.0); il codice con licenza MIT.",
+    licenseLink: "Leggi la licenza completa",
     credit: "Il nome nasce da Atena, dea greca della sapienza, e dalla civetta di Minerva di Hegel, simbolo del pensiero che spicca il volo. Ispirato alla Philosophy for Children di Matthew Lipman."
   },
   ranks: [
