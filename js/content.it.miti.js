@@ -1,9 +1,9 @@
-/* Gufo Perché — italiano, sezione «I miti della filosofia»: 10 miti antichi da leggere e commentare. */
+/* Gufo Perché — italiano, sezione «I miti della filosofia»: 12 miti antichi da leggere e commentare. */
 (function () {
   var L = window.GUFO_I18N.it;
   L.miti = {
     title: "I miti della filosofia",
-    lead: "Dieci storie antiche per imparare a pensare: leggile con calma, poi fermati sulla domanda.",
+    lead: "Dodici storie antiche per imparare a pensare: leggile con calma, poi fermati sulla domanda.",
     legend: "Ogni mito ha un racconto, l’idea in una riga, «Il perché del gufo» e una domanda aperta da farsi a voce alta, a casa o in classe. Non ci sono risposte giuste o sbagliate: conta quello che pensate insieme.",
     ideaLabel: "L’idea",
     questionLabel: "Domanda per pensare",
@@ -92,6 +92,22 @@
         idea: "Dire la verità non basta: serve qualcuno disposto ad ascoltare.",
         why: { q: "Perché essere creduti è difficile quanto dire la verità?", a: "Perché chi dice qualcosa di scomodo disturba: è più facile dargli del matto che dargli ascolto. Cassandra non aveva torto, ma nessuno si fidava di lei. Anche oggi, davanti a una notizia o a un allarme, si può scegliere se ascoltare o respingere. La fiducia non si comanda: si costruisce ascoltando con attenzione, anche chi ci dice cose che non ci piacciono." },
         question: "Ti è capitato di dire una cosa giusta e non essere creduto? Che cosa hai fatto?"
+      },
+      {
+        id: "er", icon: "🌌", theme: "Scelta", band: "media", source: "Platone, La Repubblica",
+        title: "Il mito di Er",
+        story: "Er, un soldato morto in battaglia, racconta Platone, si risvegliò sul rogo e vide ciò che accade alle anime dopo la morte. Per mille anni le anime vengono giudicate, poi si radunano in una grande pianura. Lì ricevono un sorteggio: ognuna deve scegliere la vita che vivrà. Ci sono vite di re e di mendicanti, di uomini e di animali, di saggi e di tiranni. Prima di scegliere, ognuna beve l’acqua del fiume Lete, che cancella la memoria. Er non la beve: torna tra i vivi e racconta che la vita dipende anche dalle nostre scelte.",
+        idea: "Siamo responsabili delle scelte che facciamo.",
+        why: { q: "Perché le nostre scelte costruiscono la nostra vita?", a: "Perché non possiamo scegliere tutto — il paese, la famiglia, il corpo — ma possiamo scegliere che cosa fare con quello che abbiamo. Platone racconta che le anime scelgono la propria vita e poi la dimenticano: per questo conta imparare a scegliere bene. Ogni scelta apre alcuni sentieri e ne chiude altri: la libertà non è fare quello che capita, è pensare a lungo a che cosa vogliamo davvero." },
+        question: "Se potessi scegliere una cosa della tua vita futura, che cosa sceglieresti e perché?"
+      },
+      {
+        id: "sisifo", icon: "🪨", theme: "Costanza", band: "media", source: "Mito greco, raccontato da Albert Camus",
+        title: "Sisifo",
+        story: "Sisifo, re di Corinto, ingannò persino gli dèi due volte, e per punizione fu condannato da Zeus a spingere un enorme masso su per una montagna. Ogni volta che arrivava in cima, il masso rotolava di nuovo a valle. E Sisifo doveva ricominciare. Il filosofo Albert Camus, nel Novecento, ha raccontato di nuovo questo mito: mentre Sisifo scende a riprendere il suo masso, il suo volto è sereno. «Bisogna immaginare Sisifo felice», scrive: perché il senso non sta nell’arrivare in cima, ma nello scegliere di continuare.",
+        idea: "Il senso della fatica non sta nella vetta, ma in come la affrontiamo.",
+        why: { q: "Perché continuare a spingere il masso può avere un senso?", a: "Perché a volte la vita ci mette davanti fatiche che non dipendono da noi: una materia difficile, una delusione, un problema che torna. Camus immagina Sisifo felice non perché la sua punizione sia bella, ma perché sceglie di non arrendersi e di guardare in faccia la sua giornata. Anche studiare ogni giorno per un sogno lontano è un po’ come spingere un masso: conta il gesto, non solo la cima." },
+        question: "C’è qualcosa che fai ogni giorno con fatica? Che cosa ti fa continuare?"
       }
     ]
   };
