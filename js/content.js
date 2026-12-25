@@ -6,8 +6,8 @@ window.GUFO_I18N = window.GUFO_I18N || {};
 
 window.GUFO_LANGS = ["it"];
 
-/* Fasce d'età, dalla più piccola alla più grande. */
-window.GUFO_BANDS = ["5-7", "8-10", "media"];
+/* Fasce d'età, dalla più piccola alla più grande, più il sentiero Famiglia. */
+window.GUFO_BANDS = ["5-7", "8-10", "media", "famiglia"];
 
 /* Lingua del gioco: italiano. */
 window.GUFO_DEFAULT_LANG = "it";

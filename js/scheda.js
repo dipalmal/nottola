@@ -1,0 +1,112 @@
+/* Gufo Perché — scheda didattica stampabile (scheda.html?band=5-7).
+   Mostra le domande di un sentiero con le tre possibilità e «Il perché del gufo». */
+(function () {
+  "use strict";
+
+  var I18N = window.GUFO_I18N || {};
+  var C = I18N.it || {};
+  var BANDS = window.GUFO_BANDS || [];
+  var root = document.getElementById("sheet");
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function param(name) {
+    var m = new RegExp("[?&]" + name + "=([^&]*)").exec(location.search);
+    return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : "";
+  }
+
+  function meta(b) { return (C.bands && C.bands[b]) || {}; }
+  function ui(key, fallback) { return (C.ui && C.ui[key]) || fallback; }
+  function schedaUrl(b) { return "scheda.html?band=" + encodeURIComponent(b); }
+
+  function navHtml(active) {
+    var html = '<nav class="scheda-nav" aria-label="Sentieri">';
+    BANDS.forEach(function (b) {
+      var m = meta(b);
+      html += '<a class="scheda-tab' + (b === active ? " active" : "") + '" href="' + schedaUrl(b) + '"' +
+        (b === active ? ' aria-current="page"' : "") + '>' + esc(m.label || b) + '</a>';
+    });
+    html += '<a class="scheda-tab scheda-back" href="./">← Torna al gioco</a></nav>';
+    return html;
+  }
+
+  function footHtml() {
+    return '<footer class="scheda-foot">' +
+      '<p><strong>Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza raccolta dati. ' +
+      'I testi sono originali: contenuti con licenza CC BY-NC-SA 4.0, codice con licenza MIT. ' +
+      '<a href="LICENSE.md" target="_blank" rel="noopener noreferrer">Licenza</a> · ' +
+      '<a href="PRIVACY.md" target="_blank" rel="noopener noreferrer">Nota privacy</a>. ' +
+      'Il gioco è online su https://dipalmal.github.io/nottola/</p></footer>';
+  }
+
+  function cardsHtml(band) {
+    var list = meta(band).cards || [];
+    var html = "";
+    list.forEach(function (c, i) {
+      html += '<section class="scheda-card">' +
+        '<header class="scheda-card-head"><span class="scheda-num" aria-hidden="true">' + (i + 1) + '</span>' +
+        '<div><p class="scheda-theme">' + esc(c.theme) + '</p><h2>' + esc(c.title) + '</h2></div></header>' +
+        '<p class="scheda-situation">' + esc(c.situation) + '</p>' +
+        '<p class="scheda-question"><span aria-hidden="true">🦉</span> ' + esc(c.question) + '</p>' +
+        '<ol class="scheda-options">';
+      c.options.forEach(function (o) {
+        html += '<li>' + esc(o.text) +
+          ' <span class="scheda-stars" title="' + (o.stars === 2 ? "Pensiero profondo" : "Buon pensiero") + '">' +
+          (o.stars === 2 ? "★★" : "★☆") + '</span></li>';
+      });
+      html += '</ol>';
+      if (c.why && c.why.a) {
+        html += '<div class="scheda-why"><p class="scheda-why-q">' + esc(ui("whyLabel", "Il perché del gufo")) + ': ' +
+          esc(c.why.q) + '</p><p>' + esc(c.why.a) + '</p></div>';
+      }
+      html += '</section>';
+    });
+    return html;
+  }
+
+  function renderIndex() {
+    var html = '<nav class="scheda-nav" aria-label="Sentieri">' +
+      '<a class="scheda-tab scheda-back" href="./">← Torna al gioco</a></nav>' +
+      '<h1 class="scheda-title">Schede didattiche stampabili</h1>' +
+      '<p class="scheda-intro">Scegli un sentiero: si apre una scheda pronta da stampare con le domande, le tre possibilità e «Il perché del gufo». ' +
+      'Ogni scheda si può usare a scuola o a casa; per giocare online torna al <a href="./">gioco</a>.</p><ul class="scheda-intro">';
+    BANDS.forEach(function (b) {
+      var m = meta(b);
+      var n = (m.cards || []).length;
+      html += '<li><a class="scheda-tab" href="' + schedaUrl(b) + '">' + esc(m.label || b) + '</a> — ' +
+        esc(m.name || "") + ' (' + n + ' domande)</li>';
+    });
+    html += '</ul>' + footHtml();
+    root.innerHTML = html;
+    document.title = "Schede didattiche — Gufo Perché";
+  }
+
+  function renderBand(band) {
+    var m = meta(band);
+    var list = m.cards || [];
+    var html = navHtml(band) +
+      '<h1 class="scheda-title">' + esc(m.label || band) + (m.name ? ' — ' + esc(m.name) : '') + '</h1>' +
+      '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
+      list.length + ' domande</p>' +
+      '<p class="scheda-legend">Leggete la situazione, scegliete insieme tra le tre possibilità e poi confrontatevi con «Il perché del gufo». ' +
+      'Nessuna risposta è sbagliata: ★★ indica un pensiero profondo, ★☆ un buon pensiero.' +
+      (band === "famiglia" ? ' Questo sentiero è pensato per giocare insieme, bambini e adulti.' : '') + '</p>' +
+      '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
+      cardsHtml(band) + footHtml();
+    root.innerHTML = html;
+    document.title = "Scheda didattica — " + (m.label || band) + " — Gufo Perché";
+    var btn = document.getElementById("printBtn");
+    if (btn) btn.addEventListener("click", function () { window.print(); });
+  }
+
+  var requested = param("band");
+  if (BANDS.indexOf(requested) !== -1) {
+    renderBand(requested);
+  } else {
+    renderIndex();
+  }
+})();
