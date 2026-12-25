@@ -4,13 +4,15 @@
 
   var I18N = window.GUFO_I18N || {};
   var LANGS = window.GUFO_LANGS || ["it"];
+  var BANDS = window.GUFO_BANDS || ["5-7", "8-10", "media"];
   var DEFAULT_LANG = window.GUFO_DEFAULT_LANG || "it";
-  var STORAGE_KEY = "gufo-perche-v1";
+  var STORAGE_KEY = "gufo-perche-v2";
 
   var state = {
     lang: DEFAULT_LANG,
     sound: true,
-    choices: {},   // { cardId: optionIndex }
+    band: null,    // fascia scelta: "5-7" | "8-10" | "media"
+    choices: {},   // { fascia: { cardId: optionIndex } }
     current: 0,
     deferredPrompt: null
   };
@@ -26,11 +28,20 @@
     return (content && content.ui && content.ui[key]) || I18N[DEFAULT_LANG].ui[key] || key;
   }
 
+  function bandMeta(key) {
+    return (content.bands && content.bands[key]) || {};
+  }
+
+  function isBand(key) {
+    return BANDS.indexOf(key) !== -1 && content.bands && content.bands[key];
+  }
+
   function save() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
         lang: state.lang,
         sound: state.sound,
+        band: state.band,
         choices: state.choices
       }));
     } catch (e) { /* localStorage non disponibile: si gioca comunque */ }
@@ -44,20 +55,18 @@
       if (data && typeof data === "object") {
         if (typeof data.lang === "string" && LANGS.indexOf(data.lang) !== -1) state.lang = data.lang;
         if (typeof data.sound === "boolean") state.sound = data.sound;
-        if (data.choices && typeof data.choices === "object") state.choices = data.choices;
+        if (typeof data.band === "string" && BANDS.indexOf(data.band) !== -1) state.band = data.band;
+        if (data.choices && typeof data.choices === "object") {
+          BANDS.forEach(function (b) {
+            if (data.choices[b] && typeof data.choices[b] === "object") state.choices[b] = data.choices[b];
+          });
+        }
       }
     } catch (e) { /* dati corrotti: si riparte da zero */ }
   }
 
   function detectLang() {
-    var saved = null;
-    try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}").lang; } catch (e) {}
-    if (saved && LANGS.indexOf(saved) !== -1) return saved;
-    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
-    for (var i = 0; i < list.length; i++) {
-      var code = String(list[i]).toLowerCase().slice(0, 2);
-      if (LANGS.indexOf(code) !== -1) return code;
-    }
+    /* Il gioco è solo in italiano. */
     return DEFAULT_LANG;
   }
 
@@ -71,8 +80,8 @@
     renderTrail();
     renderHome();
     renderAbout();
-    if (!$("gameScreen").hidden) renderCard(state.current, false);
-    if (!$("finaleScreen").hidden) renderFinale();
+    if (!$("gameScreen").hidden && state.band) renderCard(state.current, false);
+    if (!$("finaleScreen").hidden && state.band) renderFinale();
   }
 
   /* ---------- gufo (SVG) ---------- */
@@ -160,16 +169,7 @@
     $("soundIcon").textContent = state.sound ? "🔊" : "🔇";
     $("aboutBtn").setAttribute("aria-label", t("aboutTitle"));
     $("installBtn").setAttribute("aria-label", t("installTitle"));
-    $("langSwitch").setAttribute("aria-label", "Lingua / Language");
     document.title = "Gufo Perché — " + t("eyebrow");
-
-    var langButtons = $("langSwitch").querySelectorAll("button");
-    for (var k = 0; k < langButtons.length; k++) {
-      var b = langButtons[k];
-      var active = b.getAttribute("data-lang") === state.lang;
-      b.classList.toggle("active", active);
-      b.setAttribute("aria-pressed", active ? "true" : "false");
-    }
   }
 
   function renderAbout() {
@@ -198,34 +198,64 @@
 
   /* ---------- stato del gioco ---------- */
 
-  function cards() { return content.cards; }
+  function bandData(key) {
+    return content.bands[key];
+  }
 
-  function firstOpenIndex() {
-    var list = cards();
+  function bandChoices(key) {
+    if (!state.choices[key]) state.choices[key] = {};
+    return state.choices[key];
+  }
+
+  function cards(key) {
+    var b = key || state.band;
+    return (b && bandData(b) && bandData(b).cards) || [];
+  }
+
+  function firstOpenIndex(key) {
+    var b = key || state.band;
+    var list = cards(b);
+    var chosen = state.choices[b] || {};
     for (var i = 0; i < list.length; i++) {
-      if (state.choices[list[i].id] === undefined) return i;
+      if (chosen[list[i].id] === undefined) return i;
     }
     return -1;
   }
 
-  function totalStars() {
+  function totalStars(key) {
+    var b = key || state.band;
     var sum = 0;
-    cards().forEach(function (c) {
-      var idx = state.choices[c.id];
+    var chosen = state.choices[b] || {};
+    cards(b).forEach(function (c) {
+      var idx = chosen[c.id];
       if (idx !== undefined && c.options[idx]) sum += c.options[idx].stars;
     });
     return sum;
   }
 
-  function maxStars() {
-    return cards().reduce(function (acc, c) {
+  function maxStars(key) {
+    return cards(key).reduce(function (acc, c) {
       return acc + Math.max.apply(null, c.options.map(function (o) { return o.stars; }));
     }, 0);
   }
 
-  function doneCount() {
+  function doneCount(key) {
+    var b = key || state.band;
+    var chosen = state.choices[b] || {};
     var n = 0;
-    cards().forEach(function (c) { if (state.choices[c.id] !== undefined) n++; });
+    cards(b).forEach(function (c) { if (chosen[c.id] !== undefined) n++; });
+    return n;
+  }
+
+  function allDone() {
+    var n = 0;
+    BANDS.forEach(function (b) { n += doneCount(b); });
+    return n;
+  }
+
+  function allStars() {
+    var n = 0;
+    BANDS.forEach(function (b) { n += totalStars(b); });
     return n;
   }
 
@@ -248,27 +278,73 @@
   }
 
   function renderHome() {
-    var done = doneCount();
-    var hasProgress = done > 0;
-    $("homeStats").hidden = !hasProgress;
-    $("resetBtn").hidden = !hasProgress;
-    $("statStars").textContent = totalStars();
-    $("statDone").textContent = done + " / " + cards().length;
-    var startLabel = $("startBtn").querySelector("span");
-    startLabel.textContent = hasProgress ? t("continue") : t("start");
+    var done = allDone();
+    $("homeStats").hidden = done === 0;
+    $("resetBtn").hidden = done === 0;
+    $("statStars").textContent = allStars();
+    $("statDone").textContent = done + " / " + BANDS.reduce(function (n, b) { return n + cards(b).length; }, 0);
+
+    var chooser = $("bandChooser");
+    chooser.innerHTML = "";
+    BANDS.forEach(function (b, idx) {
+      var meta = bandMeta(b);
+      var list = cards(b);
+      var d = doneCount(b);
+      var finished = list.length > 0 && d === list.length;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "band-card band-" + idx;
+      btn.setAttribute("data-band", b);
+      var metaText = d + " / " + list.length + (d > 0 ? " · ★ " + totalStars(b) : "");
+      var go = finished ? t("toMap") : (d > 0 ? t("continue") : t("start"));
+      btn.innerHTML =
+        '<span class="band-badge"></span>' +
+        '<span class="band-name"></span>' +
+        '<span class="band-desc"></span>' +
+        '<span class="band-foot">' +
+          '<span class="band-meta"></span>' +
+          '<span class="band-go">' + escapeHtml(go) + ' <span aria-hidden="true">→</span></span>' +
+        '</span>';
+      btn.querySelector(".band-badge").textContent = meta.label || b;
+      btn.querySelector(".band-name").textContent = meta.name || "";
+      btn.querySelector(".band-desc").textContent = meta.desc || "";
+      btn.querySelector(".band-meta").textContent = metaText;
+      btn.addEventListener("click", function () {
+        playClick();
+        openBand(b);
+      });
+      chooser.appendChild(btn);
+    });
+  }
+
+  /* Apre un percorso: se è già finito mostra il finale, altrimenti la prima tappa aperta. */
+  function openBand(b) {
+    if (!isBand(b)) return;
+    state.band = b;
+    state.current = 0;
+    save();
+    var open = firstOpenIndex(b);
+    if (open === -1) {
+      renderTrail();
+      renderFinale();
+      show("finaleScreen");
+    } else {
+      goTo(open);
+    }
   }
 
   function renderTrail() {
     var list = cards();
-    var open = firstOpenIndex();
-    var reach = open === -1 ? list.length - 1 : open;
     var nav = $("trail");
     nav.innerHTML = "";
+    if (!state.band) return;
+    var open = firstOpenIndex();
+    var reach = open === -1 ? list.length - 1 : open;
     list.forEach(function (c, i) {
       var b = document.createElement("button");
       b.type = "button";
       b.className = "trail-dot";
-      var isDone = state.choices[c.id] !== undefined;
+      var isDone = state.choices[state.band] && state.choices[state.band][c.id] !== undefined;
       if (isDone) b.classList.add("done");
       if (i === state.current && !$("gameScreen").hidden) b.classList.add("current");
       if (i > reach) {
@@ -277,8 +353,8 @@
         b.textContent = "🔒";
         b.setAttribute("aria-label", c.title + " (bloccata)");
       } else {
-        b.textContent = isDone && state.choices[c.id] !== undefined
-          ? (list[i].options[state.choices[c.id]].stars === 2 ? "★" : "✓")
+        b.textContent = isDone
+          ? (list[i].options[state.choices[state.band][c.id]].stars === 2 ? "★" : "✓")
           : String(i + 1);
         b.setAttribute("aria-label", c.title);
         b.addEventListener("click", function () {
@@ -299,7 +375,10 @@
 
   function renderCard(i, scrollToCard) {
     var c = cards()[i];
+    if (!c) return;
     var total = cards().length;
+    var meta = bandMeta(state.band);
+    $("gameBand").textContent = (meta.label || "") + (meta.name ? " · " + meta.name : "");
     $("cardIcon").textContent = c.icon;
     $("cardTheme").textContent = c.theme;
     $("cardTitle").textContent = c.title;
@@ -309,7 +388,7 @@
     $("progressLabel").textContent = (i + 1) + " / " + total;
     $("progressFill").style.width = Math.round(((i + 1) / total) * 100) + "%";
 
-    var chosen = state.choices[c.id];
+    var chosen = state.choices[state.band] ? state.choices[state.band][c.id] : undefined;
     var optionsEl = $("options");
     optionsEl.innerHTML = "";
     c.options.forEach(function (opt, oi) {
@@ -374,8 +453,10 @@
 
   function choose(i, oi) {
     var c = cards()[i];
-    if (state.choices[c.id] !== undefined) return;
-    state.choices[c.id] = oi;
+    if (!c) return;
+    var chosen = bandChoices(state.band);
+    if (chosen[c.id] !== undefined) return;
+    chosen[c.id] = oi;
     save();
     renderCard(i, false);
     renderTrail();
@@ -393,21 +474,26 @@
 
   function next() {
     playClick();
-    if (state.current < cards().length - 1) {
-      goTo(state.current + 1);
-    } else {
+    var list = cards();
+    var open = firstOpenIndex();
+    /* Se tutte le tappe sono state fatte, si va al finale. Altrimenti alla prossima aperta. */
+    if (doneCount() >= list.length) {
       renderFinale();
       show("finaleScreen");
       playFinale();
+    } else if (open !== -1) {
+      goTo(open);
     }
   }
 
   function renderFinale() {
+    if (!state.band) return;
     var got = totalStars();
     var max = maxStars();
     var ratio = max > 0 ? got / max : 0;
     var rank = rankFor(ratio);
-    $("finaleRank").textContent = rank.name + " · " + got + " / " + max + " ★";
+    var meta = bandMeta(state.band);
+    $("finaleRank").textContent = rank.name + " · " + (meta.label || "") + " · " + got + " / " + max + " ★";
     $("finaleText").textContent = rank.text;
     $("finaleQuote").textContent = rank.quote;
 
@@ -417,17 +503,6 @@
       starsHtml += '<span class="' + (s < round ? "on" : "off") + '">' + (s < round ? "★" : "☆") + "</span>";
     }
     $("finaleStars").innerHTML = starsHtml;
-  }
-
-  function startOrContinue() {
-    playClick();
-    var open = firstOpenIndex();
-    if (open === -1) {
-      renderFinale();
-      show("finaleScreen");
-    } else {
-      goTo(open);
-    }
   }
 
   /* ---------- modale e toast ---------- */
@@ -527,28 +602,25 @@
   /* ---------- eventi ---------- */
 
   function bindEvents() {
-    $("startBtn").addEventListener("click", startOrContinue);
     $("resetBtn").addEventListener("click", function () {
       if (!window.confirm(t("confirmReset"))) return;
       state.choices = {};
       state.current = 0;
       save();
       renderHome();
-      renderTrail();
       toast(t("resetDone"));
     });
 
     $("backHomeBtn").addEventListener("click", function () {
       playClick();
       renderHome();
-      renderTrail();
       show("homeScreen");
     });
 
     $("nextBtn").addEventListener("click", next);
 
     $("replayBtn").addEventListener("click", function () {
-      state.choices = {};
+      state.choices[state.band] = {};
       state.current = 0;
       save();
       renderHome();
@@ -559,19 +631,8 @@
     $("finaleHomeBtn").addEventListener("click", function () {
       playClick();
       renderHome();
-      renderTrail();
       show("homeScreen");
     });
-
-    var langButtons = $("langSwitch").querySelectorAll("button");
-    for (var i = 0; i < langButtons.length; i++) {
-      langButtons[i].addEventListener("click", function () {
-        var lang = this.getAttribute("data-lang");
-        if (lang === state.lang) return;
-        playClick();
-        setLang(lang);
-      });
-    }
 
     $("soundBtn").addEventListener("click", function () {
       state.sound = !state.sound;
