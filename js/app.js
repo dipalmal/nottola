@@ -183,7 +183,13 @@
       });
       html += '</div>';
     }
-    html += '<p>' + linkify(a.p3) + '</p>';
+    html += '<p>' + linkify(a.p3);
+    if (a.privacyLink) {
+      html += ' <a class="wiki-link" href="PRIVACY.md" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(a.privacyLink) + '</a>';
+    }
+    if (a.p3More) html += ' ' + linkify(a.p3More);
+    html += '</p>';
     html += '<ul class="about-tips">';
     a.tips.forEach(function (tip) { html += '<li>' + linkify(tip) + '</li>'; });
     html += '</ul>';
