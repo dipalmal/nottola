@@ -2,6 +2,8 @@
 
 Gioco online educativo di **filosofia ed etica** per la scuola. Tre sentieri per fasce d’età — **5–7 anni**, **8–10 anni** e **scuola media** — con **30 domande ciascuno** (90 in tutto), più il sentiero **Famiglia** con **10 domande** da giocare con un adulto. Ogni domanda ha tre possibilità, una spiegazione e «Il perché del gufo». Installabile come **PWA** (app sul telefono, sul tablet o sul computer) e funziona anche senza internet. Lingua: italiano.
 
+C’è anche la sezione **I miti della filosofia**: dieci miti antichi da leggere, ognuno con un’idea, «Il perché del gufo» e una domanda per pensare.
+
 Il nome nasce da **Atena**, dea greca della sapienza, e dalla **civetta di Minerva** di Hegel, simbolo del pensiero che spicca il volo.
 
 Il gioco è online, gratis e senza pubblicità, su **https://dipalmal.github.io/nottola/**. Non ha scopi di lucro. I nomi dei filosofi nei testi aprono la voce corrispondente di Wikipedia in italiano in una nuova scheda.
@@ -30,8 +32,11 @@ js/content.it.5-7.js          30 domande per 5–7 anni
 js/content.it.8-10.js         30 domande per 8–10 anni
 js/content.it.media.js        30 domande per la scuola media
 js/content.it.famiglia.js     10 domande del sentiero Famiglia
+js/content.it.miti.js         10 miti della filosofia (racconto, idea, perché, domanda)
 js/app.js                     logica del gioco, temi, suoni, PWA
-scheda.html                   scheda didattica stampabile (una per sentiero)
+miti.html                     sezione «I miti della filosofia»
+js/miti.js                    costruisce la sezione dei miti e ricorda i miti letti
+scheda.html                   scheda didattica stampabile (una per sentiero, più i miti)
 js/scheda.js                  costruisce la scheda didattica da stampare
 manifest.webmanifest          manifest PWA
 sw.js                         service worker (funzionamento offline)
@@ -45,7 +50,13 @@ Non ci sono dipendenze né passaggi di build: è un sito statico puro.
 
 ## Schede didattiche stampabili
 
-Per ogni sentiero c’è una scheda pronta da stampare: le domande con le tre possibilità e «Il perché del gufo». Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (per esempio `scheda.html?band=8-10`, `scheda.html?band=famiglia`). La pagina ha il pulsante «Stampa questa scheda» e uno stile di stampa dedicato.
+Per ogni sentiero c’è una scheda pronta da stampare: le domande con le tre possibilità e «Il perché del gufo». Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (per esempio `scheda.html?band=8-10`, `scheda.html?band=famiglia`). C’è anche la scheda dei miti in `scheda.html?band=miti`. La pagina ha il pulsante «Stampa questa scheda» e uno stile di stampa dedicato.
+
+## I miti della filosofia
+
+La pagina `miti.html` raccoglie dieci miti antichi: Pandora, il labirinto e il filo di Arianna, Icaro e Dedalo, Prometeo, Narciso, il carro alato, il mito della caverna, l’anello di Gige, la nave di Teseo e Cassandra. Ogni mito ha un racconto, l’idea in una riga, «Il perché del gufo» e una domanda aperta, con il tema e la fascia d’età consigliata. Si apre dalla home o dalla finestra «Per genitori e insegnanti». Nel browser si può segnare ogni mito come letto; la scheda stampabile è in `scheda.html?band=miti`.
+
+I miti stanno in `js/content.it.miti.js`: ogni voce ha `id`, `icon`, `theme`, `band` (fascia consigliata), `source`, `title`, `story`, `idea`, `why` (`{ q, a }`) e `question`.
 
 ## Modificare le domande
 
@@ -71,7 +82,7 @@ Se GitHub Pages risulta disattivato: **Settings → Pages → Build and deployme
 
 ### Alternativa: Cloudflare Pages
 
-Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
+Offre traffico statico sul pianoforte gratuito, HTTPS e dominio personalizzato.
 
 1. Crea un account su Cloudflare e vai in **Workers & Pages → Create → Pages → Connect to Git**.
 2. Scegli il repository `dipalmal/nottola`.
