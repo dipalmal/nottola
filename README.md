@@ -2,7 +2,7 @@
 
 Gioco online educativo di **filosofia ed etica** per la scuola. Tre sentieri per fasce d’età — **5–7 anni**, **8–10 anni** e **scuola media** — con **30 domande ciascuno** (90 in tutto), più il sentiero **Famiglia** con **10 domande** da giocare con un adulto. Ogni domanda ha tre possibilità, una spiegazione e «Il perché del gufo». Installabile come **PWA** (app sul telefono, sul tablet o sul computer) e funziona anche senza internet. Lingua: italiano.
 
-C’è anche la sezione **I miti della filosofia**: dieci miti antichi da leggere, ognuno con un’idea, «Il perché del gufo» e una domanda per pensare.
+C’è anche la sezione **I miti della filosofia**: dodici miti antichi da leggere, ognuno con un’idea, «Il perché del gufo» e una domanda per pensare.
 
 Il nome nasce da **Atena**, dea greca della sapienza, e dalla **civetta di Minerva** di Hegel, simbolo del pensiero che spicca il volo.
 
@@ -32,7 +32,7 @@ js/content.it.5-7.js          30 domande per 5–7 anni
 js/content.it.8-10.js         30 domande per 8–10 anni
 js/content.it.media.js        30 domande per la scuola media
 js/content.it.famiglia.js     10 domande del sentiero Famiglia
-js/content.it.miti.js         10 miti della filosofia (racconto, idea, perché, domanda)
+js/content.it.miti.js         12 miti della filosofia (racconto, idea, perché, domanda)
 js/app.js                     logica del gioco, temi, suoni, PWA
 miti.html                     sezione «I miti della filosofia»
 js/miti.js                    costruisce la sezione dei miti e ricorda i miti letti
@@ -54,7 +54,7 @@ Per ogni sentiero c’è una scheda pronta da stampare: le domande con le tre po
 
 ## I miti della filosofia
 
-La pagina `miti.html` raccoglie dieci miti antichi: Pandora, il labirinto e il filo di Arianna, Icaro e Dedalo, Prometeo, Narciso, il carro alato, il mito della caverna, l’anello di Gige, la nave di Teseo e Cassandra. Ogni mito ha un racconto, l’idea in una riga, «Il perché del gufo» e una domanda aperta, con il tema e la fascia d’età consigliata. Si apre dalla home o dalla finestra «Per genitori e insegnanti». Nel browser si può segnare ogni mito come letto; la scheda stampabile è in `scheda.html?band=miti`.
+La pagina `miti.html` raccoglie dodici miti antichi: Pandora, il labirinto e il filo di Arianna, Icaro e Dedalo, Prometeo, Narciso, il carro alato, il mito della caverna, l’anello di Gige, la nave di Teseo, Cassandra, il mito di Er e Sisifo. Er e Sisifo sono consigliati per la scuola media. Ogni mito ha un racconto, l’idea in una riga, «Il perché del gufo» e una domanda aperta, con il tema e la fascia d’età consigliata. Si apre dalla home o dalla finestra «Per genitori e insegnanti». Nel browser si può segnare ogni mito come letto; la scheda stampabile è in `scheda.html?band=miti`.
 
 I miti stanno in `js/content.it.miti.js`: ogni voce ha `id`, `icon`, `theme`, `band` (fascia consigliata), `source`, `title`, `story`, `idea`, `why` (`{ q, a }`) e `question`.
 
