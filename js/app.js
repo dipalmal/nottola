@@ -204,6 +204,11 @@
       });
       html += '</p>';
     }
+    if (a.mythsLink) {
+      html += '<p class="about-sheets"><strong>' + escapeHtml(a.mythsTitle || "") + '</strong><br>' +
+        '<a class="wiki-link" href="miti.html" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(a.mythsLink) + '</a></p>';
+    }
     if (a.license) {
       html += '<p class="about-license">' + linkify(a.license) +
         ' <a class="wiki-link" href="LICENSE.md" target="_blank" rel="noopener noreferrer">' +
