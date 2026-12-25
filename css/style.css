@@ -306,6 +306,27 @@ main {
 .band-meta { font-size: .78rem; font-weight: 700; color: rgba(255,255,255,.7); }
 .band-go { font-size: .9rem; font-weight: 900; color: var(--gold); }
 
+.myths-teaser {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  text-decoration: none;
+  background: rgba(255, 201, 77, .12);
+  border: 2px solid rgba(255, 201, 77, .38);
+  border-radius: 18px;
+  padding: 11px 14px;
+  margin-bottom: 14px;
+  color: #fff;
+  transition: transform .15s, background .15s;
+}
+.myths-teaser:hover { background: rgba(255, 201, 77, .2); transform: translateY(-2px); }
+.myths-teaser-icon { font-size: 1.6rem; line-height: 1; flex: none; }
+.myths-teaser-body { display: flex; flex-direction: column; gap: 1px; flex: 1; }
+.myths-teaser-title { font-weight: 900; font-size: 1rem; color: var(--gold); }
+.myths-teaser-text { font-size: .82rem; color: rgba(255,255,255,.82); line-height: 1.35; }
+.myths-teaser-go { font-weight: 900; color: var(--gold); font-size: 1.2rem; flex: none; }
+
 .home-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 
 .hint { margin: 18px 0 0; font-size: .85rem; color: rgba(255,255,255,.66); line-height: 1.5; }
@@ -823,13 +844,47 @@ body.scheda {
 .scheda-foot { margin-top: 22px; padding-top: 10px; border-top: 2px dashed #e6cf94; font-size: .8rem; color: #55538f; line-height: 1.5; }
 .scheda-foot a { color: inherit; }
 
+/* ---------- sezione «I miti della filosofia» (miti.html) ---------- */
+.mito-card .scheda-card-head { align-items: flex-start; }
+.mito-icon { margin-left: auto; font-size: 1.9rem; line-height: 1; flex: none; }
+.mito-meta { margin: 0 0 8px; font-size: .8rem; font-weight: 700; color: #55538f; }
+.mito-idea {
+  margin: 0 0 10px;
+  padding: 8px 12px;
+  background: #eefaf3;
+  border: 2px solid #bfe9d4;
+  border-radius: 10px;
+  color: #24403a;
+  font-weight: 800;
+  line-height: 1.45;
+}
+.mito-label { display: block; font-size: .7rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: #1f8e66; margin-bottom: 2px; }
+.mito-question { margin-top: 10px; color: #2b2a5e; }
+.mito-label-q { font-weight: 900; text-transform: uppercase; font-size: .74rem; letter-spacing: .06em; color: #a86b00; }
+.mito-actions { margin-top: 10px; }
+.mito-actions-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 16px; }
+.mito-count { font-weight: 800; color: #55538f; font-size: .85rem; }
+.mito-read {
+  font-family: inherit;
+  border: 2px solid #e0cfa8;
+  background: #fff8ea;
+  color: #2b2a5e;
+  font-weight: 800;
+  font-size: .82rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.mito-read:hover { background: #ffe7a8; }
+.mito-read.active { background: #3fbf8f; border-color: transparent; color: #063326; }
+
 @media print {
   @page { margin: 14mm; }
   body.scheda { background: #fff !important; color: #111 !important; }
   .scheda-wrap { max-width: none; padding: 0; }
-  .scheda-nav, .scheda-actions { display: none !important; }
+  .scheda-nav, .scheda-actions, .mito-actions, .mito-actions-row { display: none !important; }
   .scheda-card { border-color: #999; }
-  .scheda-why { background: #fff; border-color: #999; }
+  .scheda-why, .mito-idea { background: #fff; border-color: #999; }
   .scheda-card, .scheda-card * { color: #111 !important; }
-  .scheda-why, .scheda-why * { background: transparent !important; }
+  .scheda-why, .scheda-why *, .mito-idea, .mito-idea * { background: transparent !important; }
 }
