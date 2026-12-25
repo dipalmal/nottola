@@ -30,6 +30,8 @@
       html += '<a class="scheda-tab' + (b === active ? " active" : "") + '" href="' + schedaUrl(b) + '"' +
         (b === active ? ' aria-current="page"' : "") + '>' + esc(m.label || b) + '</a>';
     });
+    html += '<a class="scheda-tab' + (active === "miti" ? " active" : "") + '" href="' + schedaUrl("miti") + '"' +
+      (active === "miti" ? ' aria-current="page"' : "") + '>Miti</a>';
     html += '<a class="scheda-tab scheda-back" href="./">← Torna al gioco</a></nav>';
     return html;
   }
@@ -80,6 +82,9 @@
       html += '<li><a class="scheda-tab" href="' + schedaUrl(b) + '">' + esc(m.label || b) + '</a> — ' +
         esc(m.name || "") + ' (' + n + ' domande)</li>';
     });
+    var mitiN = ((C.miti && C.miti.cards) || []).length;
+    html += '<li><a class="scheda-tab" href="' + schedaUrl("miti") + '">I miti della filosofia</a> — ' +
+      'racconto, idea, perché del gufo e domanda aperta (' + mitiN + ' miti)</li>';
     html += '</ul>' + footHtml();
     root.innerHTML = html;
     document.title = "Schede didattiche — Gufo Perché";
@@ -103,8 +108,47 @@
     if (btn) btn.addEventListener("click", function () { window.print(); });
   }
 
+  function mitiCardsHtml() {
+    var M = C.miti || { cards: [] };
+    var html = "";
+    (M.cards || []).forEach(function (c, i) {
+      var band = meta(c.band).label || c.band || "";
+      html += '<section class="scheda-card mito-card">' +
+        '<header class="scheda-card-head"><span class="scheda-num" aria-hidden="true">' + (i + 1) + '</span>' +
+        '<div><p class="scheda-theme">' + esc(c.theme) + (band ? ' · ' + esc(band) : '') + '</p>' +
+        '<h2>' + esc(c.title) + '</h2></div></header>' +
+        (c.source ? '<p class="mito-meta">' + esc(M.sourceLabel || "Da") + ': ' + esc(c.source) + '</p>' : '') +
+        '<p class="scheda-situation">' + esc(c.story) + '</p>' +
+        '<p class="mito-idea"><span class="mito-label">' + esc(M.ideaLabel || "L’idea") + '</span>' + esc(c.idea) + '</p>' +
+        (c.why && c.why.a ? '<div class="scheda-why"><p class="scheda-why-q">' + esc(ui("whyLabel", "Il perché del gufo")) + ': ' +
+          esc(c.why.q) + '</p><p>' + esc(c.why.a) + '</p></div>' : '') +
+        '<p class="scheda-question mito-question"><span aria-hidden="true">🦉</span> ' + esc(M.questionLabel || "Domanda per pensare") +
+        ': ' + esc(c.question) + '</p>' +
+        '</section>';
+    });
+    return html;
+  }
+
+  function renderMiti() {
+    var M = C.miti || { cards: [] };
+    var list = M.cards || [];
+    var html = navHtml("miti") +
+      '<h1 class="scheda-title">' + esc(M.title || "I miti della filosofia") + '</h1>' +
+      '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
+      list.length + ' miti</p>' +
+      '<p class="scheda-legend">' + esc(M.legend || "") + '</p>' +
+      '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
+      mitiCardsHtml() + footHtml();
+    root.innerHTML = html;
+    document.title = "Scheda didattica — I miti della filosofia — Gufo Perché";
+    var btn = document.getElementById("printBtn");
+    if (btn) btn.addEventListener("click", function () { window.print(); });
+  }
+
   var requested = param("band");
-  if (BANDS.indexOf(requested) !== -1) {
+  if (requested === "miti") {
+    renderMiti();
+  } else if (BANDS.indexOf(requested) !== -1) {
     renderBand(requested);
   } else {
     renderIndex();
