@@ -4,6 +4,8 @@ Gioco online educativo di **filosofia ed etica** per la scuola. Tre sentieri per
 
 Il nome nasce da **Atena**, dea greca della sapienza, e dalla **civetta di Minerva** di Hegel, simbolo del pensiero che spicca il volo.
 
+Il gioco è online, gratis e senza pubblicità, su **https://dipalmal.github.io/nottola/**. Non ha scopi di lucro. I nomi dei filosofi nei testi aprono la voce corrispondente di Wikipedia in italiano in una nuova scheda.
+
 ## Come si gioca
 
 Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il tono, i dilemmi e le spiegazioni cambiano con l’età:
@@ -29,6 +31,7 @@ manifest.webmanifest          manifest PWA
 sw.js                         service worker (funzionamento offline)
 icons/                        icone dell’app
 .github/workflows/pages.yml   pubblicazione automatica su GitHub Pages
+LICENSE.md                    licenze del progetto (CC BY-NC-SA 4.0 per i contenuti, MIT per il codice)
 ```
 
 Non ci sono dipendenze né passaggi di build: è un sito statico puro.
@@ -43,21 +46,36 @@ Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
 
 Se cambi i file, aumenta `VERSION` in `sw.js`.
 
-## Pubblicare online (hosting gratuito)
+## Pubblicazione online (hosting gratuito)
 
-### Consigliato: Cloudflare Pages
+### GitHub Pages (in uso)
 
-Offre traffico statico illimitato sul piano gratuito, HTTPS e dominio personalizzato, senza carta di credito.
+Il sito è online su **https://dipalmal.github.io/nottola/**. Il repository è pubblico e GitHub Pages è attivo con sorgente **GitHub Actions**.
+
+Il workflow `.github/workflows/pages.yml` pubblica il sito a ogni push sul branch `main`: preleva i file, crea l’artefatto e lo mette online. Non serve altro.
+
+Per aggiornare il gioco: modifica i file, aumenta `VERSION` in `sw.js` (per far aggiornare la cache ai browser) e fai push su `main`. Poi controlla il workflow in **Actions** e la nuova versione su <https://dipalmal.github.io/nottola/>.
+
+Se GitHub Pages risulta disattivato: **Settings → Pages → Build and deployment → Source = GitHub Actions**, poi rilancia il workflow.
+
+### Alternativa: Cloudflare Pages
+
+Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 1. Crea un account su Cloudflare e vai in **Workers & Pages → Create → Pages → Connect to Git**.
 2. Scegli il repository `dipalmal/nottola`.
 3. Impostazioni di build: *Framework preset* = **None**, *Build command* = vuoto, *Build output directory* = `/`.
-4. Fai clic su **Save and Deploy**. Il gioco sarà online su `https://nottola.pages.dev` (o il nome che scegli).
-
-### Alternativa: GitHub Pages
-
-Il repository include il workflow `.github/workflows/pages.yml`. Per attivarlo: **Settings → Pages → Source = GitHub Actions**, poi push sul branch `main`.
+4. Fai clic su **Save and Deploy**.
 
 ## Licenza
 
-Progetto educativo per bambini e ragazzi. I testi dei dilemmi sono originali.
+Progetto educativo gratuito, senza pubblicità e senza scopo di lucro. I testi delle domande, delle spiegazioni e dei «perché del gufo» sono originali. Le idee dei filosofi sono raccontate con parole adatte all’età.
+
+Il progetto usa due licenze, secondo il tipo di materiale:
+
+- **Contenuti e immagini** — Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale (**CC BY-NC-SA 4.0**): <https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it>. Si possono copiare e adattare per scuola, casa e divulgazione, citando l’autore, senza uso commerciale e con la stessa licenza per le opere derivate.
+- **Codice sorgente** — licenza **MIT** (permissiva, standard per il software libero).
+
+I nomi dei filosofi aprono voci di Wikipedia in italiano: quei testi restano degli autori di Wikipedia e sono sotto licenza CC BY-SA 4.0.
+
+Il testo completo delle licenze è in [`LICENSE.md`](LICENSE.md).
