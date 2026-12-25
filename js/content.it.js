@@ -1,4 +1,4 @@
-/* Gufo Perché — contenuti in italiano: interfaccia, informativa, ranghi e percorsi.
+/* Il Gufo Perché — contenuti in italiano: interfaccia, informativa, ranghi e percorsi.
    Le 30 domande di ogni fascia d'età stanno nei file content.it.<fascia>.js. */
 window.GUFO_I18N = window.GUFO_I18N || {};
 window.GUFO_I18N.it = {
@@ -13,7 +13,7 @@ window.GUFO_I18N.it = {
     aboutTitle: "Per genitori e insegnanti",
     whyLabel: "Il perché del gufo",
     eyebrow: "Filosofia ed etica per crescere",
-    heroTitle: "Ciao, sono Gufo Perché!",
+    heroTitle: "Ciao, sono il Gufo Perché!",
     heroText: "Ti accompagno lungo un sentiero di domande. Scegli quello giusto per la tua età: non ci sono risposte da imparare a memoria, si vince quando si pensa bene!",
     statStars: "stelle",
     statDone: "tappe fatte",
@@ -42,12 +42,12 @@ window.GUFO_I18N.it = {
     goodChoice: "Buon pensiero!",
     confirmReset: "Vuoi davvero azzerare tutti i progressi? Le stelle di tutti i sentieri verranno azzerate.",
     resetDone: "Progressi azzerati. Si ricomincia!",
-    installed: "Gufo Perché è installato! Lo trovi tra le app.",
+    installed: "Il Gufo Perché è installato! Lo trovi tra le app.",
     installHint: "Per installarlo, usa il menu del browser: «Installa app» o «Aggiungi alla schermata Home».",
     offlineReady: "Pronto! Il gioco funziona anche senza internet."
   },
   about: {
-    p1: "Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. C’è anche la sezione «I miti della filosofia»: dodici miti antichi con un racconto, un’idea, il perché del gufo e una domanda aperta. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
+    p1: "Il Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. C’è anche la sezione «I miti della filosofia»: dodici miti antichi con un racconto, un’idea, il perché del gufo e una domanda aperta. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
     p2: "Non ci sono risposte da imparare a memoria. In ogni tappa si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge «Il perché del gufo»: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Così si allenano ascolto, empatia e pensiero critico.",
     whysTitle: "Filosofia, etica, morale: tre perché",
     whys: [
@@ -74,7 +74,7 @@ window.GUFO_I18N.it = {
       { band: "media", label: "Scuola media" },
       { band: "famiglia", label: "Famiglia" }
     ],
-    license: "Gufo Perché è un progetto educativo gratuito e senza scopo di lucro. I contenuti e le immagini sono con licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 (CC BY-NC-SA 4.0); il codice con licenza MIT.",
+    license: "Il Gufo Perché è un progetto educativo gratuito e senza scopo di lucro. I contenuti e le immagini sono con licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 (CC BY-NC-SA 4.0); il codice con licenza MIT.",
     licenseLink: "Leggi la licenza completa",
     credit: "Il nome nasce da Atena, dea greca della sapienza, e dalla civetta di Minerva di Hegel, simbolo del pensiero che spicca il volo. Ispirato alla Philosophy for Children di Matthew Lipman."
   },

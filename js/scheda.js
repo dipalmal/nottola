@@ -1,4 +1,4 @@
-/* Gufo Perché — scheda didattica stampabile (scheda.html?band=5-7).
+/* Il Gufo Perché — scheda didattica stampabile (scheda.html?band=5-7).
    Mostra le domande di un sentiero con le tre possibilità e «Il perché del gufo». */
 (function () {
   "use strict";
@@ -38,7 +38,7 @@
 
   function footHtml() {
     return '<footer class="scheda-foot">' +
-      '<p><strong>Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza raccolta dati. ' +
+      '<p><strong>Il Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza raccolta dati. ' +
       'I testi sono originali: contenuti con licenza CC BY-NC-SA 4.0, codice con licenza MIT. ' +
       '<a href="LICENSE.md" target="_blank" rel="noopener noreferrer">Licenza</a> · ' +
       '<a href="PRIVACY.md" target="_blank" rel="noopener noreferrer">Nota privacy</a>. ' +
@@ -87,7 +87,7 @@
       'racconto, idea, perché del gufo e domanda aperta (' + mitiN + ' miti)</li>';
     html += '</ul>' + footHtml();
     root.innerHTML = html;
-    document.title = "Schede didattiche — Gufo Perché";
+    document.title = "Schede didattiche — Il Gufo Perché";
   }
 
   function renderBand(band) {
@@ -103,7 +103,7 @@
       '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
       cardsHtml(band) + footHtml();
     root.innerHTML = html;
-    document.title = "Scheda didattica — " + (m.label || band) + " — Gufo Perché";
+    document.title = "Scheda didattica — " + (m.label || band) + " — Il Gufo Perché";
     var btn = document.getElementById("printBtn");
     if (btn) btn.addEventListener("click", function () { window.print(); });
   }
@@ -140,7 +140,7 @@
       '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
       mitiCardsHtml() + footHtml();
     root.innerHTML = html;
-    document.title = "Scheda didattica — I miti della filosofia — Gufo Perché";
+    document.title = "Scheda didattica — I miti della filosofia — Il Gufo Perché";
     var btn = document.getElementById("printBtn");
     if (btn) btn.addEventListener("click", function () { window.print(); });
   }

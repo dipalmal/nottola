@@ -1,4 +1,4 @@
-/* Gufo Perché — sezione «I miti della filosofia» (miti.html).
+/* Il Gufo Perché — sezione «I miti della filosofia» (miti.html).
    Mostra i dodici miti e ricorda quali sono già stati letti. */
 (function () {
   "use strict";
@@ -73,7 +73,7 @@
 
   function footHtml() {
     return '<footer class="scheda-foot">' +
-      '<p><strong>Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza raccolta dati. ' +
+      '<p><strong>Il Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza raccolta dati. ' +
       'I testi sono originali: contenuti con licenza CC BY-NC-SA 4.0, codice con licenza MIT. ' +
       '<a href="LICENSE.md" target="_blank" rel="noopener noreferrer">Licenza</a> · ' +
       '<a href="PRIVACY.md" target="_blank" rel="noopener noreferrer">Nota privacy</a>. ' +
@@ -115,7 +115,7 @@
     list.forEach(function (c, i) { html += cardHtml(c, i); });
     html += footHtml();
     root.innerHTML = html;
-    document.title = (M.title || "I miti della filosofia") + " — Gufo Perché";
+    document.title = (M.title || "I miti della filosofia") + " — Il Gufo Perché";
   }
 
   root.addEventListener("click", function (e) {
