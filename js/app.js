@@ -4,14 +4,15 @@
 
   var I18N = window.GUFO_I18N || {};
   var LANGS = window.GUFO_LANGS || ["it"];
-  var BANDS = window.GUFO_BANDS || ["5-7", "8-10", "media"];
+  var BANDS = window.GUFO_BANDS || ["5-7", "8-10", "media", "famiglia"];
   var DEFAULT_LANG = window.GUFO_DEFAULT_LANG || "it";
   var STORAGE_KEY = "gufo-perche-v2";
 
   var state = {
     lang: DEFAULT_LANG,
     sound: true,
-    band: null,    // fascia scelta: "5-7" | "8-10" | "media"
+    band: null,    // fascia scelta: "5-7" | "8-10" | "media" | "famiglia"
+    theme: null,   // tema scelto dentro la fascia (null = tutte le domande)
     choices: {},   // { fascia: { cardId: optionIndex } }
     current: 0,
     deferredPrompt: null
@@ -42,6 +43,7 @@
         lang: state.lang,
         sound: state.sound,
         band: state.band,
+        theme: state.theme,
         choices: state.choices
       }));
     } catch (e) { /* localStorage non disponibile: si gioca comunque */ }
@@ -56,6 +58,7 @@
         if (typeof data.lang === "string" && LANGS.indexOf(data.lang) !== -1) state.lang = data.lang;
         if (typeof data.sound === "boolean") state.sound = data.sound;
         if (typeof data.band === "string" && BANDS.indexOf(data.band) !== -1) state.band = data.band;
+        if (typeof data.theme === "string" || data.theme === null) state.theme = data.theme;
         if (data.choices && typeof data.choices === "object") {
           BANDS.forEach(function (b) {
             if (data.choices[b] && typeof data.choices[b] === "object") state.choices[b] = data.choices[b];
@@ -193,6 +196,14 @@
     html += '<ul class="about-tips">';
     a.tips.forEach(function (tip) { html += '<li>' + linkify(tip) + '</li>'; });
     html += '</ul>';
+    if (a.sheets && a.sheets.length) {
+      html += '<p class="about-sheets"><strong>' + escapeHtml(a.sheetsTitle || "") + '</strong><br>';
+      a.sheets.forEach(function (s, i) {
+        html += (i ? ' · ' : '') + '<a class="wiki-link" href="scheda.html?band=' + encodeURIComponent(s.band) +
+          '" target="_blank" rel="noopener noreferrer">' + escapeHtml(s.label) + '</a>';
+      });
+      html += '</p>';
+    }
     if (a.license) {
       html += '<p class="about-license">' + linkify(a.license) +
         ' <a class="wiki-link" href="LICENSE.md" target="_blank" rel="noopener noreferrer">' +
@@ -261,14 +272,31 @@
     return state.choices[key];
   }
 
-  function cards(key) {
-    var b = key || state.band;
-    return (b && bandData(b) && bandData(b).cards) || [];
+  /* Tema attivo: se non viene indicato, vale quello della fascia aperta. */
+  function themeFor(b, theme) {
+    return theme !== undefined ? theme : (b === state.band ? state.theme : null);
   }
 
-  function firstOpenIndex(key) {
+  function cards(key, theme) {
     var b = key || state.band;
-    var list = cards(b);
+    var list = (b && bandData(b) && bandData(b).cards) || [];
+    var th = themeFor(b, theme);
+    if (th) list = list.filter(function (c) { return c.theme === th; });
+    return list;
+  }
+
+  /* Etichette dei temi della fascia, nell'ordine in cui compaiono. */
+  function themesOfBand(key) {
+    var seen = [];
+    cards(key, null).forEach(function (c) {
+      if (c.theme && seen.indexOf(c.theme) === -1) seen.push(c.theme);
+    });
+    return seen;
+  }
+
+  function firstOpenIndex(key, theme) {
+    var b = key || state.band;
+    var list = cards(b, themeFor(b, theme));
     var chosen = state.choices[b] || {};
     for (var i = 0; i < list.length; i++) {
       if (chosen[list[i].id] === undefined) return i;
@@ -276,40 +304,40 @@
     return -1;
   }
 
-  function totalStars(key) {
+  function totalStars(key, theme) {
     var b = key || state.band;
     var sum = 0;
     var chosen = state.choices[b] || {};
-    cards(b).forEach(function (c) {
+    cards(b, themeFor(b, theme)).forEach(function (c) {
       var idx = chosen[c.id];
       if (idx !== undefined && c.options[idx]) sum += c.options[idx].stars;
     });
     return sum;
   }
 
-  function maxStars(key) {
-    return cards(key).reduce(function (acc, c) {
+  function maxStars(key, theme) {
+    return cards(key, theme).reduce(function (acc, c) {
       return acc + Math.max.apply(null, c.options.map(function (o) { return o.stars; }));
     }, 0);
   }
 
-  function doneCount(key) {
+  function doneCount(key, theme) {
     var b = key || state.band;
     var chosen = state.choices[b] || {};
     var n = 0;
-    cards(b).forEach(function (c) { if (chosen[c.id] !== undefined) n++; });
+    cards(b, themeFor(b, theme)).forEach(function (c) { if (chosen[c.id] !== undefined) n++; });
     return n;
   }
 
   function allDone() {
     var n = 0;
-    BANDS.forEach(function (b) { n += doneCount(b); });
+    BANDS.forEach(function (b) { n += doneCount(b, null); });
     return n;
   }
 
   function allStars() {
     var n = 0;
-    BANDS.forEach(function (b) { n += totalStars(b); });
+    BANDS.forEach(function (b) { n += totalStars(b, null); });
     return n;
   }
 
@@ -336,20 +364,20 @@
     $("homeStats").hidden = done === 0;
     $("resetBtn").hidden = done === 0;
     $("statStars").textContent = allStars();
-    $("statDone").textContent = done + " / " + BANDS.reduce(function (n, b) { return n + cards(b).length; }, 0);
+    $("statDone").textContent = done + " / " + BANDS.reduce(function (n, b) { return n + cards(b, null).length; }, 0);
 
     var chooser = $("bandChooser");
     chooser.innerHTML = "";
     BANDS.forEach(function (b, idx) {
       var meta = bandMeta(b);
-      var list = cards(b);
-      var d = doneCount(b);
+      var list = cards(b, null);
+      var d = doneCount(b, null);
       var finished = list.length > 0 && d === list.length;
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "band-card band-" + idx;
       btn.setAttribute("data-band", b);
-      var metaText = d + " / " + list.length + (d > 0 ? " · ★ " + totalStars(b) : "");
+      var metaText = d + " / " + list.length + (d > 0 ? " · ★ " + totalStars(b, null) : "");
       var go = finished ? t("toMap") : (d > 0 ? t("continue") : t("start"));
       btn.innerHTML =
         '<span class="band-badge"></span>' +
@@ -375,6 +403,7 @@
   function openBand(b) {
     if (!isBand(b)) return;
     state.band = b;
+    state.theme = null;
     state.current = 0;
     save();
     var open = firstOpenIndex(b);
@@ -387,10 +416,56 @@
     }
   }
 
+  /* Etichette dei temi: scegliendo un tema si gioca solo con le domande di quel tema. */
+  function addThemeChip(bar, theme, text) {
+    var chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "theme-chip";
+    chip.textContent = text;
+    var active = (theme || null) === (state.theme || null);
+    if (active) chip.classList.add("active");
+    chip.setAttribute("aria-pressed", active ? "true" : "false");
+    chip.addEventListener("click", function () {
+      playClick();
+      setTheme(theme);
+    });
+    bar.appendChild(chip);
+  }
+
+  function renderThemeBar() {
+    var bar = $("themeBar");
+    if (!bar) return;
+    bar.innerHTML = "";
+    if (!state.band) { bar.hidden = true; return; }
+    var themes = themesOfBand(state.band);
+    if (themes.length < 2) { bar.hidden = true; return; }
+    bar.hidden = false;
+    var label = document.createElement("span");
+    label.className = "theme-label";
+    label.textContent = t("chooseTheme");
+    bar.appendChild(label);
+    addThemeChip(bar, null, t("allThemes"));
+    themes.forEach(function (th) { addThemeChip(bar, th, th); });
+  }
+
+  function setTheme(theme) {
+    state.theme = theme || null;
+    save();
+    renderTrail();
+    var open = firstOpenIndex();
+    if (open === -1) {
+      renderFinale();
+      show("finaleScreen");
+    } else {
+      goTo(open);
+    }
+  }
+
   function renderTrail() {
     var list = cards();
     var nav = $("trail");
     nav.innerHTML = "";
+    renderThemeBar();
     if (!state.band) return;
     var open = firstOpenIndex();
     var reach = open === -1 ? list.length - 1 : open;
@@ -547,7 +622,8 @@
     var ratio = max > 0 ? got / max : 0;
     var rank = rankFor(ratio);
     var meta = bandMeta(state.band);
-    $("finaleRank").textContent = rank.name + " · " + (meta.label || "") + " · " + got + " / " + max + " ★";
+    var themePart = state.theme ? " · " + t("themeLabel") + ": " + state.theme : "";
+    $("finaleRank").textContent = rank.name + " · " + (meta.label || "") + themePart + " · " + got + " / " + max + " ★";
     $("finaleText").textContent = rank.text;
     $("finaleQuote").innerHTML = linkify(rank.quote);
 
@@ -711,6 +787,11 @@
     state.lang = detectLang();
     content = I18N[state.lang] || I18N[DEFAULT_LANG];
     document.documentElement.lang = state.lang;
+    if (state.theme) {
+      var savedList = (state.band && bandData(state.band).cards) || [];
+      var themeExists = savedList.some(function (c) { return c.theme === state.theme; });
+      if (!themeExists) state.theme = null;
+    }
     bindEvents();
     applyI18n();
     renderOwlAll();
