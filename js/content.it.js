@@ -21,7 +21,10 @@ window.GUFO_I18N.it = {
     continue: "Continua il sentiero",
     chooseBand: "Scegli il tuo sentiero",
     restart: "Azzera i progressi",
-    homeHint: "Tre sentieri: 5–7 anni, 8–10 anni, scuola media · Funziona anche senza internet · Si installa come app",
+    homeHint: "Quattro sentieri: 5–7 anni, 8–10 anni, scuola media e famiglia · Funziona anche senza internet · Si installa come app",
+    chooseTheme: "Tema:",
+    allThemes: "Tutti i temi",
+    themeLabel: "Tema",
     map: "Mappa",
     next: "Avanti",
     finish: "Vedi il finale",
@@ -42,7 +45,7 @@ window.GUFO_I18N.it = {
     offlineReady: "Pronto! Il gioco funziona anche senza internet."
   },
   about: {
-    p1: "Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
+    p1: "Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
     p2: "Non ci sono risposte da imparare a memoria. In ogni tappa si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge «Il perché del gufo»: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Così si allenano ascolto, empatia e pensiero critico.",
     whysTitle: "Filosofia, etica, morale: tre perché",
     whys: [
@@ -57,7 +60,15 @@ window.GUFO_I18N.it = {
       "Scegliete il sentiero adatto all’età: i più piccoli giocano volentieri con un adulto.",
       "Giocate insieme: chiedete «perché?» prima di scegliere.",
       "Non esiste una risposta sbagliata: ogni scelta riceve una spiegazione.",
-      "Riprendete i dilemmi a scuola o a cena per allenare il confronto."
+      "Riprendete i dilemmi a scuola o a cena per allenare il confronto.",
+      "Provate il sentiero Famiglia: 10 domande da giocare insieme, a tavola o in auto."
+    ],
+    sheetsTitle: "Schede didattiche stampabili",
+    sheets: [
+      { band: "5-7", label: "5–7 anni" },
+      { band: "8-10", label: "8–10 anni" },
+      { band: "media", label: "Scuola media" },
+      { band: "famiglia", label: "Famiglia" }
     ],
     license: "Gufo Perché è un progetto educativo gratuito e senza scopo di lucro. I contenuti e le immagini sono con licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 (CC BY-NC-SA 4.0); il codice con licenza MIT.",
     licenseLink: "Leggi la licenza completa",
@@ -84,6 +95,11 @@ window.GUFO_I18N.it = {
       label: "Scuola media",
       name: "Giovani pensatori",
       desc: "Le domande del nostro tempo: libertà, giustizia, ambiente, social media, identità, amore, guerra e pace, felicità."
+    },
+    "famiglia": {
+      label: "Famiglia",
+      name: "Insieme",
+      desc: "Dieci domande da giocare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, fiducia."
     }
   }
 };
