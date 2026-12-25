@@ -169,12 +169,13 @@ main {
   padding: 10px 16px 22px;
 }
 .footer p { margin: 0; }
-.footer-license {
+.footer-license, .footer-privacy {
   margin-top: 6px !important;
   font-size: .78rem;
   color: rgba(255,255,255,.58);
 }
-.footer-license .wiki-link:hover, .footer-license .wiki-link:focus-visible { color: var(--gold); }
+.footer-license .wiki-link:hover, .footer-license .wiki-link:focus-visible,
+.footer-privacy .wiki-link:hover, .footer-privacy .wiki-link:focus-visible { color: var(--gold); }
 
 /* ---------- schermata iniziale ---------- */
 .home {
