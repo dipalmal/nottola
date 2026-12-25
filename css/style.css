@@ -21,6 +21,8 @@
 
 * { box-sizing: border-box; }
 
+[hidden] { display: none !important; }
+
 html, body { margin: 0; padding: 0; }
 
 body {
@@ -246,6 +248,55 @@ main {
 .stat-num { font-size: 1.7rem; font-weight: 900; color: var(--gold); line-height: 1; }
 .stat-label { font-size: .8rem; font-weight: 700; color: rgba(255,255,255,.78); margin-top: 4px; }
 
+.bands-title {
+  margin: 4px 0 10px;
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: var(--gold);
+  letter-spacing: .03em;
+}
+
+.band-chooser {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.band-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  text-align: left;
+  width: 100%;
+  border: 3px solid rgba(255,255,255,.28);
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  border-radius: 20px;
+  padding: 14px 14px 12px;
+  cursor: pointer;
+  transition: transform .15s, background .15s, border-color .15s, box-shadow .15s;
+}
+.band-card:hover { transform: translateY(-3px); background: rgba(255,255,255,.2); box-shadow: 0 12px 22px rgba(0,0,0,.22); }
+.band-badge {
+  font-size: .74rem;
+  font-weight: 900;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.band-2 .band-badge { background: #8fe3c1; }
+.band-3 .band-badge { background: #c9b6ff; }
+.band-name { font-size: 1.12rem; font-weight: 900; line-height: 1.15; margin-top: 4px; }
+.band-desc { font-size: .84rem; line-height: 1.4; color: rgba(255,255,255,.82); flex: 1; }
+.band-foot { display: flex; flex-direction: column; gap: 2px; width: 100%; margin-top: 6px; }
+.band-meta { font-size: .78rem; font-weight: 700; color: rgba(255,255,255,.7); }
+.band-go { font-size: .9rem; font-weight: 900; color: var(--gold); }
+
 .home-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 
 .hint { margin: 18px 0 0; font-size: .85rem; color: rgba(255,255,255,.66); line-height: 1.5; }
@@ -306,6 +357,15 @@ main {
   transition: width .35s ease;
 }
 .progress-label { font-weight: 900; font-size: .95rem; color: var(--gold); min-width: 52px; text-align: right; }
+
+.game-band {
+  margin: 0 0 8px;
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.72);
+}
 
 .trail {
   display: flex;
@@ -585,6 +645,8 @@ main {
   .owl { width: min(230px, 62vw); }
   .hero-text { margin-left: auto; margin-right: auto; }
   .home-stats, .home-actions { justify-content: center; }
+  .bands-title { text-align: center; }
+  .band-chooser { grid-template-columns: 1fr; text-align: left; }
   .moon { right: 18%; top: 2%; width: 40px; height: 40px; }
 }
 
@@ -597,7 +659,8 @@ main {
   .card { border-radius: 22px; }
   .progress-row { gap: 8px; }
   .progress-label { min-width: 44px; font-size: .85rem; }
-  .trail-dot { width: 33px; height: 33px; font-size: .84rem; }
+  .trail-dot { width: 30px; height: 30px; font-size: .8rem; }
+  .trail { gap: 5px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
