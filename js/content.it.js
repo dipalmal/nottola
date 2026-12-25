@@ -50,7 +50,9 @@ window.GUFO_I18N.it = {
       { q: "Perché l’etica?", a: "Perché viviamo con altre persone. L’etica è la riflessione su come stare bene insieme: chiede «perché è giusto fare così?» e cerca risposte che valgano per tutti. Non è un elenco di buone maniere: è una domanda." },
       { q: "Perché la morale?", a: "Perché ognuno sente dentro di sé una voce che dice «questo si fa» o «questo non si fa». La morale è insieme le regole che una comunità si dà e il modo in cui le viviamo. La filosofia ci insegna a chiederci perché quelle regole esistono e se sono davvero giuste." }
     ],
-    p3: "Il gioco non raccoglie dati, non ha pubblicità e funziona anche senza internet. I progressi restano solo sul dispositivo. Si può installare come app sul telefono, sul tablet o sul computer.",
+    p3: "Il gioco non raccoglie dati, non usa cookie e non ha pubblicità: funziona anche senza internet.",
+    privacyLink: "Leggi la nota sui dati e sulla privacy",
+    p3More: "I progressi restano solo sul dispositivo. Si può installare come app sul telefono, sul tablet o sul computer.",
     tips: [
       "Scegliete il sentiero adatto all’età: i più piccoli giocano volentieri con un adulto.",
       "Giocate insieme: chiedete «perché?» prima di scegliere.",

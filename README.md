@@ -32,6 +32,7 @@ sw.js                         service worker (funzionamento offline)
 icons/                        icone dell’app
 .github/workflows/pages.yml   pubblicazione automatica su GitHub Pages
 LICENSE.md                    licenze del progetto (CC BY-NC-SA 4.0 per i contenuti, MIT per il codice)
+PRIVACY.md                    nota sui dati e sulla privacy (nessun dato raccolto, nessun cookie)
 ```
 
 Non ci sono dipendenze né passaggi di build: è un sito statico puro.
