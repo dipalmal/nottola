@@ -68,6 +68,12 @@ Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 3. Impostazioni di build: *Framework preset* = **None**, *Build command* = vuoto, *Build output directory* = `/`.
 4. Fai clic su **Save and Deploy**.
 
+## Privacy
+
+Il gioco **non raccoglie dati e non usa cookie**: niente account, niente pubblicità, niente strumenti di statistica o tracciamento. Stelle e tappe restano solo nel browser del dispositivo (`localStorage`) e si cancellano con «Azzera i progressi».
+
+La nota completa è in [`PRIVACY.md`](PRIVACY.md).
+
 ## Licenza
 
 Progetto educativo gratuito, senza pubblicità e senza scopo di lucro. I testi delle domande, delle spiegazioni e dei «perché del gufo» sono originali. Le idee dei filosofi sono raccontate con parole adatte all’età.
