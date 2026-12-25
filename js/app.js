@@ -1,4 +1,4 @@
-/* Gufo Perché — logica del gioco */
+/* Il Gufo Perché — logica del gioco */
 (function () {
   "use strict";
 
@@ -172,7 +172,7 @@
     $("soundIcon").textContent = state.sound ? "🔊" : "🔇";
     $("aboutBtn").setAttribute("aria-label", t("aboutTitle"));
     $("installBtn").setAttribute("aria-label", t("installTitle"));
-    document.title = "Gufo Perché — " + t("eyebrow");
+    document.title = "Il Gufo Perché — " + t("eyebrow");
   }
 
   function renderAbout() {
