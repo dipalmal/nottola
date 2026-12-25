@@ -1,6 +1,6 @@
 # Gufo Perché
 
-Gioco online educativo di **filosofia ed etica** per la scuola. Tre sentieri per fasce d’età — **5–7 anni**, **8–10 anni** e **scuola media** — con **30 domande ciascuno** (90 in tutto). Ogni domanda ha tre possibilità, una spiegazione e «Il perché del gufo». Installabile come **PWA** (app sul telefono, sul tablet o sul computer) e funziona anche senza internet. Lingua: italiano.
+Gioco online educativo di **filosofia ed etica** per la scuola. Tre sentieri per fasce d’età — **5–7 anni**, **8–10 anni** e **scuola media** — con **30 domande ciascuno** (90 in tutto), più il sentiero **Famiglia** con **10 domande** da giocare con un adulto. Ogni domanda ha tre possibilità, una spiegazione e «Il perché del gufo». Installabile come **PWA** (app sul telefono, sul tablet o sul computer) e funziona anche senza internet. Lingua: italiano.
 
 Il nome nasce da **Atena**, dea greca della sapienza, e dalla **civetta di Minerva** di Hegel, simbolo del pensiero che spicca il volo.
 
@@ -13,8 +13,11 @@ Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il to
 - **5–7 anni — «Primi perché»**: condividere, dire la verità, chiedere scusa, aspettare il proprio turno, avere coraggio, aiutare, prendersi cura. Frasi brevi e situazioni quotidiane.
 - **8–10 anni — «Piccoli filosofi»**: amicizia, verità, giustizia, regole, coraggio, diversità, natura, promesse, conoscenza, felicità, privacy, errore, inclusione, sogni.
 - **Scuola media — «Giovani pensatori»**: identità, social media, fake news, intelligenza artificiale, cyberbullismo, libertà, disobbedienza civile, punizione, guerra e pace, ambiente, diritti animali, felicità, potere, fede, dilemma del carrello, futuro.
+- **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura.
 
 A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano stelle (1 o 2) per ogni riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta dati.
+
+Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambiente…). Durante il gioco, sopra la mappa del sentiero, le etichette si possono toccare per giocare solo le domande di un tema; «Tutti i temi» riporta al sentiero completo.
 
 ## Struttura del progetto
 
@@ -26,7 +29,10 @@ js/content.it.js              interfaccia, informativa, ranghi e descrizione dei
 js/content.it.5-7.js          30 domande per 5–7 anni
 js/content.it.8-10.js         30 domande per 8–10 anni
 js/content.it.media.js        30 domande per la scuola media
-js/app.js                     logica del gioco, suoni, PWA
+js/content.it.famiglia.js     10 domande del sentiero Famiglia
+js/app.js                     logica del gioco, temi, suoni, PWA
+scheda.html                   scheda didattica stampabile (una per sentiero)
+js/scheda.js                  costruisce la scheda didattica da stampare
 manifest.webmanifest          manifest PWA
 sw.js                         service worker (funzionamento offline)
 icons/                        icone dell’app
@@ -36,6 +42,10 @@ PRIVACY.md                    nota sui dati e sulla privacy (nessun dato raccolt
 ```
 
 Non ci sono dipendenze né passaggi di build: è un sito statico puro.
+
+## Schede didattiche stampabili
+
+Per ogni sentiero c’è una scheda pronta da stampare: le domande con le tre possibilità e «Il perché del gufo». Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (per esempio `scheda.html?band=8-10`, `scheda.html?band=famiglia`). La pagina ha il pulsante «Stampa questa scheda» e uno stile di stampa dedicato.
 
 ## Modificare le domande
 
@@ -61,7 +71,7 @@ Se GitHub Pages risulta disattivato: **Settings → Pages → Build and deployme
 
 ### Alternativa: Cloudflare Pages
 
-Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
+Offre traffico statico sul pianoforte gratuito, HTTPS e dominio personalizzato.
 
 1. Crea un account su Cloudflare e vai in **Workers & Pages → Create → Pages → Connect to Git**.
 2. Scegli il repository `dipalmal/nottola`.
