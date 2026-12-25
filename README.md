@@ -1,4 +1,4 @@
-# Gufo Perché
+# Il Gufo Perché
 
 Gioco online educativo di **filosofia ed etica** per la scuola. Tre sentieri per fasce d’età — **5–7 anni**, **8–10 anni** e **scuola media** — con **30 domande ciascuno** (90 in tutto), più il sentiero **Famiglia** con **10 domande** da giocare con un adulto. Ogni domanda ha tre possibilità, una spiegazione e «Il perché del gufo». Installabile come **PWA** (app sul telefono, sul tablet o sul computer) e funziona anche senza internet. Lingua: italiano.
 

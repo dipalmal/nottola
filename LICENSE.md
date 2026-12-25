@@ -1,8 +1,8 @@
-# Licenza di Gufo Perché
+# Licenza del Gufo Perché
 
 Copyright © 2026 dipalmal — <https://github.com/dipalmal/nottola>
 
-Gufo Perché è un progetto educativo gratuito e senza scopo di lucro.
+Il Gufo Perché è un progetto educativo gratuito e senza scopo di lucro.
 Questa licenza vuole far circolare liberamente i contenuti per l’insegnamento e la divulgazione, senza consentirne lo sfruttamento commerciale.
 
 Il progetto ha due licenze, secondo il tipo di materiale:
@@ -64,5 +64,5 @@ La licenza MIT vale solo per il codice. I contenuti e le immagini restano sotto 
 
 - I testi delle domande, delle spiegazioni e dei «perché del gufo» sono originali. Le idee dei filosofi sono raccontate con parole nostre.
 - I nomi dei filosofi aprono le voci di Wikipedia in italiano (<https://it.wikipedia.org>). I testi di Wikipedia sono distribuiti con licenza CC BY-SA 4.0 e restano di Wikipedia e dei suoi autori.
-- Il nome e il logo «Gufo Perché» non possono essere usati per presentare versioni modificate come se fossero l’originale.
+- Il nome e il logo «Il Gufo Perché» non possono essere usati per presentare versioni modificate come se fossero l’originale.
 - Questo file non è un parere legale. Per dubbi su usi particolari, scrivi all’autore tramite GitHub.

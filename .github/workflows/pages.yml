@@ -1,4 +1,4 @@
-name: Publish Gufo Perché on GitHub Pages
+name: Publish Il Gufo Perché on GitHub Pages
 
 on:
   push:

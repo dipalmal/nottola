@@ -1,6 +1,6 @@
 # Nota sui dati e sulla privacy
 
-**Gufo Perché** è un gioco educativo per bambini e ragazzi. Rispetta la privacy fin dall’inizio: **non raccoglie dati e non usa cookie**.
+**Il Gufo Perché** è un gioco educativo per bambini e ragazzi. Rispetta la privacy fin dall’inizio: **non raccoglie dati e non usa cookie**.
 
 ## In breve
 
