@@ -186,7 +186,13 @@
     html += '<p>' + linkify(a.p3) + '</p>';
     html += '<ul class="about-tips">';
     a.tips.forEach(function (tip) { html += '<li>' + linkify(tip) + '</li>'; });
-    html += '</ul><p class="about-credit">' + linkify(a.credit) + '</p>';
+    html += '</ul>';
+    if (a.license) {
+      html += '<p class="about-license">' + linkify(a.license) +
+        ' <a class="wiki-link" href="LICENSE.md" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(a.licenseLink || "Licenza") + '</a></p>';
+    }
+    html += '<p class="about-credit">' + linkify(a.credit) + '</p>';
     $("aboutBody").innerHTML = html;
   }
 
