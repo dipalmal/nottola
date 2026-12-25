@@ -32,6 +32,7 @@ window.GUFO_I18N.it = {
     footer: "Ispirato ad Atena, dea della sapienza, e alla civetta di Minerva di Hegel.",
     footerLicense: "Progetto educativo gratuito e senza scopo di lucro.",
     footerLicenseLink: "Licenza: CC BY-NC-SA 4.0 · codice MIT",
+    footerPrivacyLink: "Nessun dato raccolto e nessun cookie: leggi la nota privacy",
     bestChoice: "Pensiero profondo!",
     goodChoice: "Buon pensiero!",
     confirmReset: "Vuoi davvero azzerare tutti i progressi? Le stelle di tutti i sentieri verranno azzerate.",
