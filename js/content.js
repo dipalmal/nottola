@@ -1,16 +1,13 @@
-/* Gufo Perché — registro delle lingue.
-   Ogni lingua vive in un file separato (content.<codice>.js) e si registra
-   dentro window.GUFO_I18N. */
+/* Gufo Perché — registro della lingua e dei percorsi.
+   Il gioco è solo in italiano: i testi stanno in content.it.js (interfaccia, informativa, ranghi, percorsi)
+   e in tre file per fascia d'età (content.it.<fascia>.js: le 30 domande).
+   Tutto si registra dentro window.GUFO_I18N. */
 window.GUFO_I18N = window.GUFO_I18N || {};
 
-window.GUFO_LANGS = ["it", "en", "es", "fr"];
+window.GUFO_LANGS = ["it"];
 
-window.GUFO_LANG_NAMES = {
-  it: "Italiano",
-  en: "English",
-  es: "Español",
-  fr: "Français"
-};
+/* Fasce d'età, dalla più piccola alla più grande. */
+window.GUFO_BANDS = ["5-7", "8-10", "media"];
 
-/* Lingua predefinita: italiano. */
+/* Lingua del gioco: italiano. */
 window.GUFO_DEFAULT_LANG = "it";

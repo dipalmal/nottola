@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Gufo Perché — Filosofia per bambini</title>
-  <meta name="description" content="Gufo Perché: giochi di filosofia ed etica per bambini della scuola primaria. Impara a farti grandi domande e a pensare con la tua testa.">
+  <title>Gufo Perché — Filosofia per bambini e ragazzi</title>
+  <meta name="description" content="Gufo Perché: giochi di filosofia ed etica per bambini e ragazzi. Tre sentieri (5–7 anni, 8–10 anni, scuola media) con 30 domande ciascuno. Impara a farti grandi domande e a pensare con la tua testa.">
   <meta name="theme-color" content="#2b2a5e">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Gufo Perché">
-  <meta property="og:title" content="Gufo Perché — Filosofia per bambini">
-  <meta property="og:description" content="Un gioco educativo per imparare a pensare: dilemmi, etica e grandi domande per la scuola primaria.">
+  <meta property="og:title" content="Gufo Perché — Filosofia per bambini e ragazzi">
+  <meta property="og:description" content="Un gioco educativo per imparare a pensare: dilemmi, etica e grandi domande per la scuola primaria e la scuola media.">
   <meta property="og:type" content="website">
 
   <link rel="manifest" href="manifest.webmanifest">
@@ -34,12 +34,6 @@
     </div>
 
     <div class="topbar-actions">
-      <div class="lang-switch" role="group" aria-label="Lingua / Language" id="langSwitch">
-        <button type="button" data-lang="it" title="Italiano">IT</button>
-        <button type="button" data-lang="en" title="English">EN</button>
-        <button type="button" data-lang="es" title="Español">ES</button>
-        <button type="button" data-lang="fr" title="Français">FR</button>
-      </div>
       <button type="button" class="icon-btn" id="installBtn" hidden data-i18n-title="installTitle" title="Installa il gioco">
         <span aria-hidden="true">⬇︎</span>
         <span class="install-label" data-i18n="install">Installa</span>
@@ -61,9 +55,9 @@
         <div class="moon" aria-hidden="true"></div>
       </div>
       <div class="hero">
-        <p class="eyebrow" data-i18n="eyebrow">Filosofia ed etica per la scuola primaria</p>
+        <p class="eyebrow" data-i18n="eyebrow">Filosofia ed etica per crescere</p>
         <h1 data-i18n="heroTitle">Ciao, sono Gufo Perché!</h1>
-        <p class="hero-text" data-i18n="heroText">Ti accompagno lungo un sentiero di domande. Non ci sono risposte da imparare a memoria: si vince quando si pensa bene!</p>
+        <p class="hero-text" data-i18n="heroText">Ti accompagno lungo un sentiero di domande. Scegli quello giusto per la tua età: non ci sono risposte da imparare a memoria, si vince quando si pensa bene!</p>
         <div class="home-stats" id="homeStats" hidden>
           <div class="stat">
             <span class="stat-num" id="statStars">0</span>
@@ -74,14 +68,12 @@
             <span class="stat-label" data-i18n="statDone">tappe fatte</span>
           </div>
         </div>
+        <h2 class="bands-title" data-i18n="chooseBand">Scegli il tuo sentiero</h2>
+        <div class="band-chooser" id="bandChooser"></div>
         <div class="home-actions">
-          <button type="button" class="btn btn-primary btn-big" id="startBtn">
-            <span data-i18n="start">Inizia il sentiero</span>
-            <span aria-hidden="true">→</span>
-          </button>
           <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="restart" hidden>Ricomincia da capo</button>
         </div>
-        <p class="hint" data-i18n="homeHint">Adatto dai 6 ai 10 anni · Funziona anche senza internet · Si installa come app</p>
+        <p class="hint" data-i18n="homeHint">Tre sentieri: 5–7 anni, 8–10 anni, scuola media · Funziona anche senza internet · Si installa come app</p>
       </div>
     </section>
 
@@ -90,8 +82,10 @@
       <div class="progress-row">
         <button type="button" class="btn btn-ghost btn-small" id="backHomeBtn">← <span data-i18n="map">Mappa</span></button>
         <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
-        <span class="progress-label" id="progressLabel">1 / 10</span>
+        <span class="progress-label" id="progressLabel">1 / 30</span>
       </div>
+
+      <p class="game-band" id="gameBand"></p>
 
       <nav class="trail" id="trail" aria-label="Tappe del sentiero"></nav>
 
@@ -172,9 +166,9 @@
 
   <script src="js/content.js"></script>
   <script src="js/content.it.js"></script>
-  <script src="js/content.en.js"></script>
-  <script src="js/content.es.js"></script>
-  <script src="js/content.fr.js"></script>
+  <script src="js/content.it.5-7.js"></script>
+  <script src="js/content.it.8-10.js"></script>
+  <script src="js/content.it.media.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
