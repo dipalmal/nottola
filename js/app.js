@@ -157,7 +157,7 @@
   function applyI18n() {
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
-      nodes[i].textContent = t(nodes[i].getAttribute("data-i18n"));
+      nodes[i].innerHTML = linkify(t(nodes[i].getAttribute("data-i18n")));
     }
     var titles = document.querySelectorAll("[data-i18n-title]");
     for (var j = 0; j < titles.length; j++) {
@@ -174,25 +174,67 @@
 
   function renderAbout() {
     var a = content.about;
-    var html = '<p>' + escapeHtml(a.p1) + '</p><p>' + escapeHtml(a.p2) + '</p>';
+    var html = '<p>' + linkify(a.p1) + '</p><p>' + linkify(a.p2) + '</p>';
     if (a.whys && a.whys.length) {
-      html += '<h3 class="about-whys-title">' + escapeHtml(a.whysTitle || "") + '</h3><div class="about-whys">';
+      html += '<h3 class="about-whys-title">' + linkify(a.whysTitle || "") + '</h3><div class="about-whys">';
       a.whys.forEach(function (w) {
-        html += '<div class="about-why"><p class="why-q">' + escapeHtml(w.q) + '</p>' +
-          '<p class="why-a">' + escapeHtml(w.a) + '</p></div>';
+        html += '<div class="about-why"><p class="why-q">' + linkify(w.q) + '</p>' +
+          '<p class="why-a">' + linkify(w.a) + '</p></div>';
       });
       html += '</div>';
     }
-    html += '<p>' + escapeHtml(a.p3) + '</p>';
+    html += '<p>' + linkify(a.p3) + '</p>';
     html += '<ul class="about-tips">';
-    a.tips.forEach(function (tip) { html += '<li>' + escapeHtml(tip) + '</li>'; });
-    html += '</ul><p class="about-credit">' + escapeHtml(a.credit) + '</p>';
+    a.tips.forEach(function (tip) { html += '<li>' + linkify(tip) + '</li>'; });
+    html += '</ul><p class="about-credit">' + linkify(a.credit) + '</p>';
     $("aboutBody").innerHTML = html;
   }
 
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  /* ---------- filosofi: link a Wikipedia (in una nuova scheda) ---------- */
+
+  /* Nome come compare nei testi -> voce di it.wikipedia.org */
+  var PHILOSOPHERS = {
+    "Socrate": "Socrate",
+    "Platone": "Platone",
+    "Aristotele": "Aristotele",
+    "Cartesio": "Cartesio",
+    "Kant": "Immanuel_Kant",
+    "Hegel": "Georg_Wilhelm_Friedrich_Hegel",
+    "Leibniz": "Gottfried_Wilhelm_Leibniz",
+    "Epicuro": "Epicuro",
+    "Seneca": "Seneca",
+    "Pascal": "Blaise_Pascal",
+    "Agostino": "Agostino_d%27Ippona",
+    "Tommaso d’Aquino": "Tommaso_d%27Aquino",
+    "Locke": "John_Locke",
+    "Hume": "David_Hume",
+    "Kierkegaard": "S%C3%B8ren_Kierkegaard",
+    "Simone de Beauvoir": "Simone_de_Beauvoir",
+    "Sartre": "Jean-Paul_Sartre",
+    "Hannah Arendt": "Hannah_Arendt",
+    "Peter Singer": "Peter_Singer",
+    "Matthew Lipman": "Matthew_Lipman",
+    "Bauman": "Zygmunt_Bauman"
+  };
+
+  /* Regex unica: i nomi più lunghi vengono prima, così «Simone de Beauvoir»
+     non viene spezzato in due link. */
+  var PHILO_NAMES = Object.keys(PHILOSOPHERS).sort(function (a, b) { return b.length - a.length; });
+  var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + PHILO_NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
+
+  /* Trasforma il testo semplice in HTML sicuro, con i link ai filosofi. */
+  function linkify(text) {
+    var safe = escapeHtml(text);
+    return safe.replace(PHILO_RE, function (match, before, name) {
+      if (!Object.prototype.hasOwnProperty.call(PHILOSOPHERS, name)) return match;
+      return before + '<a class="wiki-link" href="https://it.wikipedia.org/wiki/' + PHILOSOPHERS[name] +
+        '" target="_blank" rel="noopener noreferrer" title="' + escapeHtml(name) + ' su Wikipedia">' + name + '</a>';
     });
   }
 
@@ -435,11 +477,11 @@
     var starRow = opt.stars === 2 ? "★★" : "★☆";
     $("feedbackStars").textContent = (opt.stars === 2 ? t("bestChoice") : t("goodChoice")) + " " + starRow;
     $("feedbackStars").className = "feedback-stars " + (opt.stars === 2 ? "best" : "good");
-    $("feedbackText").textContent = opt.feedback;
+    $("feedbackText").innerHTML = linkify(opt.feedback);
     var whyBox = $("feedbackWhy");
     if (c.why && whyBox) {
-      $("feedbackWhyQ").textContent = c.why.q;
-      $("feedbackWhyA").textContent = c.why.a;
+      $("feedbackWhyQ").innerHTML = linkify(c.why.q);
+      $("feedbackWhyA").innerHTML = linkify(c.why.a);
       whyBox.hidden = false;
     } else if (whyBox) {
       whyBox.hidden = true;
@@ -495,7 +537,7 @@
     var meta = bandMeta(state.band);
     $("finaleRank").textContent = rank.name + " · " + (meta.label || "") + " · " + got + " / " + max + " ★";
     $("finaleText").textContent = rank.text;
-    $("finaleQuote").textContent = rank.quote;
+    $("finaleQuote").innerHTML = linkify(rank.quote);
 
     var round = Math.round(ratio * 5);
     var starsHtml = "";
