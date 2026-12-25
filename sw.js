@@ -1,7 +1,7 @@
 /* Gufo Perché — service worker
    Strategia: cache-first per i file del gioco, con aggiornamento in background
    quando si è online. Cambia VERSIONE ogni volta che pubblichi modifiche. */
-var VERSION = "gufo-perche-v1.3.3";
+var VERSION = "gufo-perche-v1.3.5";
 var APP_SHELL = [
   "./",
   "./index.html",
@@ -51,21 +51,30 @@ self.addEventListener("fetch", function (event) {
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  /* Pagine: prima la cache, poi la rete (e si aggiorna la cache). */
+  /* Pagine del gioco: prima la cache, poi la rete (e si aggiorna la cache).
+     Solo la home: gli altri file aperti come pagina (es. LICENSE.md) seguono
+     la regola dei file statici qui sotto. */
   if (req.mode === "navigate") {
-    event.respondWith(
-      caches.match("./index.html").then(function (cached) {
-        var fresh = fetch(req).then(function (res) {
-          if (res && res.ok) {
-            var copy = res.clone();
-            caches.open(VERSION).then(function (cache) { cache.put("./index.html", copy); });
-          }
-          return res;
-        }).catch(function () { return cached; });
-        return cached || fresh;
-      })
-    );
-    return;
+    var appRoot = new URL("./", self.location.href).href;
+    var appIndex = new URL("./index.html", self.location.href).href;
+    var target = new URL(req.url);
+    target.search = "";
+    target.hash = "";
+    if (target.href === appRoot || target.href === appIndex) {
+      event.respondWith(
+        caches.match("./index.html").then(function (cached) {
+          var fresh = fetch(req).then(function (res) {
+            if (res && res.ok) {
+              var copy = res.clone();
+              caches.open(VERSION).then(function (cache) { cache.put("./index.html", copy); });
+            }
+            return res;
+          }).catch(function () { return cached; });
+          return cached || fresh;
+        })
+      );
+      return;
+    }
   }
 
   /* File statici: cache-first con aggiornamento in background. */
