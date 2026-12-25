@@ -615,6 +615,18 @@ main {
 .about-tips li { margin-bottom: 6px; }
 .about-credit { font-size: .88rem; color: var(--ink-soft); border-top: 2px dashed #e6d6b4; padding-top: 12px; }
 
+/* Link ai filosofi su Wikipedia */
+.wiki-link {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.wiki-link:hover, .wiki-link:focus-visible { color: #b45309; text-decoration-thickness: 2.5px; }
+.wiki-link:focus-visible { outline: 3px solid var(--gold-deep); outline-offset: 2px; border-radius: 4px; }
+
 /* ---------- toast ---------- */
 .toast {
   position: fixed;
