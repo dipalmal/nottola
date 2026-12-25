@@ -82,7 +82,7 @@ Se GitHub Pages risulta disattivato: **Settings → Pages → Build and deployme
 
 ### Alternativa: Cloudflare Pages
 
-Offre traffico statico sul pianoforte gratuito, HTTPS e dominio personalizzato.
+Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 1. Crea un account su Cloudflare e vai in **Workers & Pages → Create → Pages → Connect to Git**.
 2. Scegli il repository `dipalmal/nottola`.
