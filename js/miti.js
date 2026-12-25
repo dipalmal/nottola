@@ -1,5 +1,5 @@
 /* Gufo Perché — sezione «I miti della filosofia» (miti.html).
-   Mostra i dieci miti e ricorda quali sono già stati letti. */
+   Mostra i dodici miti e ricorda quali sono già stati letti. */
 (function () {
   "use strict";
 
@@ -17,7 +17,8 @@
     "Omero": "Omero",
     "Plutarco": "Plutarco",
     "Socrate": "Socrate",
-    "Aristotele": "Aristotele"
+    "Aristotele": "Aristotele",
+    "Camus": "Albert_Camus"
   };
   var NAMES = Object.keys(PHILOSOPHERS).sort(function (a, b) { return b.length - a.length; });
   var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
