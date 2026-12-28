@@ -15,7 +15,7 @@
     cards: [
       {
         id: "pandora", icon: "🏺", theme: "Speranza", band: "5-7", source: "Esiodo, Le opere e i giorni",
-        title: "La scatola di Pandora",
+        title: "Il vaso di Pandora",
         story: "Tanto tempo fa, sulla Terra, gli uomini non conoscevano il fuoco. Prometeo lo rubò agli dèi per donarlo a loro. Zeus, il re degli dèi, si arrabbiò e mandò sulla Terra Pandora, una ragazza curiosa, con un vaso chiuso. «Non aprirlo mai», le disse. Pandora resistette a lungo, ma un giorno la curiosità vinse: sollevò il coperchio. Fuori uscirono mille mali: la malattia, la fame, la paura. Pandora richiuse il vaso di scatto, ma dentro era rimasta una sola cosa: la speranza.",
         idea: "Anche quando tutto sembra perduto, la speranza resta.",
         why: { q: "Perché la speranza è l’ultima cosa che resta?", a: "Perché aiuta a non smettere di provare. Esiodo, il poeta greco che raccontò questo mito, immagina che nel vaso di Pandora ci fosse anche la speranza: non per finta, ma perché senza di lei i mali sarebbero troppo pesanti. La speranza non cancella i problemi: dà la forza di affrontarli un giorno alla volta." },
