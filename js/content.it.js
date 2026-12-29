@@ -37,7 +37,7 @@ window.GUFO_I18N.it = {
     footer: "Ispirato ad Atena, dea della sapienza, e alla civetta di Minerva di Hegel.",
     footerLicense: "Progetto educativo gratuito e senza scopo di lucro.",
     footerLicenseLink: "Licenza: CC BY-NC-SA 4.0 · codice MIT",
-    footerPrivacyLink: "Nessun dato raccolto e nessun cookie: leggi la nota privacy",
+    footerPrivacyLink: "Nessun cookie: statistiche aggregate con GoatCounter · leggi la nota privacy",
     bestChoice: "Pensiero profondo!",
     goodChoice: "Buon pensiero!",
     confirmReset: "Vuoi davvero azzerare tutti i progressi? Le stelle di tutti i sentieri verranno azzerate.",
@@ -55,7 +55,7 @@ window.GUFO_I18N.it = {
       { q: "Perché l’etica?", a: "Perché viviamo con altre persone. L’etica è la riflessione su come stare bene insieme: chiede «perché è giusto fare così?» e cerca risposte che valgano per tutti. Non è un elenco di buone maniere: è una domanda." },
       { q: "Perché la morale?", a: "Perché ognuno sente dentro di sé una voce che dice «questo si fa» o «questo non si fa». La morale è insieme le regole che una comunità si dà e il modo in cui le viviamo. La filosofia ci insegna a chiederci perché quelle regole esistono e se sono davvero giuste." }
     ],
-    p3: "Il gioco non raccoglie dati, non usa cookie e non ha pubblicità: funziona anche senza internet.",
+    p3: "Non raccogliamo dati personali, non usiamo cookie e non c’è pubblicità: il gioco funziona anche senza internet. Per sapere quante visite ricevono le pagine usiamo GoatCounter, un servizio di statistiche che conta le visite in forma aggregata, senza cookie e senza identificativi.",
     privacyLink: "Leggi la nota sui dati e sulla privacy",
     p3More: "I progressi restano solo sul dispositivo. Si può installare come app sul telefono, sul tablet o sul computer.",
     tips: [
