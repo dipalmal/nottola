@@ -17,7 +17,7 @@ Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il to
 - **Scuola media — «Giovani pensatori»**: identità, social media, fake news, intelligenza artificiale, cyberbullismo, libertà, disobbedienza civile, punizione, guerra e pace, ambiente, diritti animali, felicità, potere, fede, dilemma del carrello, futuro.
 - **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura.
 
-A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano stelle (1 o 2) per ogni riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta dati.
+A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano stelle (1 o 2) per ogni riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
 
 Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambiente…). Durante il gioco, sopra la mappa del sentiero, le etichette si possono toccare per giocare solo le domande di un tema; «Tutti i temi» riporta al sentiero completo.
 
@@ -43,7 +43,7 @@ sw.js                         service worker (funzionamento offline)
 icons/                        icone dell’app
 .github/workflows/pages.yml   pubblicazione automatica su GitHub Pages
 LICENSE.md                    licenze del progetto (CC BY-NC-SA 4.0 per i contenuti, MIT per il codice)
-PRIVACY.md                    nota sui dati e sulla privacy (nessun dato raccolto, nessun cookie)
+PRIVACY.md                    nota sui dati e sulla privacy (nessun dato personale, nessun cookie, statistiche con GoatCounter)
 ```
 
 Non ci sono dipendenze né passaggi di build: è un sito statico puro.
@@ -91,7 +91,7 @@ Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 ## Privacy
 
-Il gioco **non raccoglie dati e non usa cookie**: niente account, niente pubblicità, niente strumenti di statistica o tracciamento. Stelle e tappe restano solo nel browser del dispositivo (`localStorage`) e si cancellano con «Azzera i progressi».
+Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle e tappe restano solo nel browser del dispositivo (`localStorage`) e si cancellano con «Azzera i progressi».
 
 La nota completa è in [`PRIVACY.md`](PRIVACY.md).
 

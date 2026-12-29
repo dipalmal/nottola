@@ -38,7 +38,7 @@
 
   function footHtml() {
     return '<footer class="scheda-foot">' +
-      '<p><strong>Il Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza raccolta dati. ' +
+      '<p><strong>Il Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza cookie; statistiche di visita aggregate con GoatCounter. ' +
       'I testi sono originali: contenuti con licenza CC BY-NC-SA 4.0, codice con licenza MIT. ' +
       '<a href="LICENSE.md" target="_blank" rel="noopener noreferrer">Licenza</a> · ' +
       '<a href="PRIVACY.md" target="_blank" rel="noopener noreferrer">Nota privacy</a>. ' +
