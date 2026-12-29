@@ -91,7 +91,7 @@ Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 ## Privacy
 
-Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle e tappe restano solo nel browser del dispositivo (`localStorage`) e si cancellano con «Azzera i progressi».
+Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle e tappe restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. Dove sono e come cancellarli è spiegato in [`PRIVACY.md`](PRIVACY.md).
 
 La nota completa è in [`PRIVACY.md`](PRIVACY.md).
 

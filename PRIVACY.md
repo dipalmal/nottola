@@ -23,12 +23,29 @@ Quando c’è internet, la pagina carica lo script `https://gc.zgo.at/count.js` 
 
 ## Cosa resta sul dispositivo
 
-Le stelle e le tappe fatte si salvano **solo nel browser del dispositivo** (memoria locale del browser, `localStorage`), per farti ritrovare i progressi quando torni. Questi dati:
+Le stelle e le tappe fatte si salvano **solo nel browser del dispositivo** (memoria locale del browser, `localStorage`), per farti ritrovare i progressi quando torni. Il gioco usa due voci:
+
+- `gufo-perche-v2` — lingua, suono, fascia d’età, tema scelto, risposte date, stelle e tappe;
+- `gufo-perche-miti-v1` — quali miti della filosofia sono già stati letti.
+
+Queste voci non sono file separati e non stanno nella cache: sono chiavi dentro il database della memoria locale del browser. Per vederle, per esempio in Chrome o Edge, apri gli strumenti per sviluppatori (F12) → **Applicazione** → **Local Storage** → `dipalmal.github.io/nottola`. Questi dati:
 
 - non escono dal dispositivo e non arrivano a nessuno;
-- si possono cancellare con «Azzera i progressi» nel gioco, oppure cancellando i dati del sito dal browser.
+- si possono cancellare con «Azzera i progressi» nel gioco (cancella `gufo-perche-v2`), oppure svuotando i dati del sito dal browser (cancella anche `gufo-perche-miti-v1`).
 
-Anche il funzionamento senza internet salva nel browser una copia dei file del gioco (cache del service worker). Anche questa copia resta sul dispositivo.
+Per svuotare i dati del sito dal browser:
+
+- **Chrome / Edge su computer**: apri il sito, fai clic sull’icona a sinistra dell’indirizzo (lucchetto o «Controlli sito») → **Dati dei siti** → **Elimina dati**. Oppure Impostazioni → Privacy e sicurezza → Dati dei siti → cerca `dipalmal.github.io` → Elimina.
+- **Firefox**: icona del lucchetto nella barra dell’indirizzo → **Cancella dati del sito** (oppure Impostazioni → Privacy e sicurezza → Gestisci dati → cerca il sito → Rimuovi).
+- **Safari su Mac**: menu Safari → Impostazioni → Privacy → Gestisci dati sito web → seleziona il sito → Rimuovi.
+- **Chrome su Android**: tocca l’icona accanto all’indirizzo → **Info sito** → **Elimina dati**.
+- **Safari su iPhone**: Impostazioni → Safari → Avanzate → Dati siti web → cerca il sito → Elimina.
+
+Svuotare i dati del sito cancella anche la copia dei file del gioco per l’uso senza internet (cache del service worker). Svuotare solo la cache del browser, invece, non cancella i progressi.
+
+## Uso senza internet
+
+Il funzionamento senza internet salva nel browser una copia dei file del gioco (cache del service worker). Anche questa copia resta sul dispositivo e si cancella svuotando i dati del sito dal browser.
 
 ## Link a Wikipedia
 
