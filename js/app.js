@@ -507,6 +507,23 @@
     renderTrail();
   }
 
+  var optionOrders = {};
+
+  function optionOrder(band, c) {
+    var key = band + ":" + c.id;
+    if (!optionOrders[key]) {
+      var order = c.options.map(function (_, idx) { return idx; });
+      for (var k = order.length - 1; k > 0; k--) {
+        var j = Math.floor(Math.random() * (k + 1));
+        var tmp = order[k];
+        order[k] = order[j];
+        order[j] = tmp;
+      }
+      optionOrders[key] = order;
+    }
+    return optionOrders[key];
+  }
+
   function renderCard(i, scrollToCard) {
     var c = cards()[i];
     if (!c) return;
@@ -525,11 +542,12 @@
     var chosen = state.choices[state.band] ? state.choices[state.band][c.id] : undefined;
     var optionsEl = $("options");
     optionsEl.innerHTML = "";
-    c.options.forEach(function (opt, oi) {
+    optionOrder(state.band, c).forEach(function (oi, pos) {
+      var opt = c.options[oi];
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "option";
-      var letter = String.fromCharCode(65 + oi);
+      var letter = String.fromCharCode(65 + pos);
       btn.innerHTML = '<span class="option-letter" aria-hidden="true">' + letter + "</span>" +
         '<span class="option-text"></span>';
       btn.querySelector(".option-text").textContent = opt.text;
