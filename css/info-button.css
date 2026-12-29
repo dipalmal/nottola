@@ -1,0 +1,24 @@
+/* Pulsante informazioni: ben visibile in alto a destra */
+#aboutBtn {
+  background: var(--gold);
+  border-color: transparent;
+  color: var(--ink);
+  padding: 8px 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+}
+#aboutBtn:hover { background: #ffd66b; }
+.info-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--gold);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 900;
+  font-size: 1.05rem;
+  line-height: 1;
+  padding-top: 1px;
+}

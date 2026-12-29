@@ -1,12 +1,13 @@
 /* Il Gufo Perché — service worker
    Strategia: cache-first per i file del gioco, con aggiornamento in background
    quando si è online. Cambia VERSIONE ogni volta che pubblichi modifiche. */
-var VERSION = "gufo-perche-v1.7.3";
+var VERSION = "gufo-perche-v1.7.4";
 var APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./css/style.css",
+  "./css/info-button.css",
   "./js/content.js",
   "./js/content.it.js",
   "./js/content.it.5-7.js",
