@@ -8,8 +8,8 @@
       question: "Si può giocare insieme con un solo giocattolo?",
       why: { q: "Perché condividere fa stare bene in due?", a: "Perché un gioco condiviso si moltiplica: la gioia non si divide, cresce. Anche Aristotele diceva che un amico è un altro noi stessi." },
       options: [
-        { text: "Sì, giochiamo insieme: tu spingi il camion e io faccio la strada.", stars: 2, feedback: "Bravissimo! Così il gioco è più bello: si sta bene in due e nessuno resta con le mani vuote." },
-        { text: "No, è mio e gioco solo io.", stars: 1, feedback: "Chi gioca sempre da solo si diverte... ma si stanca presto. Prova a immaginare come si sente il bambino che resta lì." },
+        { text: "Sì, giochiamo insieme.", stars: 2, feedback: "Bravissimo! Così il gioco è più bello: si sta bene in due e nessuno resta con le mani vuote." },
+        { text: "No, è mio: gioco solo io e non voglio prestarlo.", stars: 1, feedback: "Chi gioca sempre da solo si diverte... ma si stanca presto. Prova a immaginare come si sente il bambino che resta lì." },
         { text: "Ti presto il camioncino per un po’, poi me lo ridai.", stars: 2, feedback: "Prestare è un bel gesto! La prossima volta provate a giocare insieme: il camion ha bisogno di due autisti." }
       ]
     },
@@ -316,9 +316,9 @@
       question: "Che cosa si può fare quando arriva la rabbia?",
       why: { q: "Perché la rabbia si può imparare a gestire?", a: "Perché la rabbia è un’emozione forte che arriva a tutti. Non è sbagliata: può dirci che qualcosa ci dà fastidio. Ma si può esprimere con le parole invece che con le mani." },
       options: [
-        { text: "Respiro piano, conto fino a dieci e dico: «Mi è dispiaciuto, ci avevo lavorato tanto».", stars: 2, feedback: "Bravissimo! Respirare e dire la rabbia con le parole è da veri saggi." },
-        { text: "Spingo l’amico e gli urlo contro.", stars: 1, feedback: "La rabbia è forte, lo sappiamo. Ma spingere fa male all’amico e non ricostruisce il castello. Prova a dirlo con le parole." },
-        { text: "Sto zitto e tengo la rabbia dentro.", stars: 1, feedback: "Tenere la rabbia dentro fa stare male. Meglio dirla con parole, o chiedere aiuto a un grande." }
+        { text: "Respiro e dico: «Mi è dispiaciuto».", stars: 2, feedback: "Bravissimo! Respirare e dire la rabbia con le parole è da veri saggi." },
+        { text: "Spingo l’amico e gli urlo contro: mi ha rovinato il lavoro.", stars: 1, feedback: "La rabbia è forte, lo sappiamo. Ma spingere fa male all’amico e non ricostruisce il castello. Prova a dirlo con le parole." },
+        { text: "Sto zitto e tengo la rabbia dentro, ma poi mi passa.", stars: 1, feedback: "Tenere la rabbia dentro fa stare male. Meglio dirla con parole, o chiedere aiuto a un grande." }
       ]
     },
     {
