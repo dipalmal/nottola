@@ -80,10 +80,10 @@
       ]
     },
     {
-      id: "aiuto", icon: "🍽️", theme: "Aiutare", title: "Il letto disfatto",
+      id: "aiuto", icon: "🍽️", theme: "Aiutare", title: "Apparecchiare la tavola",
       situation: "La mamma ti chiede: «Mi aiuti ad apparecchiare?» Tu stai guardando il tuo cartone preferito.",
       question: "Perché in casa si aiutano tutti?",
-      why: { q: "Perché in casa si aiutano tutti?", a: "Perché una casa è come una squadra: ognuno fa un pezzo. Aiutare non è un castigo: è dire «sono parte di questa famiglia». Le cose fatte insieme pesano meno." },
+      why: { q: "Perché aiutare è un gesto d’amore?", a: "Perché una casa è come una squadra: ognuno fa un pezzo. Aiutare non è un castigo: è dire «sono parte di questa famiglia»." },
       options: [
         { text: "Metto in pausa il cartone: apparecchio con la mamma e poi lo riprendo.", stars: 2, feedback: "Bravo! Così aiuti la mamma e il cartone lo vedi dopo. In casa ognuno dà una mano." },
         { text: "Dico: «Dopo, dopo!» e continuo a guardare la TV.", stars: 1, feedback: "«Dopo» a volte diventa «mai»! Un minuto di aiuto fa felice la mamma e la casa va più veloce." },
@@ -97,7 +97,7 @@
       why: { q: "Perché si aiuta chi è più piccolo?", a: "Perché chi è più piccolo ha bisogno di più aiuto. Prendersi cura dei più piccoli si chiama «solidarietà». Una comunità è giusta quando protegge i più deboli." },
       options: [
         { text: "Mi avvicino, lo aiuto ad alzarsi e chiedo se sta bene.", stars: 2, feedback: "Sei un vero amico! Aiutare chi è più piccolo è un grande gesto di cuore." },
-        { text: "Rido insieme ai miei amici.", stars: 1, feedback: "Ridere fa ridere anche chi cade. Ma quella risata fa male: prova a pensare come ti sentiresti tu al posto suo." },
+        { text: "Rido insieme ai miei amici.", stars: 1, feedback: "Ridere di chi è caduto fa male: prova a pensare come ti sentiresti tu al posto suo." },
         { text: "Vado via e faccio finta di non vedere.", stars: 1, feedback: "Non ridi, e va già bene. Ma il bambino è ancora a terra: basta una mano per fare la differenza." }
       ]
     },
@@ -127,7 +127,7 @@
       id: "promessa", icon: "🤞", theme: "Promesse", title: "La promessa della merenda",
       situation: "Hai promesso alla mamma: «Dopo la merenda riordino i giochi». Poi il tuo amico ti chiama a giocare fuori.",
       question: "Perché mantenere una promessa è importante?",
-      why: { q: "Perché mantenere una promessa è importante?", a: "Perché una promessa è una parola data. Se la mantieni, gli altri sanno che possono fidarsi di te. La fiducia è come un castello di sabbia: si costruisce piano e si può rovinare in un attimo." },
+      why: { q: "Perché una promessa è una parola data?", a: "Perché se la mantieni, gli altri sanno che possono fidarsi di te. La fiducia si costruisce piano e si può rovinare in un attimo." },
       options: [
         { text: "Prima riordino, poi vado a giocare.", stars: 2, feedback: "Bravissimo! Mantieni la promessa e l’amico ti aspetta: le promesse servono proprio a questo." },
         { text: "Vado a giocare: i giochi li riordino stasera.", stars: 1, feedback: "L’amico ti aspetta, ma la promessa? Mantenere la parola è ciò che fa crescere la fiducia." },
@@ -160,7 +160,7 @@
       id: "squadra", icon: "⚽", theme: "Squadra", title: "Passare la palla",
       situation: "State giocando a calcio. Il compagno di squadra è libero e tu hai la palla. Se tiri tu, forse fai gol.",
       question: "Perché si passa la palla ai compagni?",
-      why: { q: "Perché si passa la palla ai compagni?", a: "Perché una squadra vince insieme: nessuno è più importante degli altri. Passare la palla vuol dire fidarsi degli altri. E fidarsi è una delle cose più belle dell’amicizia." },
+      why: { q: "Perché vincere insieme è più bello?", a: "Perché una squadra vince insieme: nessuno è più importante degli altri. Passare la palla vuol dire fidarsi degli altri." },
       options: [
         { text: "Passo la palla al compagno che è libero.", stars: 2, feedback: "Bel passaggio! In una squadra si vince insieme, e l’amico ricorderà che ti sei fidato di lui." },
         { text: "Tiro io: voglio fare gol!", stars: 1, feedback: "Ti piace segnare, è normale! Ma se passi la palla, a volte nasce un gol ancora più bello, fatto in due." },
@@ -204,7 +204,7 @@
       id: "acqua", icon: "💧", theme: "Ambiente", title: "Il rubinetto",
       situation: "Ti lavi le mani e l’acqua continua a scorrere. Fuori c’è il sole e vuoi andare a giocare.",
       question: "Perché non si deve lasciare l’acqua aperta?",
-      why: { q: "Perché non si deve lasciare l’acqua aperta?", a: "Perché l’acqua è un bene prezioso: in alcuni posti del mondo non c’è. Chiudere il rubinetto è un piccolo gesto per il pianeta, che è la casa di tutti." },
+      why: { q: "Perché l’acqua è un bene di tutti?", a: "Perché in alcuni posti del mondo non c’è. Chiudere il rubinetto è un piccolo gesto per il pianeta, che è la casa di tutti." },
       options: [
         { text: "Chiudo il rubinetto e vado a giocare.", stars: 2, feedback: "Piccolo gesto, grande risultato! Così l’acqua resta per tutti e per il pianeta." },
         { text: "Lascio aperto: tanto l’acqua è tanta.", stars: 1, feedback: "L’acqua sembra tanta, ma non è infinita. In alcuni posti i bambini non ne hanno: chiuderla è un gesto di rispetto." },
@@ -250,18 +250,18 @@
       question: "Che cosa si fa quando qualcuno è in difficoltà?",
       why: { q: "Perché aiutare chi è in difficoltà?", a: "Perché un giorno anche noi avremo bisogno di aiuto. Aiutare è un gesto di gentilezza che fa bene a chi riceve e a chi dona. I filosofi la chiamano «solidarietà»." },
       options: [
-        { text: "Mi fermo e le chiedo: «Signora, la aiuto a portare la busta?»", stars: 2, feedback: "Che bel cuore! Un piccolo aiuto può rendere bellissima la giornata di una persona." },
+        { text: "Mi fermo e chiedo a mamma o papà di aiutarla a portare la busta.", stars: 2, feedback: "Che bel cuore! Un bambino da solo non deve aiutare un estraneo: chiama un adulto, che può farlo in sicurezza." },
         { text: "Passo avanti: ho fretta di andare al parco.", stars: 1, feedback: "Il parco ti aspetta, è vero. Ma la signora riposa lì: un minuto del tuo tempo le farebbe molto bene." },
         { text: "La guardo e continuo per la mia strada.", stars: 1, feedback: "Magari è stanca e non chiede aiuto per timidezza. Provare a offrirlo è un bel gesto." }
       ]
     },
     {
-      id: "dolce", icon: "🍭", theme: "Temperanza", title: "Le caramelle",
+      id: "dolce", icon: "🍭", theme: "Limiti", title: "Le caramelle",
       situation: "Hai trovato un sacchetto di caramelle e vorresti mangiarle tutte. La mamma dice: «Troppe caramelle fanno male ai denti».",
       question: "Si può fare sempre quello che si vuole?",
-      why: { q: "Perché non si può fare sempre quello che si vuole?", a: "Perché il nostro corpo ha bisogno di cure e di limiti. Dire «no» a una voglia, a volte, è un modo di voler bene a sé stessi. Si chiama «temperanza»: godere delle cose senza esagerare." },
+      why: { q: "Perché non si può fare sempre quello che si vuole?", a: "Perché il nostro corpo ha bisogno di cure e di limiti. Dire «no» a una voglia, a volte, è un modo di voler bene a sé stessi." },
       options: [
-        { text: "Ne mangio due e lascio le altre per un altro giorno.", stars: 2, feedback: "Ottima scelta! Godersi un dolce senza esagerare si chiama «temperanza»: i denti ringraziano." },
+        { text: "Ne mangio due e lascio le altre per un altro giorno.", stars: 2, feedback: "Ottima scelta! Godersi un dolce senza esagerare fa bene: i denti ringraziano." },
         { text: "Le mangio tutte di nascosto.", stars: 1, feedback: "I denti non lo sanno... ma lo scopriranno! Imparare a dire «basta» a volte è un modo di voler bene a sé stessi." },
         { text: "Le mangio tutte e dico che non le ho viste.", stars: 1, feedback: "Due cose sbagliate insieme: troppo dolce e una bugia. Meglio poche caramelle e la verità." }
       ]
@@ -284,7 +284,7 @@
       why: { q: "Perché a volte si è gelosi di un amico?", a: "Perché vedere qualcosa che desideriamo fa nascere un pizzico di invidia. È normale! I filosofi ci insegnano a guardare quello che abbiamo di nostro, invece di desiderare solo quello degli altri." },
       options: [
         { text: "Gli dico: «Che bel giocattolo! Posso giocarci con te?»", stars: 2, feedback: "Bella idea! Insieme il giocattolo è ancora più bello, e la gelosia se ne va." },
-        { text: "Gli dico: «Il tuo giocattolo è brutto!»", stars: 1, feedback: "La tristezza a volte fa dire cose che non pensi. Il giocattolo è bello: provaci a giocarci insieme." },
+        { text: "Gli dico: «Il tuo giocattolo è brutto!»", stars: 1, feedback: "La tristezza a volte fa dire cose che non pensi. Il giocattolo è bello: prova a giocarci insieme." },
         { text: "Prendo il giocattolo senza chiedere e lo porto a casa.", stars: 1, feedback: "Prendere senza chiedere non è giusto: il giocattolo è del tuo amico. Chiedere «posso?» è più semplice e più bello." }
       ]
     },
@@ -325,7 +325,7 @@
       id: "perche", icon: "✨", theme: "Curiosità", title: "I perché",
       situation: "Stai guardando il cielo e chiedi: «Perché il cielo è azzurro? Perché le stelle si vedono di notte? Perché si muore?» Un adulto ti dice: «Basta domande!»",
       question: "Perché le domande sono così importanti?",
-      why: { q: "Perché le domande sono così importanti?", a: "Perché le domande aprono il mondo: chi chiede impara, chi non chiede resta fermo. I grandi filosofi erano persone che facevano tantissime domande. Chiedere «perché?» è il primo passo per pensare con la propria testa." },
+      why: { q: "Perché chiedere «perché?» fa crescere?", a: "Perché chi chiede impara, chi non chiede resta fermo. Chiedere «perché?» è il primo passo per pensare con la propria testa." },
       options: [
         { text: "Chiedo ancora: «Perché le stelle si vedono solo di notte?»", stars: 2, feedback: "Continua a chiedere! Il filosofo è chi non smette mai di farsi domande." },
         { text: "Smetto di chiedere: l’adulto si è arrabbiato.", stars: 1, feedback: "L’adulto era stanco, non cattivo. Le domande sono importanti: prova a farle in un altro momento, o a cercare in un libro." },
