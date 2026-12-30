@@ -85,9 +85,9 @@
       question: "Che senso ha la morte nella vita?",
       why: { q: "Perché i filosofi dicono che pensare alla morte aiuta a vivere?", a: "Perché sapere che il tempo è finito dà valore a ogni istante. Epicuro diceva: «Finché ci siamo, la morte non c’è; quando c’è lei, non ci siamo noi». I filosofi non cancellano la paura: ci insegnano a vivere bene il tempo che abbiamo." },
       options: [
-        { text: "Gli dico: «Mi dispiace. Se vuoi, ci sono». E se serve chiedo a un adulto come aiutarlo.", stars: 2, feedback: "Esserci con poche parole sincere è più prezioso di mille frasi fatte. E chiedere aiuto per lui è un gesto d’amore." },
-        { text: "Non gli dico niente, per non farlo stare peggio.", stars: 1, feedback: "Il silenzio a volte sembra prudente, ma chi soffre può sentirsi abbandonato. Una frase semplice come «mi dispiace» apre una porta." },
-        { text: "Gli dico: «Su, non pensarci!»", stars: 1, feedback: "Vuoi consolarlo, ma il dolore non si spegne con un ordine. Rispettare la tristezza degli altri è già una forma di aiuto." }
+        { text: "Gli dico: «Mi dispiace. Se vuoi, ci sono».", stars: 2, feedback: "Esserci con poche parole sincere è più prezioso di mille frasi fatte. E chiedere aiuto per lui è un gesto d’amore." },
+        { text: "Non gli dico niente, per non farlo stare peggio, ma poi mi pento.", stars: 1, feedback: "Il silenzio a volte sembra prudente, ma chi soffre può sentirsi abbandonato. Una frase semplice come «mi dispiace» apre una porta." },
+        { text: "Gli dico: «Su, non pensarci!», e cambio discorso.", stars: 1, feedback: "Vuoi consolarlo, ma il dolore non si spegne con un ordine. Rispettare la tristezza degli altri è già una forma di aiuto." }
       ]
     },
     {
@@ -140,9 +140,9 @@
       question: "Che cosa vuol dire «pregiudizio»?",
       why: { q: "Perché il pregiudizio è una trappola per la mente?", a: "Perché un pregiudizio giudica prima di conoscere: mette un’etichetta a milioni di persone. È un’idea senza esame. L’unico antidoto è conoscere, ascoltare e chiedersi: «Chi me lo dice? Su quale prova?»" },
       options: [
-        { text: "Dico: «Conosco una persona di quel posto e non è affatto così. Giudichiamo ognuno per sé».", stars: 2, feedback: "Bravissimo! Rispondere a un pregiudizio con la conoscenza è il modo più forte di combatterlo." },
-        { text: "Non dico niente: ognuno pensa quello che vuole.", stars: 1, feedback: "Le opinioni si possono discutere, ma il pregiudizio che ferisce merita risposta. Il silenzio lo lascia passare." },
-        { text: "Dico: «Sì, in fondo è vero, sono tutti un po’ così».", stars: 1, feedback: "Accomodarsi su un’etichetta è comodo e ingiusto. Ogni persona è una storia, non una categoria." }
+        { text: "Dico: «Conosco una persona di quel posto e non è così».", stars: 2, feedback: "Bravissimo! Rispondere a un pregiudizio con la conoscenza è il modo più forte di combatterlo." },
+        { text: "Non dico niente: ognuno pensa quello che vuole, e il pregiudizio resta.", stars: 1, feedback: "Le opinioni si possono discutere, ma il pregiudizio che ferisce merita risposta. Il silenzio lo lascia passare." },
+        { text: "Dico: «Sì, in fondo è vero, sono tutti un po’ così», e rido.", stars: 1, feedback: "Accomodarsi su un’etichetta è comodo e ingiusto. Ogni persona è una storia, non una categoria." }
       ]
     },
     {
@@ -162,9 +162,9 @@
       question: "Di chi è la responsabilità del pianeta?",
       why: { q: "Perché i piccoli gesti contano anche per il clima?", a: "Perché il clima è un «bene comune»: nessuno lo possiede e tutti lo danneggiano o lo curano. Se ognuno pensa «lo faccio solo io», alla fine nessuno fa niente. Cambiare abitudini e chiedere leggi giuste sono due facce della stessa responsabilità." },
       options: [
-        { text: "Cambio le mie abitudini e partecipo a iniziative per chiedere scelte giuste a scuola e nella società.", stars: 2, feedback: "Esatto! Impegno personale e impegno collettivo insieme: il pianeta è la casa di tutti." },
-        { text: "Penso: «Tanto la mia parte è piccolissima» e non cambio niente.", stars: 1, feedback: "Se tutti pensano così, nessuno fa la propria parte. La somma di tanti «piccolissimi» gesti è enorme." },
-        { text: "Dico: «È colpa solo dei grandi, delle fabbriche e dei governi».", stars: 1, feedback: "Le scelte dei potenti pesano molto, ma anche i cittadini contano: con i consumi, il voto e le richieste. La responsabilità non si scarica su altri." }
+        { text: "Cambio le mie abitudini e partecipo a iniziative per il clima.", stars: 2, feedback: "Esatto! Impegno personale e impegno collettivo insieme: il pianeta è la casa di tutti." },
+        { text: "Penso: «Tanto la mia parte è piccolissima» e non cambio niente, ma mi sento in colpa.", stars: 1, feedback: "Se tutti pensano così, nessuno fa la propria parte. La somma di tanti «piccolissimi» gesti è enorme." },
+        { text: "Dico: «È colpa solo dei grandi», e non faccio nulla.", stars: 1, feedback: "Le scelte dei potenti pesano molto, ma anche i cittadini contano: con i consumi, il voto e le richieste. La responsabilità non si scarica su altri." }
       ]
     },
     {
@@ -195,9 +195,9 @@
       question: "Che cosa vuol dire avere successo?",
       why: { q: "Perché il successo non è solo una classifica?", a: "Perché una classifica misura una cosa sola: una prestazione. Ma una vita riuscita comprende anche la gentilezza, la curiosità, l’onestà e le relazioni. Aristotele chiamava «eudaimonia» il fiorire della persona: non vincere contro gli altri, ma diventare pienamente sé stessi." },
       options: [
-        { text: "Dico: «Riuscire vuol dire diventare la persona che posso essere, non battere gli altri».", stars: 2, feedback: "Bellissimo! Il successo più vero è la crescita personale, non la gara." },
-        { text: "Dico: «Riuscire vuol dire essere il primo della classe».", stars: 1, feedback: "I voti sono importanti, ma sono una parte. Chi ha solo voti e nessuna curiosità rischia di fermarsi presto." },
-        { text: "Dico: «Se non sono il primo, sono un fallito».", stars: 1, feedback: "Pensarlo fa male e non è vero. Ogni persona cresce con tempi e strade diverse: la gara contro sé stessi è già abbastanza." }
+        { text: "Dico: «Riuscire vuol dire diventare la persona che posso essere».", stars: 2, feedback: "Bellissimo! Il successo più vero è la crescita personale, non la gara." },
+        { text: "Dico: «Riuscire vuol dire essere il primo della classe, e basta».", stars: 1, feedback: "I voti sono importanti, ma sono una parte. Chi ha solo voti e nessuna curiosità rischia di fermarsi presto." },
+        { text: "Dico: «Se non sono il primo, sono un fallito», e mi abbasso.", stars: 1, feedback: "Pensarlo fa male e non è vero. Ogni persona cresce con tempi e strade diverse: la gara contro sé stessi è già abbastanza." }
       ]
     },
     {
@@ -217,9 +217,9 @@
       question: "Quanto contano gli altri nelle mie scelte?",
       why: { q: "Perché dire «no» può essere un atto di libertà?", a: "Perché la libertà non è fare quello che fanno tutti: è scegliere secondo la propria coscienza. Kant diceva: «Abbi il coraggio di usare il tuo intelletto». Dire «no» agli amici richiede coraggio, ma un’amicizia che ricatta non è vera amicizia." },
       options: [
-        { text: "Dico: «Vi voglio bene, ma su questo non ci sto». E propongo io un’altra cosa da fare.", stars: 2, feedback: "Bravissimo! Un «no» detto con calma e senza aggressione è la prova di una personalità libera." },
-        { text: "Faccio quello che dicono: non voglio perderli.", stars: 1, feedback: "La paura di restare soli è forte. Ma se per restare devi tradire te stesso, il prezzo è troppo alto." },
-        { text: "Litigo e li accuso di essere cattivi amici.", stars: 1, feedback: "Il «no» è giusto, ma le parole dure chiudono il dialogo. Prova a dire con calma: «Questo non lo faccio»." }
+        { text: "Dico: «Vi voglio bene, ma su questo non ci sto».", stars: 2, feedback: "Bravissimo! Un «no» detto con calma e senza aggressione è la prova di una personalità libera." },
+        { text: "Faccio quello che dicono: non voglio perderli, anche se non mi va.", stars: 1, feedback: "La paura di restare soli è forte. Ma se per restare devi tradire te stesso, il prezzo è troppo alto." },
+        { text: "Litigo e li accuso di essere cattivi amici, e me ne vado.", stars: 1, feedback: "Il «no» è giusto, ma le parole dure chiudono il dialogo. Prova a dire con calma: «Questo non lo faccio»." }
       ]
     },
     {
@@ -261,9 +261,9 @@
       question: "Che cosa mi rende me stesso nel tempo?",
       why: { q: "Perché non siamo solo i nostri ruoli?", a: "Perché i ruoli cambiano: la scuola, gli amici, le abitudini. Ma resta qualcosa: la memoria di quello che abbiamo vissuto, i valori che scegliamo, il modo in cui pensiamo. Locke diceva che l’identità è la continuità della coscienza; Hume, che siamo un flusso di esperienze." },
       options: [
-        { text: "Dico: «Sono le mie scelte, i miei pensieri e le persone che amo a rendermi me stesso».", stars: 2, feedback: "Bella risposta! L’identità non è una fotografia: è la storia che costruiamo scegliendo." },
-        { text: "Dico: «Sono solo il mio nome e il mio aspetto».", stars: 1, feedback: "Nome e aspetto sono una parte, ma non tutta. Dentro di te c’è molto più di ciò che si vede allo specchio." },
-        { text: "Dico: «Non so chi sono, quindi sono nessuno».", stars: 1, feedback: "Non sapere ancora è una tappa normale: l’identità si costruisce con il tempo, con le domande e con le esperienze." }
+        { text: "Dico: «Sono le mie scelte e le persone che amo a rendermi me stesso».", stars: 2, feedback: "Bella risposta! L’identità non è una fotografia: è la storia che costruiamo scegliendo." },
+        { text: "Dico: «Sono solo il mio nome e il mio aspetto», e mi fermo lì.", stars: 1, feedback: "Nome e aspetto sono una parte, ma non tutta. Dentro di te c’è molto più di ciò che si vede allo specchio." },
+        { text: "Dico: «Non so chi sono, quindi sono nessuno», e mi arrendo.", stars: 1, feedback: "Non sapere ancora è una tappa normale: l’identità si costruisce con il tempo, con le domande e con le esperienze." }
       ]
     },
     {
@@ -305,9 +305,9 @@
       question: "Che cosa si fa quando si è in conflitto con chi ci vuole bene?",
       why: { q: "Perché il conflitto può essere utile?", a: "Perché dove ci sono persone diverse, ci sono anche opinioni diverse. Il conflitto non è il male: il male è non saperlo affrontare. Ascoltare le ragioni dell’altro e spiegare le proprie con calma si chiama «dialogo», ed è la base della vita comune." },
       options: [
-        { text: "Dopo essermi calmato, vado a parlarne con calma: «Vorrei capire perché dite no, e vi spiego perché ci voglio andare».", stars: 2, feedback: "Bravissimo! Trasformare un litigio in dialogo richiede maturità e fa crescere la fiducia." },
-        { text: "Sto chiuso in camera e non parlo per tutta la sera.", stars: 1, feedback: "Il silenzio punisce l’altro, ma non risolve. Le buone ragioni crescono quando si ha il coraggio di dire e di ascoltare." },
-        { text: "Dico: «Non mi capite mai!» e vado via.", stars: 1, feedback: "La frase accusa, non spiega. Prova a dire che cosa vuoi e che cosa temi: è più difficile, ma funziona." }
+        { text: "Dopo essermi calmato, vado a parlarne con calma.", stars: 2, feedback: "Bravissimo! Trasformare un litigio in dialogo richiede maturità e fa crescere la fiducia." },
+        { text: "Sto chiuso in camera e non parlo per tutta la sera, ma non risolvo nulla.", stars: 1, feedback: "Il silenzio punisce l’altro, ma non risolve. Le buone ragioni crescono quando si ha il coraggio di dire e di ascoltare." },
+        { text: "Dico: «Non mi capite mai!» e vado via, sbattendo la porta.", stars: 1, feedback: "La frase accusa, non spiega. Prova a dire che cosa vuoi e che cosa temi: è più difficile, ma funziona." }
       ]
     },
     {
@@ -327,9 +327,9 @@
       question: "Le cose ci fanno felici?",
       why: { q: "Perché la pubblicità promette felicità?", a: "Perché la pubblicità vende un desiderio, non un oggetto: promette appartenenza, bellezza, successo. Ma una marca non è una personalità. Il filosofo Bauman parlava di una società che trasforma i cittadini in consumatori: comprare dà un piacere breve, che serve solo a farne nascere un altro." },
       options: [
-        { text: "Dico: «Se compro solo per la marca, sto comprando un’immagine. Preferisco qualcosa che mi serva davvero».", stars: 2, feedback: "Consapevole! Distinguere ciò che voglio da ciò che vogliono farti desiderare è una forma di libertà." },
-        { text: "Faccio di tutto per comprarle: senza quelle scarpe non valgo niente.", stars: 1, feedback: "Nessun oggetto dà valore a una persona. Se devi dimostrare chi sei con una marca, la marca decide per te." },
-        { text: "Le compro a rate, tanto la pubblicità dice che sarò felice.", stars: 1, feedback: "Le rate arrivano ogni mese; la felicità promessa, di solito, no. Prova a chiederti che cosa desideri davvero." }
+        { text: "Dico: «Se compro solo per la marca, sto comprando un’immagine».", stars: 2, feedback: "Consapevole! Distinguere ciò che voglio da ciò che vogliono farti desiderare è una forma di libertà." },
+        { text: "Faccio di tutto per comprarle: senza quelle scarpe non valgo niente, dico.", stars: 1, feedback: "Nessun oggetto dà valore a una persona. Se devi dimostrare chi sei con una marca, la marca decide per te." },
+        { text: "Le compro a rate, tanto la pubblicità dice che sarò felice, e mi indebito.", stars: 1, feedback: "Le rate arrivano ogni mese; la felicità promessa, di solito, no. Prova a chiederti che cosa desideri davvero." }
       ]
     }
   ];
