@@ -45,6 +45,19 @@
       'Il gioco è online su https://dipalmal.github.io/nottola/</p></footer>';
   }
 
+  /* Mescola le tre possibilità, come nel gioco, così la prima non è sempre
+     quella da due stelle. */
+  function mixedOptions(options) {
+    var order = options.map(function (_, idx) { return idx; });
+    for (var k = order.length - 1; k > 0; k--) {
+      var j = Math.floor(Math.random() * (k + 1));
+      var tmp = order[k];
+      order[k] = order[j];
+      order[j] = tmp;
+    }
+    return order.map(function (idx) { return options[idx]; });
+  }
+
   function cardsHtml(band) {
     var list = meta(band).cards || [];
     var html = "";
@@ -55,7 +68,7 @@
         '<p class="scheda-situation">' + esc(c.situation) + '</p>' +
         '<p class="scheda-question"><span aria-hidden="true">🦉</span> ' + esc(c.question) + '</p>' +
         '<ol class="scheda-options">';
-      c.options.forEach(function (o) {
+      mixedOptions(c.options).forEach(function (o) {
         html += '<li>' + esc(o.text) +
           ' <span class="scheda-stars" title="' + (o.stars === 2 ? "Pensiero profondo" : "Buon pensiero") + '">' +
           (o.stars === 2 ? "★★" : "★☆") + '</span></li>';
