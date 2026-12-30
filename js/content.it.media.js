@@ -50,7 +50,7 @@
       id: "dubbio", icon: "❓", theme: "Conoscenza", title: "La verità è una sola?",
       situation: "Due amici litigano: uno dice «la verità è una sola», l’altro «no, ognuno ha la sua verità». Ti chiedono che cosa pensi.",
       question: "Ognuno ha la sua verità?",
-      why: { q: "Perché distinguere «opinione» e «verità»?", a: "Perché un’opinione è un punto di vista: può essere diversa dalla mia e va rispettata. Una verità è un fatto che si può verificare: l’acqua bolle a 100 gradi. Chi conosce le proprie opinioni e chiede prove scopre la verità." },
+      why: { q: "Perché distinguere «opinione» e «verità»?", a: "Perché un’opinione è un punto di vista: può essere diversa dalla mia e va rispettata, ma non tutte le opinioni hanno lo stesso peso. Una verità è un fatto che si può verificare con prove: l’acqua bolle a 100 gradi. Tra opinione e verità c’è però anche l’interpretazione: i fatti si leggono sempre attraverso idee e domande. Chi conosce le proprie opinioni, chiede prove e accetta di rivedere il proprio punto di vista scopre la verità, senza credere di possederla per sempre." },
       options: [
         { text: "Dico: «Le opinioni possono essere diverse; i fatti si verificano con prove».", stars: 2, feedback: "Ottima distinzione! Rispettare le opinioni non vuol dire rinunciare a cercare la verità." },
         { text: "Dico: «Ognuno ha la sua verità, quindi niente è vero».", stars: 1, feedback: "Così nessuna discussione avrebbe senso: nemmeno questa! Alcune cose si possono verificare, e lì la verità è una." },
@@ -286,6 +286,17 @@
         { text: "Dico: «Tiro la leva: salvare cinque vite vale più di una».", stars: 2, feedback: "Hai scelto di salvare il maggior numero: è la risposta utilitarista, motivata e difendibile." },
         { text: "Dico: «Non tiro la leva: non posso usare una persona come mezzo».", stars: 2, feedback: "Hai scelto di non fare del male a un innocente: è la risposta kantiana, motivata e difendibile." },
         { text: "Dico: «Non faccio niente, così non mi sporco le mani».", stars: 1, feedback: "Non scegliere è ancora una scelta, con le sue conseguenze. Anche la comodità, a volte, ha un costo etico." }
+      ]
+    },
+    {
+      id: "promessa_verita", icon: "🤫", theme: "Lealtà", title: "La promessa e la verità",
+      situation: "Hai promesso al tuo migliore amico di non raccontare un suo segreto. Scopri però che quel segreto potrebbe mettere in difficoltà un’altra persona.",
+      question: "Che cosa si fa quando la lealtà e la verità vanno in conflitto?",
+      why: { q: "Perché alcuni dilemmi non hanno una risposta facile?", a: "Perché qui entrano in gioco valori diversi: la lealtà verso un amico, la responsabilità verso chi potrebbe essere danneggiato, la verità e le conseguenze delle nostre azioni. Kant direbbe che non si mente mai; l’utilitarismo guarderebbe alle conseguenze. Il dilemma non serve a indovinare la risposta giusta: serve a imparare a pesare i valori e a cercare soluzioni che non tradiscano nessuno." },
+      options: [
+        { text: "Mantengo la promessa, ma cerco di convincere l’amico a dire la verità lui stesso.", stars: 2, feedback: "Hai cercato una via che rispetta la lealtà e insieme la responsabilità. Non è sempre possibile, ma tentare è già filosofia." },
+        { text: "Racconto tutto, perché la verità viene prima di ogni promessa.", stars: 2, feedback: "Hai messo la verità e la responsabilità verso gli altri al primo posto. È una scelta motivata e difendibile." },
+        { text: "Cerco un’altra soluzione: parlo con un adulto di fiducia senza tradire nessuno.", stars: 2, feedback: "Hai cercato una terza via: non rompere il legame e non voltare le spalle a chi è in difficoltà. Anche questo è un modo di ragionare." }
       ]
     },
     {
