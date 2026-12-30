@@ -17,7 +17,7 @@
       id: "vaso", icon: "🔍", theme: "Verità", title: "Il vaso rotto",
       situation: "Giochi a palla in salotto. La palla colpisce il vaso preferito della nonna e il vaso cade. Nessuno ti ha visto. La mamma chiede: «Chi ha rotto il vaso?»",
       question: "Dire la verità è sempre la scelta migliore?",
-      why: { q: "Perché la verità sta in piedi da sola?", a: "Perché la verità è una sola, mentre una bugia ha bisogno di altre bugie per reggersi. Socrate diceva che chi mente si allontana dagli altri e anche da sé stesso. Dire la verità, anche quando è difficile, ci tiene vicini." },
+      why: { q: "Perché la verità sta in piedi da sola?", a: "Perché la verità è una sola, mentre una bugia ha bisogno di altre bugie per reggersi. Chi mente si allontana dagli altri e anche da sé stesso. Dire la verità, anche quando è difficile, ci tiene vicini." },
       options: [
         { text: "Dico: «Sono stato io, mi dispiace».", stars: 2, feedback: "Dire la verità è difficile, e proprio per questo è coraggioso. Chi è sincero può essere perdonato più facilmente." },
         { text: "Dico che è stato il gatto.", stars: 1, feedback: "Un po’ come Pinocchio! Le bugie però pesano e, quando si scoprono, fanno perdere la fiducia. Prova a immaginare come ti sentirai dopo." },
@@ -191,7 +191,7 @@
     },
     {
       id: "aspetto", icon: "🪞", theme: "Aspetto", title: "Lo specchio e gli altri",
-      situation: "Un compagno si prende in giro per come sei: per i tuoi capelli o il tuo modo di vestire. Ti senti insicuro.",
+      situation: "Un compagno ti prende in giro per come sei: per i tuoi capelli o il tuo modo di vestire. Ti senti insicuro.",
       question: "Conta di più come siamo o come appariamo?",
       why: { q: "Perché l’aspetto non è tutto di una persona?", a: "Perché una persona è molto più del suo viso: è le sue idee, i suoi gesti, il modo in cui tratta gli altri. La bellezza più grande è quella che si vede dal di dentro." },
       options: [
@@ -270,9 +270,9 @@
       id: "animale", icon: "🐕", theme: "Cura", title: "Il cane in auto",
       situation: "Giorno di sole. In un parcheggio vedi un cane chiuso in auto, che abbaia e respira forte. Il padrone non si vede.",
       question: "Che cosa si fa quando qualcuno ha bisogno di aiuto?",
-      why: { q: "Perché gli animali non sanno chiedere aiuto?", a: "Perché non hanno le nostre parole: dipendono da noi. Prendersi cura di chi non può difendersi è una delle cose più giuste che esistono." },
+      why: { q: "Perché il cane in auto al sole è in pericolo?", a: "Perché in poco tempo l’auto diventa un forno e il cane non può scendere. Aspettare il padrone può essere fatale: un adulto deve chiamare subito il 112." },
       options: [
-        { text: "Cerco un adulto e restiamo vicini all’auto finché torna il padrone.", stars: 2, feedback: "Bravissimo! Chiamare un adulto aiuta il cane e protegge anche te." },
+        { text: "Cerco subito un adulto e gli dico di chiamare il 112: il cane in auto al sole rischia di morire.", stars: 2, feedback: "Bravissimo! Un adulto chiama subito il 112: il cane in auto al sole può morire in pochi minuti." },
         { text: "Picchio sul vetro per farlo smettere di abbaiare.", stars: 1, feedback: "Il cane abbaia perché sta male. Picchiare sul vetro non lo aiuta: serve un adulto che apra l’auto." },
         { text: "Non è un mio problema: vado via.", stars: 1, feedback: "Forse non è il tuo cane, ma è una vita che soffre. Un adulto avvisato può salvarlo." }
       ]
