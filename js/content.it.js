@@ -40,6 +40,10 @@ window.GUFO_I18N.it = {
     footerPrivacyLink: "Nessun cookie: statistiche aggregate con GoatCounter · leggi la nota privacy",
     bestChoice: "Pensiero profondo!",
     goodChoice: "Buon pensiero!",
+    reflectionTitle: "Il gufo ti chiede…",
+    reflectionPrompt: "E tu, cosa ne pensi adesso? Prova a scrivere il tuo pensiero.",
+    reflectionPlaceholder: "Il mio pensiero…",
+    reflectionSaved: "Pensiero salvato.",
     confirmReset: "Vuoi davvero azzerare tutti i progressi? Le stelle di tutti i sentieri verranno azzerate.",
     resetDone: "Progressi azzerati. Si ricomincia!",
     installed: "Il Gufo Perché è installato! Lo trovi tra le app.",
@@ -76,7 +80,7 @@ window.GUFO_I18N.it = {
     ],
     license: "Il Gufo Perché è un progetto educativo gratuito e senza scopo di lucro. I contenuti e le immagini sono con licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 (CC BY-NC-SA 4.0); il codice con licenza MIT.",
     licenseLink: "Leggi la licenza completa",
-    credit: "Il nome nasce da Atena, dea greca della sapienza, e dalla civetta di Minerva di Hegel, simbolo del pensiero che spicca il volo. Ispirato alla Philosophy for Children di Matthew Lipman."
+    credit: "Il nome nasce da Atena, dea greca della sapienza, e dalla civetta di Minerva di Hegel, simbodo del pensiero che spicca il volo. Ispirato alla Philosophy for Children di Matthew Lipman."
   },
   ranks: [
     { min: 0, name: "Gufo curioso", text: "Hai iniziato il sentiero dei perché. Ogni domanda è un passo avanti: continua a esplorare!", quote: "«La filosofia comincia con la meraviglia.» — Platone" },
@@ -86,21 +90,25 @@ window.GUFO_I18N.it = {
   ],
   bands: {
     "5-7": {
+      reflection: "E se il bambino fosse tu? Che cosa proveresti?",
       label: "5–7 anni",
       name: "Primi perché",
       desc: "Domande semplici e vicine alla vita di ogni giorno: condividere, dire la verità, chiedere scusa, aspettare il proprio turno, avere coraggio."
     },
     "8-10": {
+      reflection: "Hai pensato anche all’altro punto di vista? Quale?",
       label: "8–10 anni",
       name: "Piccoli filosofi",
       desc: "Dilemmi su amicizia, giustizia, regole, coraggio, natura e felicità, con le idee dei grandi filosofi raccontate con parole semplici."
     },
     "media": {
+      reflection: "Quale valore hai messo al primo posto, e perché?",
       label: "Scuola media",
       name: "Giovani pensatori",
       desc: "Le domande del nostro tempo: libertà, giustizia, ambiente, social media, identità, amore, guerra e pace, felicità."
     },
     "famiglia": {
+      reflection: "Che cosa hai imparato di te e degli altri?",
       label: "Famiglia",
       name: "Insieme",
       desc: "Dieci domande da giocare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, fiducia."
