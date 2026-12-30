@@ -208,7 +208,7 @@
       options: [
         { text: "Gli dico: «Ti voglio bene, ma devi dirlo tu. Ti sto vicino».", stars: 2, feedback: "Questa è lealtà vera! Aiuti l’amico a essere onesto, senza abbandonarlo." },
         { text: "Dico che non è stato lui.", stars: 1, feedback: "Lo proteggi, ma dici una bugia e l’amico non impara a rimediare. La lealtà non va contro la verità." },
-        { text: "Dico alla maestra che è stato lui.", stars: 1, feedback: "Così non lo aiuti a essere onesto: lo metti nei guai. Meglio parlargli tu: «Vieni con me dalla maestra»." }
+        { text: "Dico alla maestra che è stato lui.", stars: 2, feedback: "Hai scelto la verità, anche se costa all’amicizia. È una scelta difendibile, ma forse prima puoi parlare con lui: «Vieni con me dalla maestra»." }
       ]
     },
     {
