@@ -878,6 +878,47 @@ body.scheda {
 .mito-read:hover { background: #ffe7a8; }
 .mito-read.active { background: #3fbf8f; border-color: transparent; color: #063326; }
 
+
+/* ---------- riflessione finale ---------- */
+.reflection {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  background: rgba(43, 42, 94, 0.06);
+  border: 1px solid rgba(43, 42, 94, 0.12);
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+}
+.reflection-owl .owl-mini { width: 48px; height: 48px; }
+.reflection-body { flex: 1; min-width: 0; }
+.reflection-title {
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+  color: #2b2a5e;
+}
+.reflection-prompt {
+  margin: 0 0 0.6rem;
+  font-style: italic;
+  color: #444;
+}
+.reflection-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(43, 42, 94, 0.2);
+  border-radius: 12px;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  resize: vertical;
+  min-height: 3.5rem;
+  background: #fff;
+}
+.reflection-input:focus {
+  outline: none;
+  border-color: #2b2a5e;
+  box-shadow: 0 0 0 2px rgba(43, 42, 94, 0.15);
+}
+
 @media print {
   @page { margin: 14mm; }
   body.scheda { background: #fff !important; color: #111 !important; }

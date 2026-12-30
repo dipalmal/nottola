@@ -14,6 +14,7 @@
     band: null,    // fascia scelta: "5-7" | "8-10" | "media" | "famiglia"
     theme: null,   // tema scelto dentro la fascia (null = tutte le domande)
     choices: {},   // { fascia: { cardId: optionIndex } }
+    reflections: {}, // { fascia: { cardId: testo } }
     current: 0,
     deferredPrompt: null
   };
@@ -44,7 +45,8 @@
         sound: state.sound,
         band: state.band,
         theme: state.theme,
-        choices: state.choices
+        choices: state.choices,
+        reflections: state.reflections
       }));
     } catch (e) { /* localStorage non disponibile: si gioca comunque */ }
   }
@@ -62,6 +64,11 @@
         if (data.choices && typeof data.choices === "object") {
           BANDS.forEach(function (b) {
             if (data.choices[b] && typeof data.choices[b] === "object") state.choices[b] = data.choices[b];
+          });
+        }
+        if (data.reflections && typeof data.reflections === "object") {
+          BANDS.forEach(function (b) {
+            if (data.reflections[b] && typeof data.reflections[b] === "object") state.reflections[b] = data.reflections[b];
           });
         }
       }
@@ -116,7 +123,7 @@
   }
 
   function renderOwlAll() {
-    ["owlHome", "owlFinale", "owlMini", "owlFeedback"].forEach(function (id) {
+    ["owlHome", "owlFinale", "owlMini", "owlFeedback", "owlReflection"].forEach(function (id) {
       var el = $(id);
       if (el) el.innerHTML = owlSVG();
     });
@@ -595,6 +602,24 @@
       whyBox.hidden = false;
     } else if (whyBox) {
       whyBox.hidden = true;
+    }
+
+    /* Riflessione finale: il gufo chiede un pensiero. */
+    var refl = $("reflection");
+    if (refl) {
+      refl.hidden = false;
+      $("reflectionTitle").textContent = t("reflectionTitle");
+      var meta = bandMeta(state.band);
+      $("reflectionPrompt").textContent = (meta && meta.reflection) ? meta.reflection : t("reflectionPrompt");
+      var input = $("reflectionInput");
+      input.placeholder = t("reflectionPlaceholder");
+      var saved = (state.reflections[state.band] || {})[c.id] || "";
+      input.value = saved;
+      input.oninput = function () {
+        if (!state.reflections[state.band]) state.reflections[state.band] = {};
+        state.reflections[state.band][c.id] = input.value;
+        save();
+      };
     }
     if (animate) {
       fb.classList.remove("pop");
