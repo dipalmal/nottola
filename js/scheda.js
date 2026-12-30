@@ -45,8 +45,7 @@
       'Il gioco è online su https://dipalmal.github.io/nottola/</p></footer>';
   }
 
-  /* Mescola le tre possibilità, come nel gioco, così la prima non è sempre
-     quella da due stelle. */
+  /* Mescola le tre possibilità, come nel gioco, così l’ordine non è fisso. */
   function mixedOptions(options) {
     var order = options.map(function (_, idx) { return idx; });
     for (var k = order.length - 1; k > 0; k--) {
@@ -69,9 +68,7 @@
         '<p class="scheda-question"><span aria-hidden="true">🦉</span> ' + esc(c.question) + '</p>' +
         '<ol class="scheda-options">';
       mixedOptions(c.options).forEach(function (o) {
-        html += '<li>' + esc(o.text) +
-          ' <span class="scheda-stars" title="' + (o.stars === 2 ? "Pensiero profondo" : "Buon pensiero") + '">' +
-          (o.stars === 2 ? "★★" : "★☆") + '</span></li>';
+        html += '<li>' + esc(o.text) + '</li>';
       });
       html += '</ol>';
       if (c.why && c.why.a) {
@@ -111,7 +108,7 @@
       '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
       list.length + ' domande</p>' +
       '<p class="scheda-legend">Leggete la situazione, scegliete insieme tra le tre possibilità e poi confrontatevi con «Il perché del gufo». ' +
-      'Nessuna risposta è sbagliata: ★★ indica un pensiero profondo, ★☆ un buon pensiero.' +
+      'Nessuna risposta è sbagliata: ogni scelta riceve una spiegazione. Una stella per la risposta, una per la riflessione personale.' +
       (band === "famiglia" ? ' Questo sentiero è pensato per giocare insieme, bambini e adulti.' : '') + '</p>' +
       '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
       cardsHtml(band) + footHtml();
