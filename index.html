@@ -1,1 +1,196 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Il Gufo Perché — Filosofia per bambini e ragazzi</title>
+  <meta name="description" content="Il Gufo Perché: giochi di filosofia ed etica per bambini e ragazzi. Tre sentieri (5–7 anni, 8–10 anni, scuola media) con 30 domande ciascuno e un sentiero Famiglia di 10 domande. Impara a farti grandi domande e a pensare con la tua testa.">
+  <meta name="theme-color" content="#2b2a5e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Il Gufo Perché">
+  <meta property="og:title" content="Il Gufo Perché — Filosofia per bambini e ragazzi">
+  <meta property="og:description" content="Un gioco educativo per imparare a pensare: dilemmi, etica e grandi domande per la scuola primaria e la scuola media.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dipalmal.github.io/nottola/icons/icon-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Il Gufo Perché — filosofia per bambini e ragazzi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dipalmal.github.io/nottola/icons/icon-512.png">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/info-button.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Vai al gioco</a>
+
+  <div class="stars-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/favicon.svg" alt="" class="brand-logo" width="44" height="44">
+      <div class="brand-text">
+        <span class="brand-name">Il Gufo Perché</span>
+        <span class="brand-tag" data-i18n="tagline">Piccoli filosofi crescono</span>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="installBtn" hidden data-i18n-title="installTitle" title="Installa il gioco">
+        <span aria-hidden="true">⬇︎</span>
+        <span class="install-label" data-i18n="install">Installa</span>
+      </button>
+      <button type="button" class="icon-btn" id="soundBtn" aria-pressed="true" data-i18n-title="soundTitle" title="Suoni">
+        <span id="soundIcon" aria-hidden="true">🔊</span>
+      </button>
+      <button type="button" class="icon-btn" id="aboutBtn" data-i18n-title="aboutTitle" title="Per genitori e insegnanti">
+        <span class="info-badge" aria-hidden="true">i</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- SCHERMATA INIZIALE -->
+    <section class="screen home" id="homeScreen">
+      <div class="owl-stage">
+        <div class="owl" id="owlHome" role="img" aria-label="Il Gufo Perché"></div>
+        <div class="moon" aria-hidden="true"></div>
+      </div>
+      <div class="hero">
+        <p class="eyebrow" data-i18n="eyebrow">Filosofia ed etica per crescere</p>
+        <h1 data-i18n="heroTitle">Ciao, sono il Gufo Perché!</h1>
+        <p class="hero-text" data-i18n="heroText">Ti accompagno lungo un sentiero di domande. Scegli quello giusto per la tua età: non ci sono risposte da imparare a memoria, qui si gioca a trovare buone ragioni!</p>
+        <div class="home-stats" id="homeStats" hidden>
+          <div class="stat">
+            <span class="stat-num" id="statStars">0</span>
+            <span class="stat-label" data-i18n="statStars">stelle</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" id="statDone">0</span>
+            <span class="stat-label" data-i18n="statDone">tappe fatte</span>
+          </div>
+        </div>
+        <h2 class="bands-title" data-i18n="chooseBand">Scegli il tuo sentiero</h2>
+        <div class="band-chooser" id="bandChooser"></div>
+        <a class="myths-teaser" href="miti.html" target="_blank" rel="noopener noreferrer">
+          <span class="myths-teaser-icon" aria-hidden="true">📜</span>
+          <span class="myths-teaser-body">
+            <span class="myths-teaser-title" data-i18n="mythsTitle">I miti della filosofia</span>
+            <span class="myths-teaser-text" data-i18n="mythsTeaser">Dodici storie antiche per pensare: la caverna, Icaro, Pandora e altre.</span>
+          </span>
+          <span class="myths-teaser-go" aria-hidden="true">→</span>
+        </a>
+        <div class="home-actions">
+          <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="restart" hidden>Ricomincia da capo</button>
+        </div>
+        <p class="hint" data-i18n="homeHint">Tre sentieri: 5–7 anni, 8–10 anni, scuola media · Funziona anche senza internet · Si installa come app</p>
+      </div>
+    </section>
+
+    <!-- SCHERMATA DI GIOCO -->
+    <section class="screen game" id="gameScreen" hidden>
+      <div class="progress-row">
+        <button type="button" class="btn btn-ghost btn-small" id="backHomeBtn">← <span data-i18n="map">Mappa</span></button>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+        <span class="progress-label" id="progressLabel">1 / 30</span>
+      </div>
+
+      <p class="game-band" id="gameBand"></p>
+
+      <div class="theme-bar" id="themeBar" hidden></div>
+
+      <nav class="trail" id="trail" aria-label="Tappe del sentiero"></nav>
+
+      <article class="card" id="card" aria-live="polite">
+        <header class="card-head">
+          <span class="card-icon" id="cardIcon" aria-hidden="true">🌟</span>
+          <div>
+            <p class="card-theme" id="cardTheme"></p>
+            <h2 class="card-title" id="cardTitle"></h2>
+          </div>
+        </header>
+
+        <p class="card-situation" id="cardSituation"></p>
+
+        <div class="owl-line">
+          <div class="owl-mini" id="owlMini" aria-hidden="true"></div>
+          <p class="owl-says" id="owlQuestion"></p>
+        </div>
+
+        <div class="options" id="options" role="group"></div>
+
+        <div class="feedback" id="feedback" hidden>
+          <div class="feedback-owl">
+            <div class="owl-mini" id="owlFeedback" aria-hidden="true"></div>
+            <div class="feedback-body">
+              <p class="feedback-stars" id="feedbackStars"></p>
+              <p class="feedback-text" id="feedbackText"></p>
+              <div class="feedback-why" id="feedbackWhy" hidden>
+                <p class="why-label" data-i18n="whyLabel">Il perché del gufo</p>
+                <p class="why-q" id="feedbackWhyQ"></p>
+                <p class="why-a" id="feedbackWhyA"></p>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary" id="nextBtn">
+            <span id="nextLabel" data-i18n="next">Avanti</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- SCHERMATA FINALE -->
+    <section class="screen finale" id="finaleScreen" hidden>
+      <div class="finale-card">
+        <div class="owl-stage small">
+          <div class="owl" id="owlFinale" role="img" aria-label="Il Gufo Perché"></div>
+        </div>
+        <p class="eyebrow" data-i18n="finaleEyebrow">Sentiero completato</p>
+        <h2 id="finaleTitle" data-i18n="finaleTitle">Che filosofo sei diventato!</h2>
+        <p class="finale-rank" id="finaleRank"></p>
+        <div class="finale-stars" id="finaleStars" aria-hidden="true"></div>
+        <p class="finale-text" id="finaleText"></p>
+        <blockquote class="finale-quote" id="finaleQuote"></blockquote>
+        <div class="finale-actions">
+          <button type="button" class="btn btn-primary" id="replayBtn" data-i18n="replay">Rigioca</button>
+          <button type="button" class="btn btn-ghost" id="finaleHomeBtn" data-i18n="toMap">Torna alla mappa</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer">Ispirato ad Atena, dea della sapienza, e alla civetta di Minerva di Hegel.</p>
+    <p class="footer-license"><span data-i18n="footerLicense">Progetto educativo gratuito e senza scopo di lucro.</span> <a class="wiki-link" href="LICENSE.md" target="_blank" rel="noopener noreferrer" data-i18n="footerLicenseLink">Licenza: CC BY-NC-SA 4.0 · codice MIT</a></p>
+    <p class="footer-privacy"><a class="wiki-link" href="PRIVACY.md" target="_blank" rel="noopener noreferrer" data-i18n="footerPrivacyLink">Nessun cookie: statistiche aggregate con GoatCounter · leggi la nota privacy</a></p>
+  </footer>
+
+  <!-- FINESTRA INFORMATIVA -->
+  <div class="modal" id="aboutModal" hidden>
+    <div class="modal-backdrop" data-close="aboutModal"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <button type="button" class="modal-close" data-close="aboutModal" aria-label="Chiudi">✕</button>
+      <h2 id="aboutTitle" data-i18n="aboutTitle">Per genitori e insegnanti</h2>
+      <div id="aboutBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/content.js"></script>
+  <script src="js/content.it.js"></script>
+  <script src="js/content.it.5-7.js"></script>
+  <script src="js/content.it.8-10.js"></script>
+  <script src="js/content.it.media.js"></script>
+  <script src="js/content.it.famiglia.js"></script>
+  <script src="js/app.js"></script>
+  <!-- Statistiche di visita: GoatCounter (conteggi aggregati, senza cookie) -->
+  <script data-goatcounter="https://ilgufoperche.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

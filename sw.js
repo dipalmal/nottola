@@ -1,7 +1,7 @@
 /* Il Gufo Perché — service worker
    Strategia: cache-first per i file del gioco, con aggiornamento in background
    quando si è online. Cambia VERSIONE ogni volta che pubblichi modifiche. */
-var VERSION = "gufo-perche-v1.7.7";
+var VERSION = "gufo-perche-v1.7.9";
 var APP_SHELL = [
   "./",
   "./index.html",
@@ -26,7 +26,7 @@ var APP_SHELL = [
   "./icons/icon-maskable-512.png",
   "./icons/apple-touch-icon.png",
   "./LICENSE.md",
-  "./PRIVACY.md"
+  "./PRIVACY.md",
 ];
 
 self.addEventListener("install", function (event) {
