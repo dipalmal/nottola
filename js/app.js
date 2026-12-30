@@ -320,17 +320,22 @@
     var b = key || state.band;
     var sum = 0;
     var chosen = state.choices[b] || {};
+    /* Una stella per ogni domanda affrontata. */
     cards(b, themeFor(b, theme)).forEach(function (c) {
       var idx = chosen[c.id];
-      if (idx !== undefined && c.options[idx]) sum += c.options[idx].stars;
+      if (idx !== undefined && c.options[idx]) sum += 1;
+    });
+    /* Una seconda stella per ogni riflessione personale scritta. */
+    var refls = state.reflections[b] || {};
+    cards(b, themeFor(b, theme)).forEach(function (c) {
+      if (refls[c.id] && String(refls[c.id]).trim().length > 0) sum += 1;
     });
     return sum;
   }
 
   function maxStars(key, theme) {
-    return cards(key, theme).reduce(function (acc, c) {
-      return acc + Math.max.apply(null, c.options.map(function (o) { return o.stars; }));
-    }, 0);
+    /* Due stelle per domanda: una per la risposta, una per la riflessione. */
+    return cards(key, theme).length * 2;
   }
 
   function doneCount(key, theme) {
@@ -494,9 +499,7 @@
         b.textContent = "🔒";
         b.setAttribute("aria-label", c.title + " (bloccata)");
       } else {
-        b.textContent = isDone
-          ? (list[i].options[state.choices[state.band][c.id]].stars === 2 ? "★" : "✓")
-          : String(i + 1);
+        b.textContent = isDone ? "★" : String(i + 1);
         b.setAttribute("aria-label", c.title);
         b.addEventListener("click", function () {
           playClick();
@@ -561,7 +564,7 @@
       if (chosen !== undefined) {
         btn.disabled = true;
         if (oi === chosen) {
-          btn.classList.add(opt.stars === 2 ? "chosen-best" : "chosen-good");
+          btn.classList.add("chosen");
         } else {
           btn.classList.add("dimmed");
         }
@@ -591,9 +594,8 @@
     var opt = c.options[oi];
     var fb = $("feedback");
     fb.hidden = false;
-    var starRow = opt.stars === 2 ? "★★" : "★☆";
-    $("feedbackStars").textContent = (opt.stars === 2 ? t("bestChoice") : t("goodChoice")) + " " + starRow;
-    $("feedbackStars").className = "feedback-stars " + (opt.stars === 2 ? "best" : "good");
+    $("feedbackStars").textContent = "★";
+    $("feedbackStars").className = "feedback-stars good";
     $("feedbackText").innerHTML = linkify(opt.feedback);
     var whyBox = $("feedbackWhy");
     if (c.why && whyBox) {
@@ -615,10 +617,16 @@
       input.placeholder = t("reflectionPlaceholder");
       var saved = (state.reflections[state.band] || {})[c.id] || "";
       input.value = saved;
+      var updateStars = function () {
+        var hasRefl = (input.value || "").trim().length > 0;
+        $("feedbackStars").textContent = hasRefl ? "★★" : "★";
+      };
+      updateStars();
       input.oninput = function () {
         if (!state.reflections[state.band]) state.reflections[state.band] = {};
         state.reflections[state.band][c.id] = input.value;
         save();
+        updateStars();
       };
     }
     if (animate) {
@@ -638,8 +646,7 @@
     renderCard(i, false);
     renderTrail();
 
-    var opt = c.options[oi];
-    if (opt.stars === 2) { playGreat(); } else { playGood(); }
+    playGood();
 
     var fb = $("feedback");
     if (window.innerWidth < 900) {
@@ -783,6 +790,7 @@
     $("resetBtn").addEventListener("click", function () {
       if (!window.confirm(t("confirmReset"))) return;
       state.choices = {};
+      state.reflections = {};
       state.current = 0;
       save();
       renderHome();

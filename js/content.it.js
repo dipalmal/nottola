@@ -38,8 +38,6 @@ window.GUFO_I18N.it = {
     footerLicense: "Progetto educativo gratuito e senza scopo di lucro.",
     footerLicenseLink: "Licenza: CC BY-NC-SA 4.0 · codice MIT",
     footerPrivacyLink: "Nessun cookie: statistiche aggregate con GoatCounter · leggi la nota privacy",
-    bestChoice: "Pensiero profondo!",
-    goodChoice: "Buon pensiero!",
     reflectionTitle: "Il gufo ti chiede…",
     reflectionPrompt: "E tu, cosa ne pensi adesso? Prova a scrivere il tuo pensiero.",
     reflectionPlaceholder: "Il mio pensiero…",

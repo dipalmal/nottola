@@ -144,7 +144,7 @@
             <div class="reflection-body">
               <p class="reflection-title" id="reflectionTitle"></p>
               <p class="reflection-prompt" id="reflectionPrompt"></p>
-              <textarea id="reflectionInput" class="reflection-input" rows="3" placeholder=""></textarea>
+              <textarea id="reflectionInput" class="reflection-input" rows="3" placeholder="" aria-label="Il tuo pensiero"></textarea>
             </div>
           </div>
           <button type="button" class="btn btn-primary" id="nextBtn">
@@ -183,6 +183,7 @@
   <div class="modal" id="aboutModal" hidden>
     <div class="modal-backdrop" data-close="aboutModal"></div>
     <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <button type="button" class="modal-close" data-close="aboutModal" aria-label="Chiudi">✕</button>
       <button type="button" class="modal-close" data-close="aboutModal" aria-label="Chiudi">✕</button>
       <h2 id="aboutTitle" data-i18n="aboutTitle">Per genitori e insegnanti</h2>
       <div id="aboutBody"></div>

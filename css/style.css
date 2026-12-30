@@ -551,10 +551,8 @@ main {
   margin-top: 1px;
 }
 .option-text { flex: 1; }
-.option.chosen-best { border-color: var(--green); background: #eefbf4; }
-.option.chosen-best .option-letter { background: var(--green); color: #063326; }
-.option.chosen-good { border-color: #f0b429; background: #fff8e1; }
-.option.chosen-good .option-letter { background: #f0b429; color: #4a3200; }
+.option.chosen { border-color: var(--green); background: #eefbf4; }
+.option.chosen .option-letter { background: var(--green); color: #063326; }
 .option.dimmed { opacity: .5; }
 
 .feedback {
@@ -618,7 +616,7 @@ main {
 .finale-stars .off { color: #d9c9a6; }
 .finale-text { margin: 0 0 14px; font-size: 1.08rem; line-height: 1.55; color: #37356b; }
 .finale-quote {
-  margin: 0 0 20px;
+  margin: 0 0 14px;
   padding: 14px 16px;
   background: #fff3d6;
   border-left: 6px solid var(--gold-deep);
@@ -878,6 +876,16 @@ body.scheda {
 .mito-read:hover { background: #ffe7a8; }
 .mito-read.active { background: #3fbf8f; border-color: transparent; color: #063326; }
 
+@media print {
+  @page { margin: 14mm; }
+  body.scheda { background: #fff !important; color: #111 !important; }
+  .scheda-wrap { max-width: none; padding: 0; }
+  .scheda-nav, .scheda-actions, .mito-actions, .mito-actions-row { display: none !important; }
+  .scheda-card { border-color: #999; }
+  .scheda-why, .mito-idea { background: #fff; border-color: #999; }
+  .scheda-card, .scheda-card * { color: #111 !important; }
+  .scheda-why, .scheda-why *, .mito-idea, .mito-idea * { background: transparent !important; }
+}
 
 /* ---------- riflessione finale ---------- */
 .reflection {
@@ -917,15 +925,4 @@ body.scheda {
   outline: none;
   border-color: #2b2a5e;
   box-shadow: 0 0 0 2px rgba(43, 42, 94, 0.15);
-}
-
-@media print {
-  @page { margin: 14mm; }
-  body.scheda { background: #fff !important; color: #111 !important; }
-  .scheda-wrap { max-width: none; padding: 0; }
-  .scheda-nav, .scheda-actions, .mito-actions, .mito-actions-row { display: none !important; }
-  .scheda-card { border-color: #999; }
-  .scheda-why, .mito-idea { background: #fff; border-color: #999; }
-  .scheda-card, .scheda-card * { color: #111 !important; }
-  .scheda-why, .scheda-why *, .mito-idea, .mito-idea * { background: transparent !important; }
 }
