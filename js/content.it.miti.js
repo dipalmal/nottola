@@ -16,7 +16,7 @@
       {
         id: "pandora", icon: "🏺", theme: "Speranza", band: "5-7", source: "Esiodo, Le opere e i giorni",
         title: "Il vaso di Pandora",
-        story: "Tanto tempo fa, sulla Terra, gli uomini non conoscevano il fuoco. Prometeo lo rubò agli dèi per donarlo a loro. Zeus, il re degli dèi, si arrabbiò e mandò sulla Terra Pandora, una ragazza curiosa, con un vaso chiuso. «Non aprirlo mai», le disse. Pandora resistette a lungo, ma un giorno la curiosità vinse: sollevò il coperchio. Fuori uscirono mille mali: la malattia, la fame, la paura. Pandora richiuse il vaso di scatto, ma dentro era rimasta una sola cosa: la speranza.",
+        story: "Tanto tempo fa, sulla Terra, gli uomini non conoscevano il fuoco. Prometeo lo rubò agli dèi per donarlo a loro. Zeus, il re degli dèi, si arrabbiò e mandò sulla Terra Pandora, con un vaso chiuso. Un giorno Pandora sollevò il coperchio. Fuori uscirono mille mali: la malattia, la fame, la paura. Pandora richiuse il vaso di scatto, ma dentro era rimasta una sola cosa: la speranza.",
         idea: "Anche quando tutto sembra perduto, la speranza resta.",
         why: { q: "Perché la speranza è l’ultima cosa che resta?", a: "Perché aiuta a non smettere di provare. Esiodo, il poeta greco che raccontò questo mito, immagina che nel vaso di Pandora ci fosse anche la speranza: non per finta, ma perché senza di lei i mali sarebbero troppo pesanti. La speranza non cancella i problemi: dà la forza di affrontarli un giorno alla volta." },
         question: "Che cosa ti dà la forza quando qualcosa va storto?"
@@ -72,21 +72,21 @@
       {
         id: "gige", icon: "💍", theme: "Onestà", band: "media", source: "Platone, La Repubblica",
         title: "L’anello di Gige",
-        story: "Gige era un pastore che trovò per caso un anello magico. Scoprì che girando la pietra diventava invisibile. Allora fece cose che prima non avrebbe mai fatto: si avvicinò alla reggia, sedusse la regina e uccise il re, prendendone il posto. Platone racconta questa storia e chiede: se tutti avessero un anello così, si comporterebbero ancora in modo giusto? Chi fa il bene lo fa perché è giusto, o solo per paura di essere visto? Il pastore divenne re, ma nessuno si fidò mai di lui: chi sa di essere invisibile, dice Platone, non può vivere in pace.",
+        story: "Gige era un pastore che trovò per caso un anello magico. Scoprì che girando la pietra diventava invisibile. Allora fece cose che prima non avrebbe mai fatto: si avvicinò alla reggia, sedusse la regina e uccise il re, prendendone il posto. Platone racconta questa storia e chiede: se tutti avessero un anello così, si comporterebbero ancora in modo giusto? Chi fa il bene lo fa perché è giusto, o solo per paura di essere visto? Il pastore divenne re.",
         idea: "Conta davvero chi fa il bene anche quando nessuno lo vede.",
-        why: { q: "Perché l’onestà si vede quando nessuno ci guarda?", a: "Perché se rispettiamo le regole solo per paura, non siamo davvero giusti: aspettiamo solo l’occasione per non essere scoperti. Platone risponde che la giustizia è un bene per chi la pratica: chi vive facendo il male, anche invisibile, si rovina dentro e non può fidarsi di nessuno. L’onestà vera è quella che resta uguale davanti a tutti." },
+        why: { q: "Perché l’onestà si vede quando nessuno ci guarda?", a: "Perché se rispettiamo le regole solo per paura, non siamo davvero giusti: aspettiamo solo l’occasione per non essere scoperti. Platone risponde che la giustizia è un bene per chi la pratica: chi vive facendo il male, anche invisibile, si rovina dentro. L’onestà vera è quella che resta uguale davanti a tutti." },
         question: "Che cosa fai quando sai che nessuno può scoprirlo?"
       },
       {
         id: "nave", icon: "🚢", theme: "Identità", band: "media", source: "Plutarco, Vite parallele",
         title: "La nave di Teseo",
-        story: "Teseo tornò da Creta su una nave di legno. Gli ateniesi la conservarono per secoli come ricordo, sostituendo via via le assi che si rovinavano. Alla fine non restava più nessun pezzo del legno originale. Un giorno il filosofo Plutarco si chiese: è ancora la nave di Teseo, anche se tutte le parti sono cambiate? E se qualcuno rimettesse insieme le assi vecchie, quale delle due sarebbe la vera nave? Forse, conclude Plutarco, la nave resta la stessa perché qualcuno ha continuato a prendersene cura.",
+        story: "Teseo tornò da Creta su una nave di legno. Gli ateniesi la conservarono per secoli come ricordo, sostituendo via via le assi che si rovinavano. Alla fine non restava più nessun pezzo del legno originale. Il filosofo Plutarco si chiese: è ancora la nave di Teseo, anche se tutte le parti sono cambiate? Più tardi il filosofo Hobbes aggiunse un’altra domanda: e se qualcuno rimettesse insieme le assi vecchie, quale delle due sarebbe la vera nave? Plutarco non dà una risposta certa: lascia la domanda aperta.",
         idea: "Che cosa ci rende noi stessi, se tutto cambia?",
-        why: { q: "Perché siamo sempre noi stessi anche se cambiamo?", a: "Perché il corpo cresce e cambia, le idee si trasformano, gli amici vanno e vengono. Anche i nostri ricordi si modificano. Plutarco usa la nave per farci pensare: forse non siamo fatti di pezzi, ma di una storia che continua. Si può cambiare opinione, aspetto, modo di parlare, e restare se stessi: è la coscienza di sé a tenere insieme le parti." },
+        why: { q: "Perché siamo sempre noi stessi anche se cambiamo?", a: "Perché il corpo cresce e cambia, le idee si trasformano, gli amici vanno e vengono. Anche i nostri ricordi si modificano. Il mito usa la nave per farci pensare: forse non siamo fatti di pezzi, ma di una storia che continua. Si può cambiare opinione, aspetto, modo di parlare, e restare se stessi: è la coscienza di sé a tenere insieme le parti." },
         question: "Sei la stessa persona di tre anni fa? Che cosa è rimasto uguale?"
       },
       {
-        id: "cassandra", icon: "🔮", theme: "Fiducia", band: "media", source: "Mito greco, Omero, Iliade",
+        id: "cassandra", icon: "🔮", theme: "Fiducia", band: "media", source: "Eschilo, Agamennone",
         title: "Cassandra",
         story: "Cassandra era la figlia del re di Troia, e il dio Apollo si innamorò di lei. Le promise il dono di vedere il futuro se lei avesse ricambiato. Cassandra accettò, ricevette il dono, ma poi rifiutò l’amore del dio. Apollo, offeso, le lasciò la capacità di prevedere, ma la condannò a non essere mai creduta. Così Cassandra previde la rovina di Troia e lo disse a tutti, gridando: nessuno le credette, la presero per pazza, e la città cadde. Ancora oggi, quando qualcuno porta una notizia scomoda e nessuno lo ascolta, si dice: «è una Cassandra».",
         idea: "Dire la verità non basta: serve qualcuno disposto ad ascoltare.",
@@ -96,7 +96,7 @@
       {
         id: "er", icon: "🌌", theme: "Scelta", band: "media", source: "Platone, La Repubblica",
         title: "Il mito di Er",
-        story: "Er, un soldato morto in battaglia, racconta Platone, si risvegliò sul rogo e vide ciò che accade alle anime dopo la morte. Per mille anni le anime vengono giudicate, poi si radunano in una grande pianura. Lì ricevono un sorteggio: ognuna deve scegliere la vita che vivrà. Ci sono vite di re e di mendicanti, di uomini e di animali, di saggi e di tiranni. Prima di scegliere, ognuna beve l’acqua del fiume Lete, che cancella la memoria. Er non la beve: torna tra i vivi e racconta che la vita dipende anche dalle nostre scelte.",
+        story: "Er, un soldato morto in battaglia, racconta Platone, si risvegliò sul rogo e vide ciò che accade alle anime dopo la morte. Per mille anni le anime vengono giudicate, poi si radunano in una grande pianura. Lì ricevono un sorteggio: ognuna deve scegliere la vita che vivrà. Ci sono vite di re e di mendicanti, di uomini e di animali, di saggi e di tiranni. Dopo aver scelto, ognuna beve l’acqua del fiume Lete, che cancella la memoria. Er non la beve: torna tra i vivi e racconta che la vita dipende anche dalle nostre scelte.",
         idea: "Siamo responsabili delle scelte che facciamo.",
         why: { q: "Perché le nostre scelte costruiscono la nostra vita?", a: "Perché non possiamo scegliere tutto — il paese, la famiglia, il corpo — ma possiamo scegliere che cosa fare con quello che abbiamo. Platone racconta che le anime scelgono la propria vita e poi la dimenticano: per questo conta imparare a scegliere bene. Ogni scelta apre alcuni sentieri e ne chiude altri: la libertà non è fare quello che capita, è pensare a lungo a che cosa vogliamo davvero." },
         question: "Se potessi scegliere una cosa della tua vita futura, che cosa sceglieresti e perché?"
