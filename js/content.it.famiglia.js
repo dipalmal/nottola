@@ -8,9 +8,9 @@
       question: "Che cosa si guadagna a spegnere lo schermo a tavola?",
       why: { q: "Perché ascoltare è come aprire una porta?", a: "Perché chi ascolta apre una porta: l’altro può entrare con la sua storia. Socrate passava le giornate a fare domande e ad ascoltare le risposte. A tavola, senza schermi, succede lo stesso: si scoprono cose che non sapevi." },
       options: [
-        { text: "Propongo: «Mettiamo i telefoni in una cesta e raccontiamo com’è andata la giornata».", stars: 2, feedback: "Bel pensiero! Così ognuno ha il suo momento per parlare e per ascoltare." },
-        { text: "Tengo il telefono, ma ogni tanto rispondo «sì, sì».", stars: 1, feedback: "Rispondere senza guardare non è ascoltare. Prova a immaginare chi parla e vede occhi abbassati." },
-        { text: "Non dico niente: tanto lo fanno tutti.", stars: 1, feedback: "Anche una piccola idea può cambiare la tavola. Proporla è già un modo per prendersi cura degli altri." }
+        { text: "Propongo: «Mettiamo i telefoni in una cesta».", stars: 2, feedback: "Bel pensiero! Così ognuno ha il suo momento per parlare e per ascoltare." },
+        { text: "Tengo il telefono, ma ogni tanto rispondo «sì, sì», senza guardare.", stars: 1, feedback: "Rispondere senza guardare non è ascoltare. Prova a immaginare chi parla e vede occhi abbassati." },
+        { text: "Non dico niente: tanto lo fanno tutti, e la cena passa in silenzio.", stars: 1, feedback: "Anche una piccola idea può cambiare la tavola. Proporla è già un modo per prendersi cura degli altri." }
       ]
     },
     {
@@ -19,9 +19,9 @@
       question: "A che cosa servono le regole di casa?",
       why: { q: "Perché le regole aiutano a stare insieme?", a: "Perché una casa è come una piccola comunità: senza regole comuni ognuno farebbe come vuole e nascerebbero litigi. Le regole non sono catene: sono un accordo. Anche Aristotele diceva che l’uomo è un animale che vive insieme agli altri." },
       options: [
-        { text: "Chiedo di parlarne con calma: «Perché questa regola? Possiamo trovare un accordo?».", stars: 2, feedback: "Ottimo! Chiedere il perché non è disobbedire: è provare a capire e a migliorare l’accordo." },
-        { text: "La rispetto solo quando mi controllano.", stars: 1, feedback: "Rispettare una regola solo per paura della punizione non la fa funzionare davvero." },
-        { text: "Dico che è una regola stupida e non la seguo.", stars: 1, feedback: "Dire «stupida» chiude la discussione. Prova a dire che cosa non ti convince: forse puoi cambiarla." }
+        { text: "Chiedo di parlarne con calma: «Perché questa regola?».", stars: 2, feedback: "Ottimo! Chiedere il perché non è disobbedire: è provare a capire e a migliorare l’accordo." },
+        { text: "La rispetto solo quando mi controllano, e poi la infrango.", stars: 1, feedback: "Rispettare una regola solo per paura della punizione non la fa funzionare davvero." },
+        { text: "Dico che è una regola stupida e non la seguo, e litigo.", stars: 1, feedback: "Dire «stupida» chiude la discussione. Prova a dire che cosa non ti convince: forse puoi cambiarla." }
       ]
     },
     {
@@ -41,9 +41,9 @@
       question: "Che cosa cambia a dire «grazie»?",
       why: { q: "Perché la gratitudine rende più ricchi?", a: "Perché chi dice «grazie» si accorge di ciò che riceve. Non è una formula vuota: è dire all’altro «ho visto quello che fai per me». Il grazie è un dono che si può fare ogni giorno." },
       options: [
-        { text: "Dico «grazie» e aggiungo una cosa concreta: «Grazie, la cena era buona», oppure do una mano a sparecchiare.", stars: 2, feedback: "Bel pensiero! Un grazie accompagnato da un gesto vale doppio." },
-        { text: "Dico «grazie» distratto, mentre guardo altro.", stars: 1, feedback: "Il grazie detto con il cuore ha bisogno degli occhi. Prova a guardare chi ti aiuta." },
-        { text: "Non dico niente: in famiglia è normale.", stars: 1, feedback: "È vero che è normale, ma proprio per questo è prezioso. Anche le cose di ogni giorno meritano un grazie." }
+        { text: "Dico «grazie» e aggiungo una cosa concreta.", stars: 2, feedback: "Bel pensiero! Un grazie accompagnato da un gesto vale doppio." },
+        { text: "Dico «grazie» distratto, mentre guardo altro, e non mi accorgo di lui.", stars: 1, feedback: "Il grazie detto con il cuore ha bisogno degli occhi. Prova a guardare chi ti aiuta." },
+        { text: "Non dico niente: in famiglia è normale, e dimentico di ringraziare.", stars: 1, feedback: "È vero che è normale, ma proprio per questo è prezioso. Anche le cose di ogni giorno meritano un grazie." }
       ]
     },
     {
@@ -52,9 +52,9 @@
       question: "Come si sta vicini a chi è triste?",
       why: { q: "Perché a volte basta restare vicini?", a: "Perché la tristezza a volte non chiede soluzioni, chiede compagnia. Restare lì, senza insistere, dice all’altro: «non sei solo». È quello che gli antichi chiamavano amicizia: un bene che si condivide anche nel silenzio." },
       options: [
-        { text: "Mi siedo accanto a lui e dico: «Se vuoi parlare ci sono; se no, sto qui lo stesso».", stars: 2, feedback: "Ottimo! Offri una porta aperta senza forzare: è il modo più gentile per stare vicino." },
-        { text: "Gli dico: «Dai, non è niente!» e cambio argomento.", stars: 1, feedback: "Vuoi aiutarlo, ma dire «non è niente» spegne quello che sente. Prova ad ascoltarlo." },
-        { text: "Lo lascio solo tutto il pomeriggio.", stars: 1, feedback: "A volte serve un po’ di spazio, ma non troppo. Un messaggio o uno sguardo sanno dire: «ci sono»." }
+        { text: "Mi siedo accanto a lui e dico: «Ci sono».", stars: 2, feedback: "Ottimo! Offri una porta aperta senza forzare: è il modo più gentile per stare vicino." },
+        { text: "Gli dico: «Dai, non è niente!» e cambio argomento, per non sentirmi in imbarazzo.", stars: 1, feedback: "Vuoi aiutarlo, ma dire «non è niente» spegne quello che sente. Prova ad ascoltarlo." },
+        { text: "Lo lascio solo tutto il pomeriggio, e non gli scrivo.", stars: 1, feedback: "A volte serve un po’ di spazio, ma non troppo. Un messaggio o uno sguardo sanno dire: «ci sono»." }
       ]
     },
     {
@@ -63,9 +63,9 @@
       question: "Quanto vale il tempo che dedichi agli altri?",
       why: { q: "Perché il tempo è il regalo più grande?", a: "Perché non si può fabbricare né comprare: quando lo dai a qualcuno, gli dai un pezzo della tua vita. Per questo dieci minuti attenti valgono più di un’ora distratti." },
       options: [
-        { text: "Gli dico: «Ora ho da fare, ma tra dieci minuti giochiamo insieme: promesso».", stars: 2, feedback: "Bel pensiero! Gli dai un tempo preciso e lo mantieni: così si sente importante." },
-        { text: "Gli dico di sì, ma continuo a fare altro.", stars: 1, feedback: "Essere lì col corpo e con la testa altrove non è stare insieme. Lui rischia di restare deluso." },
-        { text: "Gli dico solo «no» e non aggiungo altro.", stars: 1, feedback: "Un «no» senza spiegazione sembra un rifiuto. Aggiungere un tempo lo trasforma in un appuntamento." }
+        { text: "Gli dico: «Tra dieci minuti giochiamo insieme: promesso».", stars: 2, feedback: "Bel pensiero! Gli dai un tempo preciso e lo mantieni: così si sente importante." },
+        { text: "Gli dico di sì, ma continuo a fare altro, e lui si annoia.", stars: 1, feedback: "Essere lì col corpo e con la testa altrove non è stare insieme. Lui rischia di restare deluso." },
+        { text: "Gli dico solo «no» e non aggiungo altro, e lui si allontana.", stars: 1, feedback: "Un «no» senza spiegazione sembra un rifiuto. Aggiungere un tempo lo trasforma in un appuntamento." }
       ]
     },
     {
@@ -85,9 +85,9 @@
       question: "Perché dire la verità a casa è così importante?",
       why: { q: "Perché la verità rende liberi?", a: "Perché chi nasconde una cosa deve continuare a nasconderla, e resta in ansia. Chi dice la verità, anche quando è difficile, torna libero: può essere aiutato e può sistemare il danno." },
       options: [
-        { text: "Chiamo un adulto di casa e dico: «Ho disegnato sul muro, scusa: come posso sistemare?».", stars: 2, feedback: "Molto coraggioso! Dire la verità e offrirsi di riparare è il modo migliore per rimediare." },
-        { text: "Dico che è stato il gatto.", stars: 1, feedback: "Il gatto non può smentirti, ma la bugia resta lì. E la fiducia di chi ti crede si affievolisce." },
-        { text: "Copro il disegno con un mobile.", stars: 1, feedback: "Prima o poi il mobile si sposta. Nascondere rimanda il problema e lo ingrandisce." }
+        { text: "Chiamo un adulto e dico: «Ho disegnato sul muro, scusa».", stars: 2, feedback: "Molto coraggioso! Dire la verità e offrirsi di riparare è il modo migliore per rimediare." },
+        { text: "Dico che è stato il gatto, e mi sento in colpa.", stars: 1, feedback: "Il gatto non può smentirti, ma la bugia resta lì. E la fiducia di chi ti crede si affievolisce." },
+        { text: "Copro il disegno con un mobile, e spero che non si veda.", stars: 1, feedback: "Prima o poi il mobile si sposta. Nascondere rimanda il problema e lo ingrandisce." }
       ]
     },
     {
@@ -96,9 +96,9 @@
       question: "Come si dice la propria opinione senza litigare?",
       why: { q: "Perché il coraggio non è urlare?", a: "Perché il coraggio vero è dire quello che pensi con calma, senza zittire gli altri. Chi alza la voce vuole vincere; chi parla con rispetto vuole capirsi. E chi tace per paura lascia decidere sempre gli altri." },
       options: [
-        { text: "Chiedo la parola e dico con calma: «Posso dire la mia? Io preferirei... Ecco perché».", stars: 2, feedback: "Ottimo! Hai detto la tua idea con rispetto: così gli altri possono ascoltarla davvero." },
-        { text: "Non dico niente e mi lamento dopo.", stars: 1, feedback: "Il lamento non cambia la decisione. La tua idea merita di essere ascoltata al momento giusto." },
-        { text: "Dico che la loro idea è sbagliata e che non gioco.", stars: 1, feedback: "Dire «sbagliata» mette gli altri sulla difensiva. Prova a spiegare che cosa preferiresti tu." }
+        { text: "Chiedo la parola e dico con calma: «Posso dire la mia?».", stars: 2, feedback: "Ottimo! Hai detto la tua idea con rispetto: così gli altri possono ascoltarla davvero." },
+        { text: "Non dico niente e mi lamento dopo, ma è troppo tardi.", stars: 1, feedback: "Il lamento non cambia la decisione. La tua idea merita di essere ascoltata al momento giusto." },
+        { text: "Dico che la loro idea è sbagliata e che non gioco, e mi isolo.", stars: 1, feedback: "Dire «sbagliata» mette gli altri sulla difensiva. Prova a spiegare che cosa preferiresti tu." }
       ]
     },
     {
