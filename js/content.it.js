@@ -34,7 +34,7 @@ window.GUFO_I18N.it = {
     finaleTitle: "Che filosofo sei diventato!",
     replay: "Rigioca",
     toMap: "Torna alla mappa",
-    footer: "Ispirato ad Atena, dea della sapienza, e alla civetta di Minerva di Hegel.",
+    footer: "Per maggiori dettagli, clicca sulla «i» in alto.",
     footerLicense: "Progetto educativo gratuito e senza scopo di lucro.",
     footerLicenseLink: "Licenza: CC BY-NC-SA 4.0 · codice MIT",
     footerPrivacyLink: "Nessun cookie: statistiche aggregate con GoatCounter · leggi la nota privacy",
