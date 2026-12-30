@@ -39,7 +39,7 @@
       id: "grazie", icon: "🌻", theme: "Gratitudine", title: "Grazie per cosa?",
       situation: "Ogni giorno qualcuno prepara la cena, lava i piatti, ti aiuta con i compiti. Non lo noti quasi mai.",
       question: "Che cosa cambia a dire «grazie»?",
-      why: { q: "Perché la gratitudine rende più ricchi?", a: "Perché chi dice «grazie» si accorge di ciò che riceve. Non è una formula vuota: è dire all’altro «ho visto quello che fai per me». Seneca scriveva che nessuno ringrazia abbastanza: il grazie è un dono che si può fare ogni giorno." },
+      why: { q: "Perché la gratitudine rende più ricchi?", a: "Perché chi dice «grazie» si accorge di ciò che riceve. Non è una formula vuota: è dire all’altro «ho visto quello che fai per me». Il grazie è un dono che si può fare ogni giorno." },
       options: [
         { text: "Dico «grazie» e aggiungo una cosa concreta: «Grazie, la cena era buona», oppure do una mano a sparecchiare.", stars: 2, feedback: "Bel pensiero! Un grazie accompagnato da un gesto vale doppio." },
         { text: "Dico «grazie» distratto, mentre guardo altro.", stars: 1, feedback: "Il grazie detto con il cuore ha bisogno degli occhi. Prova a guardare chi ti aiuta." },
