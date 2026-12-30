@@ -78,13 +78,13 @@ window.GUFO_I18N.it = {
     ],
     license: "Il Gufo Perché è un progetto educativo gratuito e senza scopo di lucro. I contenuti e le immagini sono con licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 (CC BY-NC-SA 4.0); il codice con licenza MIT.",
     licenseLink: "Leggi la licenza completa",
-    credit: "Il nome nasce da Atena, dea greca della sapienza, e dalla civetta di Minerva di Hegel, simbodo del pensiero che spicca il volo. Ispirato alla Philosophy for Children di Matthew Lipman."
+    credit: "Il nome nasce da Atena, dea greca della sapienza, e dalla civetta di Minerva di Hegel, simbolo del pensiero che spicca il volo. Ispirato alla Philosophy for Children di Matthew Lipman."
   },
   ranks: [
     { min: 0, name: "Gufo curioso", text: "Hai iniziato il sentiero dei perché. Ogni domanda è un passo avanti: continua a esplorare!", quote: "«La filosofia comincia con la meraviglia.» — Platone" },
-    { min: 0.4, name: "Gufo pensatore", text: "Stai imparando che pensare è un po’ come camminare: un passo alla volta, con calma.", quote: "«So di non sapere.» — Socrate" },
-    { min: 0.7, name: "Gufo saggio", text: "Le tue risposte mostrano che pensi alle conseguenze e agli altri. Brava, bravo!", quote: "«Penso, dunque sono.» — Cartesio" },
-    { min: 0.9, name: "Grande filosofo", text: "Hai ascoltato, riflettuto e scelto con il cuore e con la testa. Il sentiero è tuo: ora costruiscine altri!", quote: "«La nottola di Minerva spicca il volo sul far della sera.» — Hegel" }
+    { min: 0.4, name: "Gufo pensatore", text: "Stai percorrendo il sentiero: ogni domanda affrontata è un passo avanti. Continua con calma.", quote: "«So di non sapere.» — Socrate" },
+    { min: 0.7, name: "Gufo saggio", text: "Hai affrontato molte domande e hai scritto le tue riflessioni. Brava, bravo!", quote: "«Penso, dunque sono.» — Cartesio" },
+    { min: 0.9, name: "Grande filosofo", text: "Hai affrontato il sentiero e hai scritto le tue riflessioni personali. Ora costruiscine altri!", quote: "«La nottola di Minerva spicca il volo sul far della sera.» — Hegel" }
   ],
   bands: {
     "5-7": {
