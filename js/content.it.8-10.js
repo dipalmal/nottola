@@ -8,8 +8,8 @@
       question: "Una promessa vale più di una curiosità?",
       why: { q: "Perché una promessa è come un ponte?", a: "Perché un ponte unisce due rive che, senza di lui, restano separate. La fiducia funziona così: io ti confido una cosa importante e tu mi dici «mi fido di te». Se il ponte cade, si resta lontani. Per questo la lealtà è una delle prime forme di giustizia." },
       options: [
-        { text: "Non rispondo e cambio discorso. Una promessa fatta a un’amica è un tesoro: se lo perdi, lei non si fida più di te.", stars: 2, feedback: "Hai protetto la fiducia di Giulia. La lealtà è una delle prime forme di giustizia: io mi fido di te, tu ti fidi di me." },
-        { text: "Racconto tutto: magari non è un segreto così importante.", stars: 1, feedback: "La curiosità è una bella qualità! Ma chiediti: se fossi tu al posto di Giulia, come ti sentiresti? A volte pensare al posto dell’altro aiuta a scegliere." },
+        { text: "Non rispondo e cambio discorso: una promessa è un tesoro.", stars: 2, feedback: "Hai protetto la fiducia di Giulia. La lealtà è una delle prime forme di giustizia: io mi fido di te, tu ti fidi di me." },
+        { text: "Racconto tutto: magari non è un segreto così importante, e poi mi scuso.", stars: 1, feedback: "La curiosità è una bella qualità! Ma chiediti: se fossi tu al posto di Giulia, come ti sentiresti? A volte pensare al posto dell’altro aiuta a scegliere." },
         { text: "Rispondo: «Non posso parlare di Giulia. Se vuoi, ti racconto una cosa mia».", stars: 2, feedback: "Ottima idea! Così proteggi il segreto e non lasci l’altra compagna a mani vuote. Si chiama lealtà." }
       ]
     },
@@ -41,9 +41,9 @@
       question: "Perché seguire una regola anche quando nessuno guarda?",
       why: { q: "Perché una regola vale anche quando nessuno ci guarda?", a: "Perché una regola giusta non serve a chi controlla: serve a chi ci vive dentro. Se la rispetti solo quando c’è la maestra, la regola diventa una paura. Se ne capisci il senso, diventa una scelta tua: ed è questa la libertà." },
       options: [
-        { text: "Non corro. La regola serve anche a me: se tutti corressero, qualcuno si farebbe male.", stars: 2, feedback: "Hai trovato il senso della regola! Leibniz diceva che una regola giusta vale per tutti, come una legge della matematica." },
-        { text: "Corro piano piano, così non faccio male a nessuno.", stars: 1, feedback: "Cerchi un compromesso, furbo! Ma attenzione: se ognuno decide da solo quando rompere la regola, la regola non esiste più." },
-        { text: "Non corro solo perché c’è la maestra.", stars: 1, feedback: "Così la regola diventa una paura, non una scelta. Il vero filosofo segue la regola perché ha capito a cosa serve." }
+        { text: "Non corro: la regola serve anche a me.", stars: 2, feedback: "Hai trovato il senso della regola! Leibniz diceva che una regola giusta vale per tutti, come una legge della matematica." },
+        { text: "Corro piano piano, tanto non faccio male a nessuno.", stars: 1, feedback: "Cerchi un compromesso, furbo! Ma attenzione: se ognuno decide da solo quando rompere la regola, la regola non esiste più." },
+        { text: "Non corro solo perché c’è la maestra, ma appena esce corro.", stars: 1, feedback: "Così la regola diventa una paura, non una scelta. Il vero filosofo segue la regola perché ha capito a cosa serve." }
       ]
     },
     {
@@ -63,9 +63,9 @@
       question: "Che cosa vuol dire conoscere qualcuno?",
       why: { q: "Perché conoscere qualcuno fa sparire la parola «diverso»?", a: "Perché la paura dell’altro nasce spesso da ciò che non conosciamo. Quando chiedi, assaggi e ascolti, l’estraneo diventa una persona. Socrate diceva «so di non sapere»: chi sa di non sapere ha voglia di imparare." },
       options: [
-        { text: "Mi avvicino e le chiedo di farmi assaggiare il suo cibo e di insegnarmi una parola della sua lingua.", stars: 2, feedback: "Che bella idea! Conoscere è come viaggiare senza spostarsi. Socrate diceva: «So di non sapere»: chi sa di non sapere ha voglia di imparare." },
-        { text: "Sto con i miei amici di sempre e aspetto che si faccia avanti lei.", stars: 1, feedback: "Aspettare non è sbagliato, ma il primo passo è il più difficile. E spesso chi arriva nuovo ha più paura di te." },
-        { text: "La guardo da lontano: è troppo diversa da me.", stars: 1, feedback: "«Diversa» è una parola che esiste solo se non conosci. Appena la conosci, la diversità diventa una scoperta." }
+        { text: "Mi avvicino e le chiedo di farmi assaggiare il suo cibo.", stars: 2, feedback: "Che bella idea! Conoscere è come viaggiare senza spostarsi. Socrate diceva: «So di non sapere»: chi sa di non sapere ha voglia di imparare." },
+        { text: "Sto con i miei amici di sempre e aspetto che si faccia avanti lei, anche se è sola.", stars: 1, feedback: "Aspettare non è sbagliato, ma il primo passo è il più difficile. E spesso chi arriva nuovo ha più paura di te." },
+        { text: "La guardo da lontano: è troppo diversa da me, e non so che dire.", stars: 1, feedback: "«Diversa» è una parola che esiste solo se non conosci. Appena la conosci, la diversità diventa una scoperta." }
       ]
     },
     {
@@ -86,7 +86,7 @@
       why: { q: "Perché mantenere una promessa è un patto?", a: "Perché una promessa è una parola che diventa un legame. Io ti do la mia parola e tu mi dai la tua fiducia: è un patto. Chi mantiene la parola costruisce fiducia e può essere creduto." },
       options: [
         { text: "Vado da Marco e gli chiedo di venire insieme alla festa dopo.", stars: 2, feedback: "Mantieni la parola e cerchi una soluzione per tutti. Una promessa è un ponte tra te e l’altro: se lo togli, si resta separati." },
-        { text: "Vado alla festa. Marco capirà.", stars: 1, feedback: "Forse capirà, ma forse si sentirà poco importante. Chiedersi «e se fosse lui a farlo a me?» è un ottimo modo per scegliere." },
+        { text: "Vado alla festa: Marco capirà, e glielo spiego dopo.", stars: 1, feedback: "Forse capirà, ma forse si sentirà poco importante. Chiedersi «e se fosse lui a farlo a me?» è un ottimo modo per scegliere." },
         { text: "Vado alla festa solo se prima avviso Marco e gli propongo un altro giorno.", stars: 2, feedback: "Hai ragione: a volte non si può fare tutto. Ma dire la verità in anticipo è molto diverso dallo sparire." }
       ]
     },
@@ -107,9 +107,9 @@
       question: "Le cose hanno un valore, ma anche una storia. Quale conta di più?",
       why: { q: "Perché essere giusti ci fa stare bene?", a: "Perché dentro di noi sentiamo quando facciamo del bene. Epicuro cercava la felicità nelle cose semplici e serene, e i filosofi chiamano «coscienza» quella voce che ci dice che cosa è giusto. Ascoltarla ci fa stare bene con noi stessi." },
       options: [
-        { text: "Lo porto a un adulto o dai carabinieri. Qualcuno forse ci ha perso molto più dei soldi.", stars: 2, feedback: "Hai pensato alla persona a cui manca quel portafoglio. L’empatia, cioè sentire quello che sente l’altro, è il cuore dell’etica." },
-        { text: "Mi tengo i soldi: chi trova, tiene.", stars: 1, feedback: "È un detto antico: «chi trova, tiene». Ma un detto non è una risposta giusta. Chiediti chi, forse, sta piangendo per quel portafoglio." },
-        { text: "Lo lascio lì: non voglio problemi.", stars: 1, feedback: "Evitare i problemi è comprensibile. Però hai tra le mani una possibilità: con un piccolo gesto puoi aiutare qualcuno che non conosci." }
+        { text: "Lo porto a un adulto o dai carabinieri.", stars: 2, feedback: "Hai pensato alla persona a cui manca quel portafoglio. L’empatia, cioè sentire quello che sente l’altro, è il cuore dell’etica." },
+        { text: "Mi tengo i soldi: chi trova, tiene, dicono tutti.", stars: 1, feedback: "È un detto antico: «chi trova, tiene». Ma un detto non è una risposta giusta. Chiediti chi, forse, sta piangendo per quel portafoglio." },
+        { text: "Lo lascio lì: non voglio problemi, e non è affar mio.", stars: 1, feedback: "Evitare i problemi è comprensibile. Però hai tra le mani una possibilità: con un piccolo gesto puoi aiutare qualcuno che non conosci." }
       ]
     },
     {
@@ -228,8 +228,8 @@
       question: "Quando un segreto va detto a un adulto?",
       why: { q: "Perché chiedere aiuto a un adulto non è tradire un amico?", a: "Perché un segreto che fa soffrire non è un segreto da tenere: è una richiesta d’aiuto. Un vero amico cerca aiuto per l’altro, non lo lascia solo con un peso troppo grande." },
       options: [
-        { text: "Gli dico: «Ti voglio bene. Parliamone con un adulto di cui ci fidiamo, insieme».", stars: 2, feedback: "Bravissimo! Prendere sul serio la sua sofferenza e cercare aiuto insieme è il vero modo di volergli bene." },
-        { text: "Prometto di non dire niente, e non faccio altro.", stars: 1, feedback: "Mantenere la promessa sembra giusto, ma l’amico resta solo con il suo dolore. A volte chiedere aiuto è più importante della promessa." },
+        { text: "Gli dico: «Ti voglio bene. Parliamone con un adulto insieme».", stars: 2, feedback: "Bravissimo! Prendere sul serio la sua sofferenza e cercare aiuto insieme è il vero modo di volergli bene." },
+        { text: "Prometto di non dire niente, e non faccio altro, anche se mi pesa.", stars: 1, feedback: "Mantenere la promessa sembra giusto, ma l’amico resta solo con il suo dolore. A volte chiedere aiuto è più importante della promessa." },
         { text: "Lo racconto a tutti per trovare aiuto.", stars: 1, feedback: "C’è un modo migliore: parlarne con lui e con un adulto fidato, senza spargere la voce." }
       ]
     },
@@ -261,9 +261,9 @@
       question: "Fin dove si è liberi di scegliere?",
       why: { q: "Perché la libertà ha bisogno di regole?", a: "Perché essere liberi non vuol dire fare tutto quello che si vuole: vuol dire scegliere sapendo che si vive con gli altri. Si chiama «responsabilità»: la libertà cresce insieme alla capacità di dire di sì e di no con le buone ragioni." },
       options: [
-        { text: "Ne parlo con calma: «Posso restare? Mi impegno a finire il progetto e a stare con voi la prossima volta».", stars: 2, feedback: "Bravissimo! Parlare con calma e proporre un accordo è un modo maturo di essere liberi." },
-        { text: "Dico: «Faccio come voglio io!» e sbatto la porta.", stars: 1, feedback: "Dire «faccio come voglio» fa sentire liberi... per un minuto. Poi si resta soli. La libertà vera si spiega con calma." },
-        { text: "Non dico niente e vado in montagna con il muso.", stars: 1, feedback: "Vai con loro, ma dentro sei arrabbiato. Provare a dire che cosa vorresti è un passo avanti." }
+        { text: "Ne parlo con calma: «Posso restare? Mi impegno a finire il progetto».", stars: 2, feedback: "Bravissimo! Parlare con calma e proporre un accordo è un modo maturo di essere liberi." },
+        { text: "Dico: «Faccio come voglio io!» e sbatto la porta, tanto non mi ascolta nessuno.", stars: 1, feedback: "Dire «faccio come voglio» fa sentire liberi... per un minuto. Poi si resta soli. La libertà vera si spiega con calma." },
+        { text: "Non dico niente e vado in montagna con il muso, e non mi diverto.", stars: 1, feedback: "Vai con loro, ma dentro sei arrabbiato. Provare a dire che cosa vorresti è un passo avanti." }
       ]
     },
     {
@@ -272,9 +272,9 @@
       question: "Che cosa si fa quando qualcuno ha bisogno di aiuto?",
       why: { q: "Perché il cane in auto al sole è in pericolo?", a: "Perché in poco tempo l’auto diventa un forno e il cane non può scendere. Aspettare il padrone può essere fatale: un adulto deve chiamare subito il 112." },
       options: [
-        { text: "Cerco subito un adulto e gli dico di chiamare il 112: il cane in auto al sole rischia di morire.", stars: 2, feedback: "Bravissimo! Un adulto chiama subito il 112: il cane in auto al sole può morire in pochi minuti." },
-        { text: "Picchio sul vetro per farlo smettere di abbaiare.", stars: 1, feedback: "Il cane abbaia perché sta male. Picchiare sul vetro non lo aiuta: serve un adulto che apra l’auto." },
-        { text: "Non è un mio problema: vado via.", stars: 1, feedback: "Forse non è il tuo cane, ma è una vita che soffre. Un adulto avvisato può salvarlo." }
+        { text: "Cerco subito un adulto: il cane in auto al sole rischia di morire.", stars: 2, feedback: "Bravissimo! Un adulto chiama subito il 112: il cane in auto al sole può morire in pochi minuti." },
+        { text: "Picchio sul vetro per farlo smettere di abbaiare, ma non serve a niente.", stars: 1, feedback: "Il cane abbaia perché sta male. Picchiare sul vetro non lo aiuta: serve un adulto che apra l’auto." },
+        { text: "Non è un mio problema: vado via, e non ci penso più.", stars: 1, feedback: "Forse non è il tuo cane, ma è una vita che soffre. Un adulto avvisato può salvarlo." }
       ]
     },
     {
