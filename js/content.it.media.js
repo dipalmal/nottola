@@ -50,7 +50,7 @@
       id: "dubbio", icon: "❓", theme: "Conoscenza", title: "La verità è una sola?",
       situation: "Due amici litigano: uno dice «la verità è una sola», l’altro «no, ognuno ha la sua verità». Ti chiedono che cosa pensi.",
       question: "Ognuno ha la sua verità?",
-      why: { q: "Perché distinguere «opinione» e «verità»?", a: "Perché un’opinione è un punto di vista: può essere diversa dalla mia e va rispettata. Una verità è un fatto che si può verificare: l’acqua bolle a 100 gradi. Socrate diceva che chi conosce le proprie opinioni e chiede prove scopre la verità." },
+      why: { q: "Perché distinguere «opinione» e «verità»?", a: "Perché un’opinione è un punto di vista: può essere diversa dalla mia e va rispettata. Una verità è un fatto che si può verificare: l’acqua bolle a 100 gradi. Chi conosce le proprie opinioni e chiede prove scopre la verità." },
       options: [
         { text: "Dico: «Le opinioni possono essere diverse; i fatti si verificano con prove».", stars: 2, feedback: "Ottima distinzione! Rispettare le opinioni non vuol dire rinunciare a cercare la verità." },
         { text: "Dico: «Ognuno ha la sua verità, quindi niente è vero».", stars: 1, feedback: "Così nessuna discussione avrebbe senso: nemmeno questa! Alcune cose si possono verificare, e lì la verità è una." },
@@ -119,7 +119,7 @@
       why: { q: "Perché si può disobbedire a una legge ingiusta senza usare la violenza?", a: "Perché la disobbedienza civile, come la chiamava Thoreau e come faceva Gandhi, non è violenza: è dire pubblicamente «questa legge è sbagliata» e accettarne le conseguenze per cambiarla. Antigone, nella tragedia di Sofocle, sfida una legge ingiusta in nome di un dovere più grande." },
       options: [
         { text: "Ne parlo con calma con i rappresentanti e con la scuola, e propongo una regola diversa.", stars: 2, feedback: "Ottimo! Cambiare una regola ingiusta con il dialogo e le buone ragioni è la strada più efficace." },
-        { text: "Infango la regola ogni giorno e dico: «Tanto è ingiusta».", stars: 1, feedback: "Se la regola è ingiusta, ha senso contestarla, non tradirla in silenzio. Meglio dirlo chiaramente e proporre un cambiamento." },
+        { text: "Infrango la regola ogni giorno e dico: «Tanto è ingiusta».", stars: 1, feedback: "Se la regola è ingiusta, ha senso contestarla, non tradirla in silenzio. Meglio dirlo chiaramente e proporre un cambiamento." },
         { text: "Organizzo una protesta con i compagni, con cartelli e discorsi, senza violenza.", stars: 2, feedback: "Manifestare pacificamente è un diritto. Rendete chiare le ragioni e cercate il dialogo: è così che si cambia una regola." }
       ]
     },
@@ -153,7 +153,7 @@
       options: [
         { text: "Dico: «Difendersi può essere necessario, ma la guerra va evitata con il dialogo e il diritto».", stars: 2, feedback: "Risposta matura! Riconosce i limiti della guerra e indica la strada più difficile ma più giusta: la pace." },
         { text: "Dico: «La guerra è sempre sbagliata, punto. Chi si difende è come chi attacca».", stars: 1, feedback: "La pace è l’ideale, ma la storia è più complessa: difendersi non è uguale ad aggredire. Il pensiero critico riflette, non semplifica." },
-        { text: "Dico: «La guerra è bella, fa crescere gli eroi».", stars: 1, feedback: "Dietro gli eroi ci sono persone che muoiono, spesso innocenti. La guerra non è un gioco: merita rispetto e orrore." }
+        { text: "Dico: «Se ci attaccano, dobbiamo rispondere con la forza: la pace si difende anche così».", stars: 1, feedback: "La difesa è comprensibile, ma la forza non è l’unica risposta. Il pensiero critico cerca anche vie diplomatiche." }
       ]
     },
     {
@@ -237,7 +237,7 @@
       id: "sofferenza", icon: "💔", theme: "Bene e male", title: "Perché il dolore?",
       situation: "Vedi un servizio su bambini che soffrono per una guerra o una malattia. Ti chiedi: «Se il mondo è stato creato bene, perché esiste il male?»",
       question: "Perché esiste la sofferenza?",
-      why: { q: "Perché i filosofi si chiedono perché esiste il male?", a: "Perché è una delle domande più antiche: se c’è un Dio buono, perché permette il dolore innocente? Alcuni rispondono che l’uomo è libero e può scegliere il male; altri che il dolore resta un mistero da non giustificare mai. La domanda, diceva Leibniz, è il compito più difficile della ragione." },
+      why: { q: "Perché i filosofi si chiedono perché esiste il male?", a: "Perché è una delle domande più antiche: se c’è un Dio buono, perché permette il dolore innocente? Alcuni rispondono che l’uomo è libero e può scegliere il male; altri che il dolore resta un mistero da non giustificare mai. La domanda resta il compito più difficile della ragione." },
       options: [
         { text: "Dico: «Non so spiegarlo, ma posso fare qualcosa per chi soffre».", stars: 2, feedback: "Risposta saggia e generosa! Lottare contro il dolore, anche in piccolo, è più utile di ogni spiegazione." },
         { text: "Dico: «Se il dolore esiste, allora non esiste nessun bene».", stars: 1, feedback: "Il dolore è reale, ma anche la solidarietà e la cura lo sono. Una risposta troppo veloce non rende giustizia alla complessità." },
@@ -274,7 +274,7 @@
       options: [
         { text: "Dico: «Le foto perfette sono solo un momento scelto: io valgo per quello che sono».", stars: 2, feedback: "Esatto! Smontare l’inganno della perfezione è un atto di libertà e di autostima." },
         { text: "Passo ore a confrontarmi e a modificare le mie foto.", stars: 1, feedback: "Confrontarsi con immagini ritoccate è una gara persa in partenza. La tua unicità non ha bisogno di filtri." },
-        { text: "Dico: «L’aspetto è tutto: se non sono bello non valgo niente».", stars: 1, feedback: "Falso! Il valore di una persona non si misura in centimetri né in «mi piace». Guardati con gli occhi di chi ti vuole bene." }
+        { text: "Dico: «Voglio piacere agli altri, quindi mi preoccupo molto del mio aspetto».", stars: 1, feedback: "Preoccuparsi dell’aspetto è normale, ma non è tutto. Il valore di una persona non si misura in «mi piace»." }
       ]
     },
     {
@@ -283,8 +283,8 @@
       question: "Si può fare un male per evitare un male più grande?",
       why: { q: "Perché il dilemma del carrello divide i filosofi?", a: "Perché mette in tensione due principi: «non fare mai del male a un innocente» e «salva il maggior numero di persone». Gli utilitaristi scelgono la leva, Kant direbbe che non si può usare una persona come mezzo. Non c’è una risposta facile: il valore del dilemma è obbligarci a pensare." },
       options: [
-        { text: "Rifletto e dico: «Non è una risposta facile: devo spiegare perché scelgo».", stars: 2, feedback: "Esatto! Il dilemma è un esercizio di pensiero: conta la riflessione, non una risposta automatica." },
-        { text: "Dico: «Tiro la leva senza pensarci: cinque è più di uno».", stars: 1, feedback: "Il calcolo è veloce, ma il problema è più profondo: che diritto ho di decidere chi muore? Approfondisci il dubbio." },
+        { text: "Dico: «Tiro la leva: salvare cinque vite vale più di una».", stars: 2, feedback: "Hai scelto di salvare il maggior numero: è la risposta utilitarista, motivata e difendibile." },
+        { text: "Dico: «Non tiro la leva: non posso usare una persona come mezzo».", stars: 2, feedback: "Hai scelto di non fare del male a un innocente: è la risposta kantiana, motivata e difendibile." },
         { text: "Dico: «Non faccio niente, così non mi sporco le mani».", stars: 1, feedback: "Non scegliere è ancora una scelta, con le sue conseguenze. Anche la comodità, a volte, ha un costo etico." }
       ]
     },
