@@ -41,7 +41,7 @@
       question: "Perché seguire una regola anche quando nessuno guarda?",
       why: { q: "Perché una regola vale anche quando nessuno ci guarda?", a: "Perché una regola giusta non serve a chi controlla: serve a chi ci vive dentro. Se la rispetti solo quando c’è la maestra, la regola diventa una paura. Se ne capisci il senso, diventa una scelta tua: ed è questa la libertà." },
       options: [
-        { text: "Non corro: la regola serve anche a me.", stars: 2, feedback: "Hai trovato il senso della regola! Leibniz diceva che una regola giusta vale per tutti, come una legge della matematica." },
+        { text: "Non corro: la regola serve anche a me.", stars: 2, feedback: "Hai trovato il senso della regola! Leibniz pensava che il mondo sia ordinato da una ragione profonda: le regole giuste non sono arbitrarie, ma riflettono un ordine razionale che vale per tutti. Seguirle non è obbedire a caso: è riconoscere quel senso." },
         { text: "Corro piano piano, tanto non faccio male a nessuno.", stars: 1, feedback: "Cerchi un compromesso, furbo! Ma attenzione: se ognuno decide da solo quando rompere la regola, la regola non esiste più." },
         { text: "Non corro solo perché c’è la maestra, ma appena esce corro.", stars: 1, feedback: "Così la regola diventa una paura, non una scelta. Il vero filosofo segue la regola perché ha capito a cosa serve." }
       ]
