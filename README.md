@@ -17,7 +17,7 @@ Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il to
 - **Scuola media — «Giovani pensatori»**: identità, social media, fake news, intelligenza artificiale, cyberbullismo, libertà, disobbedienza civile, punizione, guerra e pace, ambiente, diritti animali, felicità, potere, fede, dilemma del carrello, futuro.
 - **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura.
 
-A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano stelle (1 o 2) per ogni riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
+A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano due stelle per ogni domanda, una per la risposta e una per la riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
 
 Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambiente…). Durante il gioco, sopra la mappa del sentiero, le etichette si possono toccare per giocare solo le domande di un tema; «Tutti i temi» riporta al sentiero completo.
 
@@ -64,7 +64,7 @@ Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
 
 - `id` (unico nella fascia), `icon`, `theme`, `title`, `situation`, `question`;
 - `why`: `{ q, a }`, la domanda del perché e la sua spiegazione (deve iniziare con «Perché»);
-- `options`: tre voci con `text`, `stars` (1 o 2) e `feedback`.
+- `options`: tre voci con `text` e `feedback` (senza campo `stars`).
 
 Se cambi i file, aumenta `VERSION` in `sw.js` e aggiorna `ui.version` in `js/content.it.js` (è la versione mostrata nella finestra «Per genitori e insegnanti»).
 
