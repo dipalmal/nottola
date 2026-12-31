@@ -47,6 +47,13 @@ window.GUFO_I18N.it = {
     installed: "Il Gufo Perché è installato! Lo trovi tra le app.",
     installHint: "Per installarlo, usa il menu del browser: «Installa app» o «Aggiungi alla schermata Home».",
     offlineReady: "Pronto! Il gioco funziona anche senza internet.",
+    progressExport: "Salva i progressi in un file",
+    progressImport: "Carica i progressi da un file",
+    progressExported: "File dei progressi creato: lo trovi tra i file scaricati.",
+    progressExportError: "Non è stato possibile creare il file dei progressi.",
+    progressConfirmImport: "Vuoi sostituire i progressi di questo dispositivo con quelli del file?",
+    progressImported: "Progressi caricati. Il gioco si riapre…",
+    progressError: "Il file non è valido: i progressi non sono stati toccati.",
     version: "Versione 1.7.24"
   },
   about: {

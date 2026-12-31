@@ -15,6 +15,7 @@ var APP_SHELL = [
   "./js/content.it.media.js",
   "./js/content.it.famiglia.js",
   "./js/app.js",
+  "./js/progress-file.js",
   "./scheda.html",
   "./js/scheda.js",
   "./miti.html",

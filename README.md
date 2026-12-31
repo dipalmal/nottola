@@ -34,6 +34,7 @@ js/content.it.media.js        30 domande per la scuola media
 js/content.it.famiglia.js     10 domande del sentiero Famiglia
 js/content.it.miti.js         12 miti della filosofia (racconto, idea, perché, domanda)
 js/app.js                     logica del gioco, temi, suoni, PWA
+js/progress-file.js          salvataggio e caricamento dei progressi su file
 miti.html                     sezione «I miti della filosofia»
 js/miti.js                    costruisce la sezione dei miti e ricorda i miti letti
 scheda.html                   scheda didattica stampabile (una per sentiero, più i miti)
