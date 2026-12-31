@@ -45,7 +45,7 @@ Svuotare i dati del sito cancella anche la copia dei file del gioco per l’uso 
 
 ## Salvataggio dei progressi su file
 
-Nella finestra «Per genitori e insegnanti» si possono salvare i progressi in un file JSON («Salva i progressi in un file»). Il file viene creato dal browser sul dispositivo e contiene risposte, stelle, riflessioni scritte, fascia e tema scelti, impostazione del suono e miti già letti. Non viene inviato a nessuno: resta dove lo salvi tu. Con «Carica i progressi da un file» il browser legge il file in locale e scrive i dati nella memoria locale del dispositivo, dopo una richiesta di conferma. Un file non valido viene rifiutato e i progressi presenti non cambiano. Cancellare il file dai tuoi documenti non cancella i progressi nel browser, e viceversa.
+Nella pagina iniziale, vicino a «Azzera i progressi», si possono salvare i progressi in un file JSON («Salva i progressi in un file»). Il file viene creato dal browser sul dispositivo e contiene risposte, stelle, riflessioni scritte, fascia e tema scelti, impostazione del suono e miti già letti. Non viene inviato a nessuno: resta dove lo salvi tu. Con «Carica i progressi da un file» il browser legge il file in locale e scrive i dati nella memoria locale del dispositivo, dopo una richiesta di conferma. Un file non valido viene rifiutato e i progressi presenti non cambiano. Cancellare il file dai tuoi documenti non cancella i progressi nel browser, e viceversa.
 
 ## Uso senza internet
 

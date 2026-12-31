@@ -35,7 +35,7 @@ Le domande di riflessione stanno in `js/content.it.js`, in `bands.<fascia>.refle
 
 ## Salvare i progressi in un file
 
-Nella finestra «Per genitori e insegnanti», in fondo, ci sono due link:
+Nella pagina iniziale, sotto i sentieri e vicino a «Azzera i progressi», ci sono due link:
 
 - **Salva i progressi in un file** scarica `gufo-perche-progressi-AAAA-MM-GG.json`. Il file contiene risposte e stelle di tutti i sentieri, riflessioni scritte, ultima fascia e ultimo tema scelti, impostazione del suono e miti già letti.
 - **Carica i progressi da un file** apre la scelta del file, chiede conferma e sostituisce i progressi del dispositivo. Il gioco si riapre al punto salvato. Un file non valido viene rifiutato con un messaggio e i progressi restano come prima.
@@ -127,7 +127,7 @@ Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 ## Privacy
 
-Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle, tappe e riflessioni restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. I progressi si possono anche esportare in un file JSON dalla finestra «Per genitori e insegnanti»: il file nasce sul dispositivo, contiene le riflessioni scritte e resta dove lo salvi tu; il caricamento legge il file in locale senza inviarlo a nessuno. Dove sono i dati e come cancellarli è spiegato in [`PRIVACY.md`](PRIVACY.md).
+Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle, tappe e riflessioni restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. I progressi si possono anche esportare in un file JSON dalla pagina iniziale: il file nasce sul dispositivo, contiene le riflessioni scritte e resta dove lo salvi tu; il caricamento legge il file in locale senza inviarlo a nessuno. Dove sono i dati e come cancellarli è spiegato in [`PRIVACY.md`](PRIVACY.md).
 
 La nota completa è in [`PRIVACY.md`](PRIVACY.md).
 

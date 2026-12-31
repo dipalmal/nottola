@@ -88,6 +88,13 @@
         <div class="home-actions">
           <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="restart" hidden>Ricomincia da capo</button>
         </div>
+        <p class="home-progress" id="aboutProgress">
+          <a class="wiki-link" href="#" id="exportProgressBtn" data-i18n="progressExport">Salva i progressi in un file</a>
+          ·
+          <a class="wiki-link" href="#" id="importProgressBtn" data-i18n="progressImport">Carica i progressi da un file</a>
+        </p>
+        <p class="home-progress" id="progressMsg" role="status" aria-live="polite" hidden></p>
+        <input type="file" id="importProgressInput" accept=".json,application/json" hidden>
         <p class="hint" data-i18n="homeHint">Tre sentieri: 5–7 anni, 8–10 anni, scuola media · Funziona anche senza internet · Si installa come app</p>
       </div>
     </section>
@@ -186,13 +193,6 @@
       <button type="button" class="modal-close" data-close="aboutModal" aria-label="Chiudi">✕</button>
       <h2 id="aboutTitle" data-i18n="aboutTitle">Per genitori e insegnanti</h2>
       <div id="aboutBody"></div>
-      <p class="about-sheets" id="aboutProgress">
-        <a class="wiki-link" href="#" id="exportProgressBtn" data-i18n="progressExport">Salva i progressi in un file</a>
-        ·
-        <a class="wiki-link" href="#" id="importProgressBtn" data-i18n="progressImport">Carica i progressi da un file</a>
-      </p>
-      <p class="about-sheets" id="progressMsg" role="status" aria-live="polite" hidden></p>
-      <input type="file" id="importProgressInput" accept=".json,application/json" hidden>
       <p class="about-version" data-i18n="version">Versione 1.7.26</p>
     </div>
   </div>

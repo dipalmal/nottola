@@ -329,6 +329,15 @@ main {
 
 .home-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 
+.home-progress {
+  margin: 10px 0 0;
+  font-size: .84rem;
+  color: rgba(255,255,255,.78);
+  line-height: 1.5;
+}
+.home-progress .wiki-link:hover, .home-progress .wiki-link:focus-visible { color: var(--gold); }
+.home-progress .wiki-link:focus-visible { outline-color: var(--gold); }
+
 .hint { margin: 18px 0 0; font-size: .85rem; color: rgba(255,255,255,.66); line-height: 1.5; }
 
 /* ---------- pulsanti ---------- */
