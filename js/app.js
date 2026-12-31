@@ -228,7 +228,7 @@
         ' <a class="wiki-link" href="LICENSE.md" target="_blank" rel="noopener noreferrer">' +
         escapeHtml(a.licenseLink || "Licenza") + '</a></p>';
     }
-    html += '<p class="about-credit">' + linkify(a.credit) + '</p>';
+    if (a.credit) html += '<p class="about-credit">' + linkify(a.credit) + '</p>';
     $("aboutBody").innerHTML = html;
   }
 

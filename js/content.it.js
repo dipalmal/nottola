@@ -99,7 +99,7 @@ window.GUFO_I18N.it = {
     ],
     license: "Il Gufo Perché è un progetto educativo gratuito e senza scopo di lucro. I contenuti e le immagini sono con licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 (CC BY-NC-SA 4.0); il codice con licenza MIT.",
     licenseLink: "Leggi la licenza completa",
-    credit: "Il nome nasce da Atena, dea greca della sapienza, e dalla civetta di Minerva di Hegel, simbolo del pensiero che spicca il volo."
+    credit: ""
   },
   ranks: [
     { min: 0, name: "Gufo curioso", text: "Hai iniziato il sentiero dei perché. Ogni domanda è un passo avanti: continua a esplorare!", quote: "«La filosofia comincia con la meraviglia.» — Platone" },
