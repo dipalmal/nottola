@@ -88,7 +88,7 @@ window.GUFO_I18N.it = {
   ],
   bands: {
     "5-7": {
-      reflection: "E se il bambino fosse tu? Che cosa proveresti?",
+      reflection: "E se il bambino fossi tu? Che cosa proveresti?",
       label: "5–7 anni",
       name: "Primi perché",
       desc: "Domande semplici e vicine alla vita di ogni giorno: condividere, dire la verità, chiedere scusa, aspettare il proprio turno, avere coraggio."
