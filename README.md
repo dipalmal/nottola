@@ -72,7 +72,14 @@ Non ci sono dipendenze né passaggi di build: è un sito statico puro.
 
 ## Schede didattiche stampabili
 
-Per ogni sentiero c’è una scheda pronta da stampare: le domande con le tre possibilità e «Il perché del gufo». Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (per esempio `scheda.html?band=8-10`, `scheda.html?band=famiglia`). C’è anche la scheda dei miti in `scheda.html?band=miti`. La pagina ha il pulsante «Stampa questa scheda» e uno stile di stampa dedicato. Anche nella scheda le tre possibilità sono mescolate a ogni apertura, come nel gioco.
+Per ogni sentiero c’è una scheda pronta da stampare che segue il metodo del gioco:
+
+- la situazione, la domanda e le tre possibilità, mescolate a ogni apertura come nel gioco;
+- per ogni possibilità il **commento neutro del gufo**: spiega un punto di vista e non dà verdetti, e nessuna scelta viene bocciata;
+- **«Il perché del gufo»** con la domanda del perché e l’idea del filosofo;
+- un riquadro **«La mia riflessione»** con la domanda di riflessione della fascia e tre righe per scrivere il proprio pensiero.
+
+Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (per esempio `scheda.html?band=8-10`, `scheda.html?band=famiglia`). C’è anche la scheda dei miti in `scheda.html?band=miti`, con il riquadro per la riflessione dopo la domanda aperta. La pagina ha il pulsante «Stampa questa scheda» e uno stile di stampa dedicato.
 
 ## I miti della filosofia
 

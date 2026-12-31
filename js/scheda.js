@@ -1,5 +1,6 @@
 /* Il Gufo Perché — scheda didattica stampabile (scheda.html?band=5-7).
-   Mostra le domande di un sentiero con le tre possibilità e «Il perché del gufo». */
+   Mostra le domande di un sentiero con le tre possibilità, il commento neutro
+   del gufo per ogni possibilità, «Il perché del gufo» e uno spazio per la riflessione. */
 (function () {
   "use strict";
 
@@ -57,6 +58,20 @@
     return order.map(function (idx) { return options[idx]; });
   }
 
+  function linesHtml(n) {
+    var h = '<div class="scheda-lines" aria-hidden="true">';
+    for (var i = 0; i < n; i++) h += "<span></span>";
+    return h + "</div>";
+  }
+
+  /* Riquadro per la riflessione personale: la domanda della fascia e righe per scrivere. */
+  function reflectionHtml(prompt) {
+    return '<div class="scheda-reflection">' +
+      '<p class="scheda-reflection-title">' + esc(ui("sheetReflectionTitle", "La mia riflessione")) + '</p>' +
+      (prompt ? '<p class="scheda-reflection-prompt">' + esc(prompt) + '</p>' : '') +
+      linesHtml(3) + '</div>';
+  }
+
   function cardsHtml(band) {
     var list = meta(band).cards || [];
     var html = "";
@@ -68,13 +83,16 @@
         '<p class="scheda-question"><span aria-hidden="true">🦉</span> ' + esc(c.question) + '</p>' +
         '<ol class="scheda-options">';
       mixedOptions(c.options).forEach(function (o) {
-        html += '<li>' + esc(o.text) + '</li>';
+        html += '<li><p class="scheda-option-text">' + esc(o.text) + '</p>' +
+          '<p class="scheda-option-feedback"><span class="scheda-feedback-label">' +
+          esc(ui("sheetFeedbackLabel", "Il gufo commenta")) + ':</span> ' + esc(o.feedback || "") + '</p></li>';
       });
       html += '</ol>';
       if (c.why && c.why.a) {
         html += '<div class="scheda-why"><p class="scheda-why-q">' + esc(ui("whyLabel", "Il perché del gufo")) + ': ' +
           esc(c.why.q) + '</p><p>' + esc(c.why.a) + '</p></div>';
       }
+      html += reflectionHtml(meta(band).reflection || ui("reflectionPrompt", "E tu, cosa ne pensi adesso? Prova a scrivere il tuo pensiero."));
       html += '</section>';
     });
     return html;
@@ -84,7 +102,7 @@
     var html = '<nav class="scheda-nav" aria-label="Sentieri">' +
       '<a class="scheda-tab scheda-back" href="./">← Torna al gioco</a></nav>' +
       '<h1 class="scheda-title">Schede didattiche stampabili</h1>' +
-      '<p class="scheda-intro">Scegli un sentiero: si apre una scheda pronta da stampare con le domande, le tre possibilità e «Il perché del gufo». ' +
+      '<p class="scheda-intro">Scegli un sentiero: si apre una scheda pronta da stampare con le domande, le tre possibilità con il commento neutro del gufo, «Il perché del gufo» e uno spazio per la riflessione personale. ' +
       'Ogni scheda si può usare a scuola o a casa; per giocare online torna al <a href="./">gioco</a>.</p><ul class="scheda-intro">';
     BANDS.forEach(function (b) {
       var m = meta(b);
@@ -107,8 +125,8 @@
       '<h1 class="scheda-title">' + esc(m.label || band) + (m.name ? ' — ' + esc(m.name) : '') + '</h1>' +
       '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
       list.length + ' domande</p>' +
-      '<p class="scheda-legend">Leggete la situazione, scegliete insieme tra le tre possibilità e poi confrontatevi con «Il perché del gufo». ' +
-      'Nessuna risposta è sbagliata: ogni scelta riceve una spiegazione. Una stella per la risposta, una per la riflessione personale.' +
+      '<p class="scheda-legend">Leggete la situazione e la domanda. Ognuno sceglie una possibilità, poi si leggono i commenti del gufo: sono neutri, nessuno è un verdetto e nessuna scelta viene bocciata. ' +
+      'Ogni commento apre un punto di vista diverso: confrontate le ragioni. Poi c’è «Il perché del gufo» e, alla fine, la riflessione personale da scrivere nello spazio apposito.' +
       (band === "famiglia" ? ' Questo sentiero è pensato per giocare insieme, bambini e adulti.' : '') + '</p>' +
       '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
       cardsHtml(band) + footHtml();
@@ -134,6 +152,7 @@
           esc(c.why.q) + '</p><p>' + esc(c.why.a) + '</p></div>' : '') +
         '<p class="scheda-question mito-question"><span aria-hidden="true">🦉</span> ' + esc(M.questionLabel || "Domanda per pensare") +
         ': ' + esc(c.question) + '</p>' +
+        reflectionHtml("") +
         '</section>';
     });
     return html;

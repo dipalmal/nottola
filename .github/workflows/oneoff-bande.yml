@@ -1,0 +1,28 @@
+name: One-off scheda
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  oneoff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Aggiorna la scheda
+        run: |
+          set -e
+          git config user.name "dipalmal"
+          git config user.email "75078489+dipalmal@users.noreply.github.com"
+          node scripts/scheda-patch-a.js
+          node scripts/scheda-patch-b.js content
+          git add js/scheda.js css/style.css README.md js/content.it.js
+          git commit -m "Rifà la scheda didattica: commenti neutri e spazio per la riflessione"
+          node scripts/scheda-patch-b.js version
+          git add js/content.it.js sw.js index.html
+          git commit -m "Aggiorna la versione a 1.7.26 (cache e finestra informazioni)"
+          git rm -q .github/workflows/oneoff-bande.yml scripts/scheda-patch-a.js scripts/scheda-patch-b.js
+          git commit --amend --no-edit
+          git push origin HEAD:tmp-scheda

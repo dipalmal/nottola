@@ -54,6 +54,8 @@ window.GUFO_I18N.it = {
     progressConfirmImport: "Vuoi sostituire i progressi di questo dispositivo con quelli del file?",
     progressImported: "Progressi caricati. Il gioco si riapre…",
     progressError: "Il file non è valido: i progressi non sono stati toccati.",
+    sheetFeedbackLabel: "Il gufo commenta",
+    sheetReflectionTitle: "La mia riflessione",
     version: "Versione 1.7.25"
   },
   about: {
