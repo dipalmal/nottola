@@ -35,7 +35,7 @@ Le domande di riflessione stanno in `js/content.it.js`, in `bands.<fascia>.refle
 
 ## Verso la Philosophy for Children
 
-La finestra «Per genitori e insegnanti» (pulsante «i» in alto) presenta il progetto. All’inizio, dopo la descrizione del gioco, c’è la parte **«Verso la Philosophy for Children»**, ispirata al lavoro di **Matthew Lipman** (il suo nome apre la voce di Wikipedia in italiano). Spiega il metodo in sei passi:
+La finestra «Per genitori e insegnanti» (pulsante «i» in alto) presenta il progetto. All’inizio, dopo la descrizione del gioco, c’è la parte **«Verso la Philosophy for Children»**, ispirata al lavoro di **Matthew Lipman** e **Ann Margaret Sharp** (il nome di Lipman apre la voce di Wikipedia in italiano). Spiega il metodo in sei passi:
 
 1. si parte da una situazione concreta;
 2. si individua un problema;
@@ -44,7 +44,23 @@ La finestra «Per genitori e insegnanti» (pulsante «i» in alto) presenta il p
 5. si cercano ragioni;
 6. si impara a rivedere la propria posizione.
 
-La sezione ricorda che il bambino non deve necessariamente cambiare idea: deve imparare a capire perché la pensa in un certo modo. Poi dice qual è il valore principale del progetto: non insegnare ai bambini la filosofia, ma renderli consapevoli che stanno già facendo filosofia quando si fermano a chiedersi perché. La meraviglia (*thauma* in greco) è il punto di partenza della filosofia: il momento in cui smetti di dare per scontato ciò che ti circonda e ti fermi a chiederti «perché?». I testi stanno in `js/content.it.js`, in `about.pfcTitle`, `about.pfcIntro`, `about.pfcSteps`, `about.pfcOutro` e `about.pfcValue`; `js/app.js` li mostra in `renderAbout()`.
+La sezione ricorda che il bambino non deve necessariamente cambiare idea: deve imparare a capire perché la pensa in un certo modo. Poi dice qual è il valore principale del progetto: non insegnare ai bambini la filosofia, ma renderli consapevoli che stanno già facendo filosofia quando si fermano a chiedersi perché. La meraviglia (*thauma* in greco) è il punto di partenza della filosofia: il momento in cui smetti di dare per scontato ciò che ti circonda e ti fermi a chiederti «perché?».
+
+In questa cornice il pensiero filosofico non è solo critico: è anche creativo e «curante» (*caring thinking*), cioè attento a emozioni, valori e persone. È un aspetto su cui Ann Margaret Sharp ha lavorato in modo particolare. I testi stanno in `js/content.it.js`, in `about.pfcTitle`, `about.pfcIntro`, `about.pfcSteps`, `about.pfcOutro` e `about.pfcValue`; `js/app.js` li mostra in `renderAbout()`.
+
+### Cosa il Gufo Perché riprende dalla P4C e cosa no
+
+La P4C è il metodo messo a punto da Lipman e Sharp: la classe diventa una «comunità di ricerca». Si parte da una storia, gli alunni formulano le loro domande, ne scelgono una e ne discutono insieme. L’insegnante è un facilitatore, non spiega la filosofia. Lo scopo è ragionare meglio, non imparare le idee dei filosofi. Il Gufo Perché è ispirato a questo metodo, ma non è una comunità di ricerca: lo schema seguente aiuta a usarlo in modo corretto.
+
+| Cosa il gioco riprende | Cosa non riprende |
+|---|---|
+| **Lo stimolo concreto.** Si parte da situazioni e dilemmi vicini alla vita dei bambini, non da definizioni astratte. | **L’agenda degli alunni.** Le 30 domande di ogni sentiero sono scritte dagli autori e si scelgono per tema. Il bambino non formula la sua domanda filosofica. |
+| **La filosofia come domanda.** «Non ci sono risposte da imparare a memoria»; al centro ci sono il «perché?» e le buone ragioni. Ogni scelta riceve una spiegazione. | **La ricerca aperta.** Si sceglie tra tre opzioni: la struttura resta da quiz. La domanda è già data, e in varie tappe la spiegazione favorisce una risposta. |
+| **Le dimensioni del pensare.** Il gioco tocca il pensiero critico (ragioni, punti di vista) e quello «curante» (empatia, rispetto, cura); i miti aggiungono un po’ di immaginazione. | **La comunità di ricerca.** Si gioca da soli su un dispositivo: nessun dialogo tra pari, nessuno costruisce sulle idee dell’altro, nessuna regola del dialogo costruita insieme. «Ascolto» ed «empatia» sono temi, non esperienze vissute. |
+| **La progressione per età** (5–7, 8–10, media) e l’uso di storie (i miti), come nei materiali P4C. | **Il ruolo del facilitatore.** L’adulto non ha una guida per condurre la discussione (solo pochi consigli). Nessun romanzo con personaggi che dialogano, nessun esercizio di logica (esempi e controesempi). |
+| **Il bambino al centro.** La riflessione personale finale («E tu, cosa ne pensi adesso?») e la consegna di non dover cambiare idea. Il sentiero «Insieme» e i consigli a genitori e insegnanti suggeriscono l’adulto come compagno di ricerca. | **Il pensiero che nasce dal gruppo.** «Il perché del gufo» porta l’idea di un filosofo dall’alto; in P4C i concetti nascono dalla discussione. Stelle, ranghi e «Grande filosofo» sono gamification estranea alla P4C. La riflessione resta privata e non c’è autovalutazione del percorso. |
+
+**In una frase.** Il Gufo Perché riprende dalla P4C lo spirito — partire dai casi concreti, allenare il perché e le ragioni, far pensare il bambino per sé — ma non la sua pratica centrale, la comunità di ricerca. Per la scuola conviene presentarlo come «stimolo ispirato alla P4C», da usare in classe con l’insegnante che apre il dialogo, non come «metodo P4C».
 
 ## Salvare i progressi in un file
 
