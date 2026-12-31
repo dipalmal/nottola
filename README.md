@@ -79,7 +79,7 @@ Per ogni sentiero c’è una scheda pronta da stampare che segue il metodo del g
 - **«Il perché del gufo»** con la domanda del perché e l’idea del filosofo;
 - un riquadro **«La mia riflessione»** con la domanda di riflessione della fascia e tre righe per scrivere il proprio pensiero.
 
-Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (per esempio `scheda.html?band=8-10`, `scheda.html?band=famiglia`). C’è anche la scheda dei miti in `scheda.html?band=miti`, con il riquadro per la riflessione dopo la domanda aperta. La pagina ha il pulsante «Stampa questa scheda» e uno stile di stampa dedicato.
+Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (per esempio `scheda.html?band=8-10`, `scheda.html?band=famiglia`). C’è anche la scheda dei miti in `scheda.html?band=miti`: ogni mito ha il riquadro «La mia riflessione» con la domanda aperta e tre righe per scrivere. La pagina ha il pulsante «Stampa questa scheda» e uno stile di stampa dedicato.
 
 ## I miti della filosofia
 

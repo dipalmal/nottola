@@ -152,7 +152,7 @@
           esc(c.why.q) + '</p><p>' + esc(c.why.a) + '</p></div>' : '') +
         '<p class="scheda-question mito-question"><span aria-hidden="true">🦉</span> ' + esc(M.questionLabel || "Domanda per pensare") +
         ': ' + esc(c.question) + '</p>' +
-        reflectionHtml("") +
+        reflectionHtml(c.question) +
         '</section>';
     });
     return html;
