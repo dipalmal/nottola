@@ -35,7 +35,7 @@ Le domande di riflessione stanno in `js/content.it.js`, in `bands.<fascia>.refle
 
 ## Salvare i progressi in un file
 
-Nella pagina iniziale, sotto i sentieri e vicino a «Azzera i progressi», ci sono due link:
+Nella pagina iniziale, sotto i sentieri e vicino a «Azzera i progressi», ci sono due pulsanti:
 
 - **Salva i progressi in un file** scarica `gufo-perche-progressi-AAAA-MM-GG.json`. Il file contiene risposte e stelle di tutti i sentieri, riflessioni scritte, ultima fascia e ultimo tema scelti, impostazione del suono e miti già letti.
 - **Carica i progressi da un file** apre la scelta del file, chiede conferma e sostituisce i progressi del dispositivo. Il gioco si riapre al punto salvato. Un file non valido viene rifiutato con un messaggio e i progressi restano come prima.

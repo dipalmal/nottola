@@ -85,14 +85,11 @@
           </span>
           <span class="myths-teaser-go" aria-hidden="true">→</span>
         </a>
-        <div class="home-actions">
+        <div class="home-actions" id="aboutProgress">
           <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="restart" hidden>Ricomincia da capo</button>
+          <button type="button" class="btn btn-ghost" id="exportProgressBtn" data-i18n="progressExport">Salva i progressi in un file</button>
+          <button type="button" class="btn btn-ghost" id="importProgressBtn" data-i18n="progressImport">Carica i progressi da un file</button>
         </div>
-        <p class="home-progress" id="aboutProgress">
-          <a class="wiki-link" href="#" id="exportProgressBtn" data-i18n="progressExport">Salva i progressi in un file</a>
-          ·
-          <a class="wiki-link" href="#" id="importProgressBtn" data-i18n="progressImport">Carica i progressi da un file</a>
-        </p>
         <p class="home-progress" id="progressMsg" role="status" aria-live="polite" hidden></p>
         <input type="file" id="importProgressInput" accept=".json,application/json" hidden>
         <p class="hint" data-i18n="homeHint">Tre sentieri: 5–7 anni, 8–10 anni, scuola media · Funziona anche senza internet · Si installa come app</p>
