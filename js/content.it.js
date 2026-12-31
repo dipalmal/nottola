@@ -56,13 +56,13 @@ window.GUFO_I18N.it = {
     progressError: "Il file non è valido: i progressi non sono stati toccati.",
     sheetFeedbackLabel: "Il gufo commenta",
     sheetReflectionTitle: "La mia riflessione",
-    version: "Versione 1.7.35"
+    version: "Versione 1.7.36"
   },
   about: {
     p1: "Il Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. C’è anche la sezione «I miti della filosofia»: dodici miti antichi con un racconto, un’idea, il perché del gufo e una domanda aperta. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
     p2: "Non ci sono risposte da imparare a memoria. In ogni tappa si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge «Il perché del gufo»: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Così si allenano ascolto, empatia e pensiero critico.",
     pfcTitle: "Verso la Philosophy for Children",
-    pfcIntro: "Vorrei portare il Gufo Perché verso un modello di Philosophy for Children, ispirato al lavoro di Matthew Lipman. Non significa semplicemente aggiungere citazioni filosofiche. Significa costruire un’esperienza nella quale:",
+    pfcIntro: "Vorrei portare il Gufo Perché verso un modello di Philosophy for Children, ispirato al lavoro di Matthew Lipman e Ann Margaret Sharp. Non significa semplicemente aggiungere citazioni filosofiche. Significa costruire un’esperienza nella quale:",
     pfcSteps: [
       "Si parte da una situazione concreta.",
       "Si individua un problema.",
@@ -72,7 +72,7 @@ window.GUFO_I18N.it = {
       "Si impara a rivedere la propria posizione."
     ],
     pfcOutro: "Il bambino non deve necessariamente cambiare idea. Deve imparare a capire perché la pensa in un certo modo. La differenza tra un bambino che risponde correttamente e un bambino che impara a pensare è esattamente il valore che può rendere speciale questo progetto.",
-    pfcValue: "Il valore principale del progetto non è insegnare ai bambini la filosofia, ma renderli consapevoli del fatto che stanno già facendo filosofia quando si fermano a chiedersi perché. La meraviglia (thauma in greco) è il punto di partenza della filosofia: quel momento in cui smetti di dare per scontato ciò che ti circonda e ti fermi a chiederti «perché?».",
+    pfcValue: "Il valore principale del progetto non è insegnare ai bambini la filosofia, ma renderli consapevoli del fatto che stanno già facendo filosofia quando si fermano a chiedersi perché. La meraviglia (thauma in greco) è il punto di partenza della filosofia: quel momento in cui smetti di dare per scontato ciò che ti circonda e ti fermi a chiederti «perché?». Insieme a Lipman, Ann Margaret Sharp ricorda che il pensiero filosofico è anche «curante» (caring thinking): non solo ragioni, ma anche emozioni, valori e attenzione agli altri.",
     whysTitle: "Filosofia, etica, morale: tre perché",
     whys: [
       { q: "Perché la filosofia?", a: "Perché tutti, anche i bambini e i ragazzi, si fanno domande grandi: perché si nasce, perché si muore, che cosa è giusto. La filosofia è l’arte di non zittire queste domande e di cercare buone ragioni. Nasce dallo stupore, come diceva Platone." },
