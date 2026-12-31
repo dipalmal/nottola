@@ -66,7 +66,7 @@ Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
 - `why`: `{ q, a }`, la domanda del perché e la sua spiegazione (deve iniziare con «Perché»);
 - `options`: tre voci con `text`, `stars` (1 o 2) e `feedback`.
 
-Se cambi i file, aumenta `VERSION` in `sw.js`.
+Se cambi i file, aumenta `VERSION` in `sw.js` e aggiorna `ui.version` in `js/content.it.js` (è la versione mostrata nella finestra «Per genitori e insegnanti»).
 
 ## Pubblicazione online (hosting gratuito)
 
@@ -76,7 +76,7 @@ Il sito è online su **https://dipalmal.github.io/nottola/**. Il repository è p
 
 Il workflow `.github/workflows/pages.yml` pubblica il sito a ogni push sul branch `main`: preleva i file, crea l’artefatto e lo mette online. Non serve altro.
 
-Per aggiornare il gioco: modifica i file, aumenta `VERSION` in `sw.js` (per far aggiornare la cache ai browser) e fai push su `main`. Poi controlla il workflow in **Actions** e la nuova versione su <https://dipalmal.github.io/nottola/>.
+Per aggiornare il gioco: modifica i file, aumenta `VERSION` in `sw.js` (per far aggiornare la cache ai browser), aggiorna `ui.version` in `js/content.it.js` (versione mostrata nelle informazioni) e fai push su `main`. Poi controlla il workflow in **Actions** e la nuova versione su <https://dipalmal.github.io/nottola/>.
 
 Se GitHub Pages risulta disattivato: **Settings → Pages → Build and deployment → Source = GitHub Actions**, poi rilancia il workflow.
 
