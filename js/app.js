@@ -728,6 +728,28 @@
     $("aboutBtn").focus();
   }
 
+  /* Tiene il focus dentro la finestra aperta: Tab e Maiuscole+Tab girano
+     solo tra i suoi elementi, senza uscire verso la pagina sotto. */
+  function trapModalFocus(m, e) {
+    var box = m.querySelector(".modal-box");
+    if (!box) return;
+    var nodes = box.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
+    var list = [];
+    for (var i = 0; i < nodes.length; i++) {
+      if (nodes[i].getClientRects().length) list.push(nodes[i]);
+    }
+    if (!list.length) { e.preventDefault(); box.focus(); return; }
+    var first = list[0];
+    var last = list[list.length - 1];
+    var active = document.activeElement;
+    var inside = box.contains(active);
+    if (e.shiftKey) {
+      if (!inside || active === first) { e.preventDefault(); last.focus(); }
+    } else {
+      if (!inside || active === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+
   /* ---------- PWA ---------- */
 
   function isStandalone() {
@@ -840,7 +862,10 @@
       el.addEventListener("click", function () { closeModal(el.getAttribute("data-close")); });
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !$("aboutModal").hidden) closeModal("aboutModal");
+      var m = $("aboutModal");
+      if (m.hidden) return;
+      if (e.key === "Escape") { closeModal("aboutModal"); return; }
+      if (e.key === "Tab") trapModalFocus(m, e);
     });
   }
 
