@@ -17,7 +17,7 @@ Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il to
 - **Scuola media — «Giovani pensatori»**: identità, social media, fake news, intelligenza artificiale, cyberbullismo, libertà, disobbedienza civile, punizione, guerra e pace, ambiente, diritti animali, felicità, potere, fede, dilemma del carrello, futuro.
 - **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura.
 
-A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano due stelle per ogni domanda, una per la risposta e una per la riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
+A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono la parte «Verso la Philosophy for Children» e tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano due stelle per ogni domanda, una per la risposta e una per la riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
 
 Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambiente…). Durante il gioco, sopra la mappa del sentiero, le etichette si possono toccare per giocare solo le domande di un tema; «Tutti i temi» riporta al sentiero completo.
 
@@ -32,6 +32,19 @@ I contenuti sono scritti per far riflettere e per esercitare il pensiero, non pe
 - **Due stelle per ogni domanda**: una per aver risposto (★) e una per aver scritto la riflessione (★★). Rango e finale del sentiero si basano sulle stelle raccolte. La riflessione si può scrivere anche a mano sulla scheda stampabile.
 
 Le domande di riflessione stanno in `js/content.it.js`, in `bands.<fascia>.reflection`.
+
+## Verso la Philosophy for Children
+
+La finestra «Per genitori e insegnanti» (pulsante «i» in alto) presenta il progetto. All’inizio, dopo la descrizione del gioco, c’è la parte **«Verso la Philosophy for Children»**, ispirata al lavoro di **Matthew Lipman** (il suo nome apre la voce di Wikipedia in italiano). Spiega il metodo in sei passi:
+
+1. si parte da una situazione concreta;
+2. si individua un problema;
+3. si formulano ipotesi;
+4. si confrontano punti di vista;
+5. si cercano ragioni;
+6. si impara a rivedere la propria posizione.
+
+La sezione ricorda che il bambino non deve necessariamente cambiare idea: deve imparare a capire perché la pensa in un certo modo. I testi stanno in `js/content.it.js`, in `about.pfcTitle`, `about.pfcIntro`, `about.pfcSteps` e `about.pfcOutro`; `js/app.js` li mostra in `renderAbout()`.
 
 ## Salvare i progressi in un file
 
