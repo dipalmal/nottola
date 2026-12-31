@@ -1,4 +1,4 @@
-/* Gufo Perché — italiano, fascia scuola media: 31 domande del nostro tempo. */
+/* Gufo Perché — italiano, fascia scuola media: 30 domande del nostro tempo. */
 (function () {
   var L = window.GUFO_I18N.it;
   L.bands["media"].cards = [
@@ -44,17 +44,6 @@
         { text: "Non partecipo e scrivo in privato allo studente: «Non sono d’accordo con loro, ci sono io».", feedback: "Offrire sostegno a chi è preso di mira può cambiare tutto. E si può parlarne anche con un adulto." },
         { text: "Non scrivo niente, ma non faccio altro: non è un mio problema.", feedback: "Lo schermo non cancella la responsabilità. Chi tace davanti a un’ingiustizia, anche online, la lascia continuare." },
         { text: "Faccio una battuta ancora più divertente.", feedback: "La «battuta» contro una persona è un attacco. Online resta scritta, la vedono tutti e ferisce a lungo." }
-      ]
-    },
-    {
-      id: "dubbio", icon: "❓", theme: "Conoscenza", title: "La verità è una sola?",
-      situation: "Due amici litigano: uno dice «la verità è una sola», l’altro «no, ognuno ha la sua verità». Ti chiedono che cosa pensi.",
-      question: "Ognuno ha la sua verità?",
-      why: { q: "Perché distinguere «opinione» e «verità»?", a: "Perché un’opinione è un punto di vista: può essere diversa dalla mia e va rispettata, ma non tutte le opinioni hanno lo stesso peso. Una verità è un fatto che si può verificare con prove: l’acqua bolle a 100 gradi. Tra opinione e verità c’è però anche l’interpretazione: i fatti si leggono sempre attraverso idee e domande. Chi conosce le proprie opinioni, chiede prove e accetta di rivedere il proprio punto di vista scopre la verità, senza credere di possederla per sempre." },
-      options: [
-        { text: "Dico: «Le opinioni possono essere diverse; i fatti si verificano con prove».", feedback: "Rispettare le opinioni non vuol dire rinunciare a cercare la verità." },
-        { text: "Dico: «Ognuno ha la sua verità, quindi niente è vero».", feedback: "Così nessuna discussione avrebbe senso: nemmeno questa! Alcune cose si possono verificare, e lì la verità è una." },
-        { text: "Dico: «La verità è quella che dico io».", feedback: "Dire «ho ragione io» senza prove è solo un modo di chiudere il dialogo. La verità non si impone: si dimostra." }
       ]
     },
     {
