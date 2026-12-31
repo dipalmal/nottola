@@ -21,6 +21,27 @@ A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si ricev
 
 Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambiente…). Durante il gioco, sopra la mappa del sentiero, le etichette si possono toccare per giocare solo le domande di un tema; «Tutti i temi» riporta al sentiero completo.
 
+## Far pensare, non dare voti
+
+I contenuti sono scritti per far riflettere e per esercitare il pensiero, non per verificare risposte. Per questo:
+
+- **Nessuna risposta è «giusta» o «sbagliata».** Ogni possibilità riceve un commento neutro (`feedback`): spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non ci sono lodi, rimproveri né verdetti.
+- **Nessun punteggio sulle scelte.** Le opzioni non hanno stelle e non hanno il campo `stars`: scegliere non dà punti e non toglie punti. La stella compare solo quando la tappa è stata fatta.
+- **Dopo il commento arriva «Il perché del gufo»**: la domanda del perché e l’idea di un filosofo, raccontata con parole adatte all’età.
+- **Poi il gufo chiede una riflessione personale.** La domanda cambia con la fascia d’età: «E se il bambino fossi tu? Che cosa proveresti?» (5–7 anni), «Hai pensato anche all’altro punto di vista? Quale?» (8–10 anni), «Quale valore hai messo al primo posto, e perché?» (scuola media), «Che cosa hai imparato di te e degli altri?» (Famiglia). Il testo scritto resta nel dispositivo.
+- **Due stelle per ogni domanda**: una per aver risposto (★) e una per aver scritto la riflessione (★★). Rango e finale del sentiero si basano sulle stelle raccolte. La riflessione si può scrivere anche a mano sulla scheda stampabile.
+
+Le domande di riflessione stanno in `js/content.it.js`, in `bands.<fascia>.reflection`.
+
+## Salvare i progressi in un file
+
+Nella finestra «Per genitori e insegnanti», in fondo, ci sono due link:
+
+- **Salva i progressi in un file** scarica `gufo-perche-progressi-AAAA-MM-GG.json`. Il file contiene risposte e stelle di tutti i sentieri, riflessioni scritte, ultima fascia e ultimo tema scelti, impostazione del suono e miti già letti.
+- **Carica i progressi da un file** apre la scelta del file, chiede conferma e sostituisce i progressi del dispositivo. Il gioco si riapre al punto salvato. Un file non valido viene rifiutato con un messaggio e i progressi restano come prima.
+
+Il file si crea e si legge solo nel browser del dispositivo: il gioco non lo invia a nessuno. Contiene le riflessioni scritte, quindi va conservato come un appunto personale. Il formato è JSON, con `app: "il-gufo-perche"`, `kind: "progressi"`, `format: 1`, `exportedAt`, `progress` e `myths`. La logica sta in `js/progress-file.js`.
+
 ## Struttura del progetto
 
 ```
@@ -34,7 +55,7 @@ js/content.it.media.js        30 domande per la scuola media
 js/content.it.famiglia.js     10 domande del sentiero Famiglia
 js/content.it.miti.js         12 miti della filosofia (racconto, idea, perché, domanda)
 js/app.js                     logica del gioco, temi, suoni, PWA
-js/progress-file.js          salvataggio e caricamento dei progressi su file
+js/progress-file.js           salvataggio e caricamento dei progressi su file
 miti.html                     sezione «I miti della filosofia»
 js/miti.js                    costruisce la sezione dei miti e ricorda i miti letti
 scheda.html                   scheda didattica stampabile (una per sentiero, più i miti)
@@ -67,6 +88,13 @@ Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
 - `why`: `{ q, a }`, la domanda del perché e la sua spiegazione (deve iniziare con «Perché»);
 - `options`: tre voci con `text` e `feedback` (senza campo `stars`).
 
+Regole per i testi:
+
+- Ogni `feedback` resta neutro: spiega o apre una domanda. Non mettere lodi, rimproveri, verdetti né «giusto»/«sbagliato», e non bocciare una scelta.
+- Non aggiungere a un’opzione il campo `stars`: le stelle sono solo due per domanda (risposta e riflessione) e le assegna il gioco.
+- Ogni fascia ha 30 domande (10 per Famiglia). Se ne aggiungi o togli, aggiorna il numero nei testi e nella scheda.
+- La domanda di riflessione della fascia sta in `bands.<fascia>.reflection` in `js/content.it.js`.
+
 Se cambi i file, aumenta `VERSION` in `sw.js` e aggiorna `ui.version` in `js/content.it.js` (è la versione mostrata nella finestra «Per genitori e insegnanti»).
 
 ## Pubblicazione online (hosting gratuito)
@@ -92,7 +120,7 @@ Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 ## Privacy
 
-Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle e tappe restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. Dove sono e come cancellarli è spiegato in [`PRIVACY.md`](PRIVACY.md).
+Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle, tappe e riflessioni restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. I progressi si possono anche esportare in un file JSON dalla finestra «Per genitori e insegnanti»: il file nasce sul dispositivo, contiene le riflessioni scritte e resta dove lo salvi tu; il caricamento legge il file in locale senza inviarlo a nessuno. Dove sono i dati e come cancellarli è spiegato in [`PRIVACY.md`](PRIVACY.md).
 
 La nota completa è in [`PRIVACY.md`](PRIVACY.md).
 

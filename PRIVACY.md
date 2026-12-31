@@ -43,6 +43,10 @@ Per svuotare i dati del sito dal browser:
 
 Svuotare i dati del sito cancella anche la copia dei file del gioco per l’uso senza internet (cache del service worker). Svuotare solo la cache del browser, invece, non cancella i progressi.
 
+## Salvataggio dei progressi su file
+
+Nella finestra «Per genitori e insegnanti» si possono salvare i progressi in un file JSON («Salva i progressi in un file»). Il file viene creato dal browser sul dispositivo e contiene risposte, stelle, riflessioni scritte, fascia e tema scelti, impostazione del suono e miti già letti. Non viene inviato a nessuno: resta dove lo salvi tu. Con «Carica i progressi da un file» il browser legge il file in locale e scrive i dati nella memoria locale del dispositivo, dopo una richiesta di conferma. Un file non valido viene rifiutato e i progressi presenti non cambiano. Cancellare il file dai tuoi documenti non cancella i progressi nel browser, e viceversa.
+
 ## Uso senza internet
 
 Il funzionamento senza internet salva nel browser una copia dei file del gioco (cache del service worker). Anche questa copia resta sul dispositivo e si cancella svuotando i dati del sito dal browser.
@@ -59,4 +63,4 @@ Il gioco è pubblicato con GitHub Pages. Come ogni sito web, GitHub può registr
 
 Per domande sulla privacy puoi scrivere all’autore aprendo una segnalazione sul repository GitHub del progetto: <https://github.com/dipalmal/nottola>.
 
-Ultimo aggiornamento: 29 dicembre 2026.
+Ultimo aggiornamento: 31 dicembre 2026.
