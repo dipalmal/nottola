@@ -6,7 +6,7 @@
       id: "gioco", icon: "🧸", theme: "Condividere", title: "Il camioncino",
       situation: "Stai giocando con il tuo camioncino. Un bambino si avvicina e dice: «Posso giocare anch’io?»",
       question: "Si può giocare insieme con un solo giocattolo?",
-      why: { q: "Perché condividere fa stare bene in due?", a: "Perché un gioco condiviso si moltiplica: la gioia non si divide, cresce. Aristotele diceva che l’amico è «un altro noi stessi»: non significa essere identici, ma riconoscere nell’altro una parte di sé. Per questo l’amicizia è, per lui, uno dei beni più importanti della vita buona." },
+      why: { q: "Perché condividere fa stare bene in due?", a: "A volte giocare insieme rende il gioco più divertente; altre volte si può avere voglia di giocare da soli. Aristotele pensava che l’amicizia fosse importante perché con un amico condividiamo esperienze e impariamo a conoscerci. Ma anche rispettare il desiderio dell’altro fa parte dell’amicizia." },
       options: [
         { text: "Sì, giochiamo insieme.", feedback: "Giocare insieme è una scelta: si sta in due e il gioco può diventare un altro gioco. Che cosa cambia per te?" },
         { text: "No, è mio: gioco solo io e non voglio prestarlo.", feedback: "Il camioncino è tuo, e puoi dirlo. Che cosa fa il bambino che resta lì? Come si sente?" },
@@ -50,7 +50,7 @@
       id: "buio", icon: "🌙", theme: "Coraggio", title: "La luce accesa",
       situation: "È sera e devi andare in camera tua. Il corridoio è buio e tu hai un po’ paura.",
       question: "Che cosa aiuta a essere coraggiosi?",
-      why: { q: "Perché la paura si vince piano piano?", a: "Perché il coraggio non è non avere paura: è fare un piccolo passo anche quando si ha paura. Anche i grandi hanno paura. Il coraggio cresce ogni volta che lo usi." },
+      why: { q: "Perché la paura si vince piano piano?", a: "Perché avere coraggio non significa non provare paura. A volte significa affrontarla; altre volte significa chiedere aiuto o fermarsi perché c’è un pericolo. Il coraggio non è fare finta di niente: è capire che cosa vale la pena fare." },
       options: [
         { text: "Chiedo: «Mamma, puoi lasciare la luce del corridoio accesa?»", feedback: "Chiedere aiuto non toglie il coraggio: è un modo di affrontare la paura. Così il buio fa meno paura." },
         { text: "Vado nel buio e non dico niente a nessuno.", feedback: "Andare nel buio senza dirlo è un piccolo atto di coraggio. Ma tenere la paura dentro non è bello: parlarne aiuta." },
@@ -138,7 +138,7 @@
       id: "torta", icon: "🍬", theme: "Giustizia", title: "La caramella divisa",
       situation: "Hai una caramella grande e un amico ne vorrebbe un pezzo. Non ce n’è un’altra.",
       question: "Come si divide una cosa buona?",
-      why: { q: "Perché si divide in parti uguali?", a: "Perché dividere è un modo di dire: «per me sei importante come me stesso». Fin da piccoli impariamo che la giustizia comincia dividendo la merenda." },
+      why: { q: "Perché si divide in parti uguali?", a: "Dividere a metà è un modo semplice per trattare entrambi allo stesso modo. Ma la giustizia non è sempre soltanto fare parti uguali: a volte bisogna capire che cosa serve a ciascuno." },
       options: [
         { text: "La divido a metà con l’amico.", feedback: "Dividere a metà è la prima regola di giustizia che si impara da piccoli: per me e per te lo stesso." },
         { text: "Me la mangio tutta davanti a lui.", feedback: "Ti piace, si capisce. Ma mangiarla davanti a lui senza dargli niente non è gentile: come si sente?" },
@@ -182,7 +182,7 @@
       id: "bambola", icon: "🧵", theme: "Identità", title: "La bambola con il vestito nuovo",
       situation: "La tua bambola preferita ha un vestito vecchio. La nonna gliene cuce uno nuovo. La bambola ora è diversa… oppure no?",
       question: "Se una cosa cambia, è ancora la stessa cosa?",
-      why: { q: "Perché le cose possono cambiare e restare le stesse?", a: "Perché in una cosa ci sono parti che cambiano e parti che restano. Il vestito cambia, la bambola no. Eraclito diceva che tutto scorre come un fiume: ma il fiume resta il fiume anche se l’acqua cambia." },
+      why: { q: "Perché le cose possono cambiare e restare le stesse?", a: "Perché possiamo riconoscere una cosa anche quando alcune sue caratteristiche cambiano. Ma quali cambiamenti sono importanti? Eraclito invitava a pensare a un mondo in continuo cambiamento: una domanda interessante è che cosa ci permette di dire che qualcosa è ancora la stessa." },
       options: [
         { text: "È la stessa bambola: ha solo un vestito nuovo.", feedback: "Guardi oltre il vestito: il corpo e il nome sono gli stessi." },
         { text: "No, è un’altra bambola: prima aveva un altro aspetto.", feedback: "Guardi quello che si vede da fuori: l’aspetto è cambiato davvero." },
@@ -270,7 +270,7 @@
       id: "regola", icon: "🏫", theme: "Regole", title: "La regola del cortile",
       situation: "Nel cortile della scuola c’è una regola nuova: «Dopo il campanello si usano solo i palloni». Tu vorresti disegnare con il gesso.",
       question: "Le regole si possono cambiare?",
-      why: { q: "Perché si può cambiare una regola senza romperla?", a: "Perché una regola è un accordo tra persone: se non funziona per tutti, si può discutere e migliorare. Chi la rompe in silenzio non decide niente; chi chiede «perché?» e propone una soluzione fa una cosa più forte." },
+      why: { q: "Perché si può cambiare una regola senza romperla?", a: "Perché le regole servono a organizzare la vita insieme, ma non per questo sono tutte perfette. Possiamo chiederci a che cosa servono, chi proteggono e se trattano tutti in modo giusto. Discutere una regola è diverso dal ignorarla di nascosto." },
       options: [
         { text: "Rispetti la regola e disegni in classe, più tardi.", feedback: "Rispettare la regola aiuta tutti a giocare. Ma ti sei chiesto perché quella regola esiste?" },
         { text: "Non rispetti la regola e disegni lo stesso.", feedback: "Fare come ti pare è più veloce, ma la regola c’è per tutti. Se ognuno la salta, il cortile diventa un caos." },
@@ -325,7 +325,7 @@
       id: "perche", icon: "✨", theme: "Curiosità", title: "I perché",
       situation: "Stai guardando il cielo e chiedi: «Perché il cielo è azzurro? Perché le stelle si vedono di notte? Perché si muore?» Un adulto ti dice: «Basta domande!»",
       question: "Perché le domande sono così importanti?",
-      why: { q: "Perché chiedere «perché?» fa crescere?", a: "Perché chi chiede impara, chi non chiede resta fermo. Chiedere «perché?» è il primo passo per pensare con la propria testa." },
+      why: { q: "Perché chiedere «perché?» fa crescere?", a: "Perché una domanda apre una strada: possiamo cercare una risposta, scoprire che non basta e fare un’altra domanda. Non dobbiamo sapere tutto; possiamo essere curiosi e imparare insieme." },
       options: [
         { text: "Chiedo ancora: «Perché le stelle si vedono solo di notte?»", feedback: "Continua a chiedere! Il filosofo è chi non smette mai di farsi domande." },
         { text: "Smetto di chiedere: l’adulto si è arrabbiato.", feedback: "L’adulto era stanco, non cattivo. Le domande sono importanti: prova a farle in un altro momento, o a cercare in un libro." },
