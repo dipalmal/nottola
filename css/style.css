@@ -676,6 +676,8 @@ main {
 .modal-box .about-why .why-q { margin: 0 0 2px; font-weight: 900; }
 .about-tips { margin: 6px 0 14px; padding-left: 20px; color: #37356b; line-height: 1.55; }
 .about-tips li { margin-bottom: 6px; }
+.about-pfc-steps { margin: 6px 0 14px; padding-left: 22px; color: #37356b; line-height: 1.55; }
+.about-pfc-steps li { margin-bottom: 4px; }
 .about-license {
   font-size: .92rem;
   color: #37356b;

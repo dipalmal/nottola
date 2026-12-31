@@ -185,6 +185,13 @@
   function renderAbout() {
     var a = content.about;
     var html = '<p>' + linkify(a.p1) + '</p><p>' + linkify(a.p2) + '</p>';
+    if (a.pfcSteps && a.pfcSteps.length) {
+      html += '<h3 class="about-whys-title">' + linkify(a.pfcTitle || "") + '</h3>' +
+        '<p>' + linkify(a.pfcIntro || "") + '</p><ol class="about-pfc-steps">';
+      a.pfcSteps.forEach(function (step) { html += '<li>' + linkify(step) + '</li>'; });
+      html += '</ol>';
+      if (a.pfcOutro) html += '<p>' + linkify(a.pfcOutro) + '</p>';
+    }
     if (a.whys && a.whys.length) {
       html += '<h3 class="about-whys-title">' + linkify(a.whysTitle || "") + '</h3><div class="about-whys">';
       a.whys.forEach(function (w) {
