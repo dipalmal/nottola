@@ -44,7 +44,7 @@ La finestra «Per genitori e insegnanti» (pulsante «i» in alto) presenta il p
 5. si cercano ragioni;
 6. si impara a rivedere la propria posizione.
 
-La sezione ricorda che il bambino non deve necessariamente cambiare idea: deve imparare a capire perché la pensa in un certo modo. I testi stanno in `js/content.it.js`, in `about.pfcTitle`, `about.pfcIntro`, `about.pfcSteps` e `about.pfcOutro`; `js/app.js` li mostra in `renderAbout()`.
+La sezione ricorda che il bambino non deve necessariamente cambiare idea: deve imparare a capire perché la pensa in un certo modo. Poi dice qual è il valore principale del progetto: non insegnare ai bambini la filosofia, ma renderli consapevoli che stanno già facendo filosofia quando si fermano a chiedersi perché. La meraviglia (*thauma* in greco) è il punto di partenza della filosofia: il momento in cui smetti di dare per scontato ciò che ti circonda e ti fermi a chiederti «perché?». I testi stanno in `js/content.it.js`, in `about.pfcTitle`, `about.pfcIntro`, `about.pfcSteps`, `about.pfcOutro` e `about.pfcValue`; `js/app.js` li mostra in `renderAbout()`.
 
 ## Salvare i progressi in un file
 

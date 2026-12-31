@@ -191,6 +191,7 @@
       a.pfcSteps.forEach(function (step) { html += '<li>' + linkify(step) + '</li>'; });
       html += '</ol>';
       if (a.pfcOutro) html += '<p>' + linkify(a.pfcOutro) + '</p>';
+      if (a.pfcValue) html += '<p>' + linkify(a.pfcValue) + '</p>';
     }
     if (a.whys && a.whys.length) {
       html += '<h3 class="about-whys-title">' + linkify(a.whysTitle || "") + '</h3><div class="about-whys">';

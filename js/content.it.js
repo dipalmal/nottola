@@ -72,6 +72,7 @@ window.GUFO_I18N.it = {
       "Si impara a rivedere la propria posizione."
     ],
     pfcOutro: "Il bambino non deve necessariamente cambiare idea. Deve imparare a capire perché la pensa in un certo modo. La differenza tra un bambino che risponde correttamente e un bambino che impara a pensare è esattamente il valore che può rendere speciale questo progetto.",
+    pfcValue: "Il valore principale del progetto non è insegnare ai bambini la filosofia, ma renderli consapevoli del fatto che stanno già facendo filosofia quando si fermano a chiedersi perché. La meraviglia (thauma in greco) è il punto di partenza della filosofia: quel momento in cui smetti di dare per scontato ciò che ti circonda e ti fermi a chiederti «perché?».",
     whysTitle: "Filosofia, etica, morale: tre perché",
     whys: [
       { q: "Perché la filosofia?", a: "Perché tutti, anche i bambini e i ragazzi, si fanno domande grandi: perché si nasce, perché si muore, che cosa è giusto. La filosofia è l’arte di non zittire queste domande e di cercare buone ragioni. Nasce dallo stupore, come diceva Platone." },
