@@ -46,7 +46,8 @@ window.GUFO_I18N.it = {
     resetDone: "Progressi azzerati. Si ricomincia!",
     installed: "Il Gufo Perché è installato! Lo trovi tra le app.",
     installHint: "Per installarlo, usa il menu del browser: «Installa app» o «Aggiungi alla schermata Home».",
-    offlineReady: "Pronto! Il gioco funziona anche senza internet."
+    offlineReady: "Pronto! Il gioco funziona anche senza internet.",
+    version: "Versione 1.7.22"
   },
   about: {
     p1: "Il Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. C’è anche la sezione «I miti della filosofia»: dodici miti antichi con un racconto, un’idea, il perché del gufo e una domanda aperta. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
