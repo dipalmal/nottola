@@ -26,8 +26,8 @@ var APP_SHELL = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./icons/apple-touch-icon.png",
-  "./LICENSE.md",
-  "./PRIVACY.md",
+  "./licenza.html",
+  "./privacy.html",
 ];
 
 self.addEventListener("install", function (event) {
@@ -61,7 +61,7 @@ self.addEventListener("fetch", function (event) {
   if (url.origin !== self.location.origin) return;
 
   /* Pagine del gioco: prima la cache, poi la rete (e si aggiorna la cache).
-     Solo la home: gli altri file aperti come pagina (es. LICENSE.md) seguono
+     Solo la home: gli altri file aperti come pagina (es. privacy.html) seguono
      la regola dei file statici qui sotto. */
   if (req.mode === "navigate") {
     var appRoot = new URL("./", self.location.href).href;

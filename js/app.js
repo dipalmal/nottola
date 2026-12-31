@@ -203,7 +203,7 @@
     }
     html += '<p>' + linkify(a.p3);
     if (a.privacyLink) {
-      html += ' <a class="wiki-link" href="PRIVACY.md" target="_blank" rel="noopener noreferrer">' +
+      html += ' <a class="wiki-link" href="privacy.html" target="_blank" rel="noopener noreferrer">' +
         escapeHtml(a.privacyLink) + '</a>';
     }
     if (a.p3More) html += ' ' + linkify(a.p3More);
@@ -226,7 +226,7 @@
     }
     if (a.license) {
       html += '<p class="about-license">' + linkify(a.license) +
-        ' <a class="wiki-link" href="LICENSE.md" target="_blank" rel="noopener noreferrer">' +
+        ' <a class="wiki-link" href="licenza.html" target="_blank" rel="noopener noreferrer">' +
         escapeHtml(a.licenseLink || "Licenza") + '</a></p>';
     }
     if (a.credit) html += '<p class="about-credit">' + linkify(a.credit) + '</p>';

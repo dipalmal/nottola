@@ -77,8 +77,10 @@ manifest.webmanifest          manifest PWA
 sw.js                         service worker (funzionamento offline)
 icons/                        icone dell’app
 .github/workflows/pages.yml   pubblicazione automatica su GitHub Pages
-LICENSE.md                    licenze del progetto (CC BY-NC-SA 4.0 per i contenuti, MIT per il codice)
-PRIVACY.md                    nota sui dati e sulla privacy (nessun dato personale, nessun cookie, statistiche con GoatCounter)
+licenza.html                  licenze del progetto (CC BY-NC-SA 4.0 per i contenuti, MIT per il codice)
+privacy.html                  nota sui dati e sulla privacy (nessun dato personale, nessun cookie, statistiche con GoatCounter)
+LICENSE.md                    testo delle licenze in formato Markdown (copia per il repository)
+PRIVACY.md                    nota privacy in formato Markdown (copia per il repository)
 ```
 
 Non ci sono dipendenze né passaggi di build: è un sito statico puro.
@@ -140,9 +142,9 @@ Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 ## Privacy
 
-Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle, tappe e riflessioni restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. I progressi si possono anche esportare in un file JSON dalla pagina iniziale: il file nasce sul dispositivo, contiene le riflessioni scritte e resta dove lo salvi tu; il caricamento legge il file in locale senza inviarlo a nessuno. Dove sono i dati e come cancellarli è spiegato in [`PRIVACY.md`](PRIVACY.md).
+Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle, tappe e riflessioni restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. I progressi si possono anche esportare in un file JSON dalla pagina iniziale: il file nasce sul dispositivo, contiene le riflessioni scritte e resta dove lo salvi tu; il caricamento legge il file in locale senza inviarlo a nessuno. Dove sono i dati e come cancellarli è spiegato in [`privacy.html`](privacy.html).
 
-La nota completa è in [`PRIVACY.md`](PRIVACY.md).
+La nota completa è in [`privacy.html`](privacy.html) (e in [`PRIVACY.md`](PRIVACY.md)).
 
 ## Licenza
 
@@ -155,4 +157,4 @@ Il progetto usa due licenze, secondo il tipo di materiale:
 
 I nomi dei filosofi aprono voci di Wikipedia in italiano: quei testi restano degli autori di Wikipedia e sono sotto licenza CC BY-SA 4.0.
 
-Il testo completo delle licenze è in [`LICENSE.md`](LICENSE.md).
+Il testo completo delle licenze è in [`licenza.html`](licenza.html) (e in [`LICENSE.md`](LICENSE.md)).

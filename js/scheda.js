@@ -41,8 +41,8 @@
     return '<footer class="scheda-foot">' +
       '<p><strong>Il Gufo Perché</strong> — gioco educativo gratuito, senza pubblicità e senza cookie; statistiche di visita aggregate con GoatCounter. ' +
       'I testi sono originali: contenuti con licenza CC BY-NC-SA 4.0, codice con licenza MIT. ' +
-      '<a href="LICENSE.md" target="_blank" rel="noopener noreferrer">Licenza</a> · ' +
-      '<a href="PRIVACY.md" target="_blank" rel="noopener noreferrer">Nota privacy</a>. ' +
+      '<a href="licenza.html" target="_blank" rel="noopener noreferrer">Licenza</a> · ' +
+      '<a href="privacy.html" target="_blank" rel="noopener noreferrer">Nota privacy</a>. ' +
       'Il gioco è online su https://dipalmal.github.io/nottola/</p></footer>';
   }
 

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nota sui dati e sulla privacy — Il Gufo Perché</title>
+  <meta name="description" content="Nota sui dati e sulla privacy del Gufo Perché: nessun dato personale, nessun cookie, statistiche di visita aggregate con GoatCounter.">
+  <meta name="theme-color" content="#2b2a5e">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="scheda">
+  <main class="scheda-wrap doc-wrap">
+    <nav class="scheda-nav" aria-label="Informazioni">
+      <a class="scheda-tab scheda-back" href="./">← Torna al gioco</a>
+    </nav>
+
+    <h1 class="scheda-title">Nota sui dati e sulla privacy</h1>
+
+    <p><strong>Il Gufo Perché</strong> è un gioco educativo per bambini e ragazzi. Non raccoglie dati personali e non usa cookie. Per sapere quante visite ricevono le pagine usa <strong>GoatCounter</strong>, un servizio di statistiche che conta le visite in forma aggregata, senza cookie e senza tracciare le persone.</p>
+
+    <h2>In breve</h2>
+    <ul>
+      <li><strong>Nessun dato personale</strong>: non chiediamo nome, email, età, posizione o altri dati. Non ci sono account né accesso.</li>
+      <li><strong>Nessun cookie</strong>: il gioco non usa cookie. Nemmeno GoatCounter ne usa sul sito.</li>
+      <li><strong>Nessuna pubblicità e nessuna profilazione</strong>: non ci sono annunci e non costruiamo profili delle persone.</li>
+      <li><strong>Statistiche di visita con GoatCounter</strong>: per contare le visite il sito carica un piccolo script di GoatCounter. I conteggi sono aggregati e non permettono di identificare chi visita il sito. I dettagli sono più sotto.</li>
+      <li><strong>Altri servizi esterni</strong>: a parte GoatCounter, il gioco non carica font, immagini o script di altri fornitori. L’unico altro collegamento esterno è Wikipedia, e parte solo se tocchi il nome di un filosofo.</li>
+    </ul>
+
+    <h2>Statistiche di visita (GoatCounter)</h2>
+    <p>Quando c’è internet, la pagina carica lo script <code>https://gc.zgo.at/count.js</code> e invia il conteggio della visita a <code>ilgufoperche.goatcounter.com</code>. Senza internet il gioco funziona lo stesso e nessun conteggio parte.</p>
+    <ul>
+      <li>GoatCounter <strong>non usa cookie</strong> e non salva nulla nel browser (né <code>localStorage</code> né cache).</li>
+      <li>GoatCounter <strong>non salva l’indirizzo IP</strong> né il browser completo (intestazione <code>User-Agent</code>). Li usa solo in memoria, per non contare più volte la stessa visita entro 8 ore, e poi li dimentica.</li>
+      <li>GoatCounter salva <strong>solo dati aggregati</strong>: pagina, giorno o ora, tipo di browser e di sistema, Paese, lingua, larghezza dello schermo e sito di provenienza. Questi dati non si possono collegare tra loro e non permettono di risalire a una persona.</li>
+      <li>Nella nostra configurazione non è attiva la raccolta delle singole visualizzazioni.</li>
+      <li>I dati sono su server di Hetzner Online GmbH (Finlandia e Germania), per conto di Martin Tournoij (Irlanda). Per i dettagli vedi l’informativa privacy di GoatCounter: <a href="https://goatcounter.com/privacy" target="_blank" rel="noopener noreferrer">https://goatcounter.com/privacy</a>.</li>
+      <li>Se blocchi lo script con un’estensione del browser, il gioco funziona comunque.</li>
+    </ul>
+
+    <h2>Cosa resta sul dispositivo</h2>
+    <p>Le stelle e le tappe fatte si salvano <strong>solo nel browser del dispositivo</strong> (memoria locale del browser, <code>localStorage</code>), per farti ritrovare i progressi quando torni. Il gioco usa due voci:</p>
+    <ul>
+      <li><code>gufo-perche-v2</code> — lingua, suono, fascia d’età, tema scelto, risposte date, stelle e tappe;</li>
+      <li><code>gufo-perche-miti-v1</code> — quali miti della filosofia sono già stati letti.</li>
+    </ul>
+    <p>Queste voci non sono file separati e non stanno nella cache: sono chiavi dentro il database della memoria locale del browser. Per vederle, per esempio in Chrome o Edge, apri gli strumenti per sviluppatori (F12) → <strong>Applicazione</strong> → <strong>Local Storage</strong> → <code>dipalmal.github.io/nottola</code>. Questi dati:</p>
+    <ul>
+      <li>non escono dal dispositivo e non arrivano a nessuno;</li>
+      <li>si possono cancellare con «Azzera i progressi» nel gioco (cancella <code>gufo-perche-v2</code>), oppure svuotando i dati del sito dal browser (cancella anche <code>gufo-perche-miti-v1</code>).</li>
+    </ul>
+    <p>Per svuotare i dati del sito dal browser:</p>
+    <ul>
+      <li><strong>Chrome / Edge su computer</strong>: apri il sito, fai clic sull’icona a sinistra dell’indirizzo (lucchetto o «Controlli sito») → <strong>Dati dei siti</strong> → <strong>Elimina dati</strong>. Oppure Impostazioni → Privacy e sicurezza → Dati dei siti → cerca <code>dipalmal.github.io</code> → Elimina.</li>
+      <li><strong>Firefox</strong>: icona del lucchetto nella barra dell’indirizzo → <strong>Cancella dati del sito</strong> (oppure Impostazioni → Privacy e sicurezza → Gestisci dati → cerca il sito → Rimuovi).</li>
+      <li><strong>Safari su Mac</strong>: menu Safari → Impostazioni → Privacy → Gestisci dati sito web → seleziona il sito → Rimuovi.</li>
+      <li><strong>Chrome su Android</strong>: tocca l’icona accanto all’indirizzo → <strong>Info sito</strong> → <strong>Elimina dati</strong>.</li>
+      <li><strong>Safari su iPhone</strong>: Impostazioni → Safari → Avanzate → Dati siti web → cerca il sito → Elimina.</li>
+    </ul>
+    <p>Svuotare i dati del sito cancella anche la copia dei file del gioco per l’uso senza internet (cache del service worker). Svuotare solo la cache del browser, invece, non cancella i progressi.</p>
+
+    <h2>Salvataggio dei progressi su file</h2>
+    <p>Nella pagina iniziale, vicino a «Azzera i progressi», si possono salvare i progressi in un file JSON («Salva i progressi in un file»). Il file viene creato dal browser sul dispositivo e contiene risposte, stelle, riflessioni scritte, fascia e tema scelti, impostazione del suono e miti già letti. Non viene inviato a nessuno: resta dove lo salvi tu. Con «Carica i progressi da un file» il browser legge il file in locale e scrive i dati nella memoria locale del dispositivo, dopo una richiesta di conferma. Un file non valido viene rifiutato e i progressi presenti non cambiano. Cancellare il file dai tuoi documenti non cancella i progressi nel browser, e viceversa.</p>
+
+    <h2>Uso senza internet</h2>
+    <p>Il funzionamento senza internet salva nel browser una copia dei file del gioco (cache del service worker). Anche questa copia resta sul dispositivo e si cancella svuotando i dati del sito dal browser.</p>
+
+    <h2>Link a Wikipedia</h2>
+    <p>I nomi dei filosofi aprono le voci di Wikipedia in italiano. Il collegamento parte solo se tocchi il link: in quel momento vale l’informativa privacy di Wikipedia. Finché non tocchi un link, nessun dato va a Wikipedia.</p>
+
+    <h2>Sito di pubblicazione</h2>
+    <p>Il gioco è pubblicato con GitHub Pages. Come ogni sito web, GitHub può registrare dati tecnici delle richieste (per esempio l’indirizzo IP e il tipo di browser) per il funzionamento e la sicurezza del servizio. Non abbiamo accesso alle statistiche di GitHub: le uniche statistiche di visita che vediamo sono i conteggi aggregati di GoatCounter.</p>
+
+    <h2>Contatti</h2>
+    <p>Per domande sulla privacy puoi scrivere all’autore aprendo una segnalazione sul repository GitHub del progetto: <a href="https://github.com/dipalmal/nottola" target="_blank" rel="noopener noreferrer">https://github.com/dipalmal/nottola</a>.</p>
+
+    <p>Ultimo aggiornamento: 31 dicembre 2026.</p>
+
+    <footer class="scheda-foot">
+      <p><strong>Il Gufo Perché</strong> · <a href="licenza.html">Licenza</a> · <a href="./">Torna al gioco</a></p>
+    </footer>
+  </main>
+</body>
+</html>
