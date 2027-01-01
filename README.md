@@ -23,11 +23,11 @@ Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambien
 
 ## Far pensare, non dare voti
 
-I contenuti sono scritti per far riflettere e per esercitare il pensiero, non per verificare risposte. Per questo:
+I contenuti sono scritti per far riflettere e per esercitare il pensiero, non per verificare risposte. **Che cosa vuol dire «neutro».** La neutralità del gioco è una regola di scrittura, non la promessa che tutte le posizioni si equivalgano. Riguarda il modo in cui il gufo commenta e rilancia: non dà voti, non loda e non boccia. Dove «Il perché del gufo» espone l’idea di un filosofo, la attribuisce e non la presenta come risposta definitiva; in alcune tappe la spiegazione favorisce comunque una risposta, e questo limite è dichiarato nella tabella più sotto. Anche l’idea di un mito è una lettura possibile, non l’unica. Per questo:
 
-- **Nessuna risposta è «giusta» o «sbagliata».** Ogni possibilità riceve un commento neutro (`feedback`): spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non ci sono lodi, rimproveri né verdetti.
-- **Tutte e tre le possibilità sono sostenibili.** In tutti i sentieri nessuna opzione è scritta per essere scartata subito: le tre voci sono posizioni difendibili, di lunghezza simile. Anche «Il perché del gufo» resta aperto e non chiude la domanda.
-- **I miti seguono la stessa regola.** L’idea e «Il perché del gufo» presentano il punto di vista del mito senza verdetto, e la domanda per pensare resta aperta.
+- **Nessuna risposta è bocciata.** Ogni possibilità riceve un commento neutro (`feedback`): spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non ci sono lodi, rimproveri né verdetti.
+- **Almeno due possibilità sono sostenibili.** Nei dilemmi importanti almeno due opzioni sono posizioni difendibili, di lunghezza simile; nessuna è scritta come caricatura da scartare subito. «Il perché del gufo» resta aperto e non chiude la domanda.
+- **I miti seguono la stessa regola.** L’idea e «Il perché del gufo» propongono una lettura del mito e le domande che apre, senza verdetto; la domanda per pensare resta aperta.
 - **Nessun punteggio sulle scelte.** Le opzioni non hanno stelle e non hanno il campo `stars`: scegliere non dà punti e non toglie punti. La stella compare solo quando la tappa è stata fatta e dice soltanto che hai partecipato.
 - **Dopo il commento arriva «Il perché del gufo»**: la domanda del perché e l’idea di un filosofo, raccontata con parole adatte all’età. Ogni filosofo citato serve al ragionamento: non è un nome messo lì per fare scena.
 - **Il gufo rilancia con una domanda aperta.** Dopo «Il perché del gufo» compare una domanda della fascia («E tu che cosa ne pensi? C’è una risposta diversa dalla mia?», «Sei d’accordo? Prova a dire una ragione diversa.», «Che cosa pensi di questa risposta? Sapresti sostenerne un’altra?», «Che cosa ne pensate insieme? C’è un’altra risposta possibile?»): la spiegazione apre, non chiude.
@@ -70,7 +70,9 @@ La P4C è il metodo messo a punto da Lipman e Sharp: la classe diventa una «com
 Nella pagina iniziale, sotto i sentieri e vicino a «Azzera i progressi», ci sono due pulsanti:
 
 - **Salva i progressi in un file** scarica `gufo-perche-progressi-AAAA-MM-GG.json`. Il file contiene risposte di tutti i sentieri, riflessioni scritte, ultima fascia e ultimo tema scelti, impostazione del suono e miti già letti.
-- **Carica i progressi da un file** apre la scelta del file, chiede conferma e sostituisce i progressi del dispositivo. Il gioco si riapre al punto salvato. Un file non valido viene rifiutato con un messaggio e i progressi restano come prima.
+- **Carica i progressi da un file** apre la scelta del file, chiede conferma e sostituisce i progressi del dispositivo, compresi i miti già letti. Il gioco si riapre al punto salvato. Un file non valido o illeggibile viene rifiutato con un messaggio e i progressi restano come prima. Se il salvataggio nella memoria del dispositivo fallisce, il gioco ripristina i dati di prima e avvisa; se non riesce a ripristinarli, chiede di ricaricare la pagina e controllare i progressi.
+
+«Azzera i progressi» cancella risposte e riflessioni dei quattro sentieri, ma non i miti già letti: per cancellare anche quelli bisogna svuotare i dati del sito dal browser. Il file salvato, invece, contiene anche i miti già letti.
 
 Il file si crea e si legge solo nel browser del dispositivo: il gioco non lo invia a nessuno. Contiene le riflessioni scritte, quindi va conservato come un appunto personale. Il formato è JSON, con `app: "il-gufo-perche"`, `kind: "progressi"`, `format: 1`, `exportedAt`, `progress` e `myths`. La logica sta in `js/progress-file.js`.
 
@@ -164,7 +166,7 @@ Offre traffico statico sul piano gratuito, HTTPS e dominio personalizzato.
 
 ## Privacy
 
-Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle, tappe e riflessioni restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`) e si cancellano con «Azzera i progressi» o svuotando i dati del sito dal browser. I progressi si possono anche esportare in un file JSON dalla pagina iniziale: il file nasce sul dispositivo, contiene le riflessioni scritte e resta dove lo salvi tu; il caricamento legge il file in locale senza inviarlo a nessuno. Dove sono i dati e come cancellarli è spiegato in [`privacy.html`](privacy.html).
+Il gioco **non raccoglie dati personali e non usa cookie**: niente account, niente pubblicità, niente profilazione. Per contare le visite usa **GoatCounter**, che salva solo conteggi aggregati senza cookie né identificativi. Stelle, tappe, risposte e riflessioni restano solo nel browser del dispositivo (`localStorage`, voci `gufo-perche-v2` e `gufo-perche-miti-v1`). «Azzera i progressi» cancella risposte e riflessioni dei quattro sentieri (`gufo-perche-v2`) ma non i miti già letti (`gufo-perche-miti-v1`), che si cancellano svuotando i dati del sito dal browser. Le riflessioni sono testi liberi scritti da chi gioca: restano sul dispositivo, non vengono inviate a nessuno e finiscono nel file JSON solo se si sceglie di salvarlo. I progressi si possono anche esportare in un file JSON dalla pagina iniziale: il file nasce sul dispositivo, contiene le riflessioni scritte e resta dove lo salvi tu; il caricamento legge il file in locale senza inviarlo a nessuno. Dove sono i dati e come cancellarli è spiegato in [`privacy.html`](privacy.html).
 
 La nota completa è in [`privacy.html`](privacy.html) (e in [`PRIVACY.md`](PRIVACY.md)).
 

@@ -120,11 +120,38 @@
     var progress = cleanProgress(data.progress);
     var myths = cleanMyths(data.myths);
     if (!window.confirm(ui("progressConfirmImport", "Vuoi sostituire i progressi di questo dispositivo con quelli del file?"))) return;
+    var oldProgress = null;
+    var oldMyths = null;
+    var readOk = false;
     try {
-      localStorage.setItem(KEY, JSON.stringify(progress));
-      localStorage.setItem(MITI_KEY, JSON.stringify(myths));
+      oldProgress = localStorage.getItem(KEY);
+      oldMyths = localStorage.getItem(MITI_KEY);
+      readOk = true;
+      var newProgress = JSON.stringify(progress);
+      var newMyths = JSON.stringify(myths);
+      localStorage.setItem(KEY, newProgress);
+      localStorage.setItem(MITI_KEY, newMyths);
+      if (localStorage.getItem(KEY) !== newProgress || localStorage.getItem(MITI_KEY) !== newMyths) {
+        throw new Error("Verifica del salvataggio non riuscita");
+      }
     } catch (e) {
-      showMsg(ui("progressError", "Il file non è valido: i progressi non sono stati toccati."));
+      var restored = false;
+      if (readOk) {
+        try {
+          /* Riscrive solo le voci che sono cambiate: se il salvataggio si è
+             fermato a metà, l’altra voce è ancora quella di prima. */
+          if (localStorage.getItem(KEY) !== oldProgress) {
+            if (oldProgress === null) localStorage.removeItem(KEY); else localStorage.setItem(KEY, oldProgress);
+          }
+          if (localStorage.getItem(MITI_KEY) !== oldMyths) {
+            if (oldMyths === null) localStorage.removeItem(MITI_KEY); else localStorage.setItem(MITI_KEY, oldMyths);
+          }
+          restored = localStorage.getItem(KEY) === oldProgress && localStorage.getItem(MITI_KEY) === oldMyths;
+        } catch (e2) { restored = false; }
+      }
+      showMsg(restored
+        ? ui("progressSaveError", "Non è stato possibile salvare i progressi su questo dispositivo: i dati di prima non sono stati cambiati.")
+        : ui("progressSaveLost", "Non è stato possibile salvare i progressi e nemmeno ripristinare quelli di prima. Ricarica la pagina e controlla i progressi."));
       return;
     }
     showMsg(ui("progressImported", "Progressi caricati. Il gioco si riapre…"));
@@ -151,7 +178,7 @@
       var reader = new FileReader();
       reader.onload = function () { importText(String(reader.result || "")); };
       reader.onerror = function () {
-        showMsg(ui("progressError", "Il file non è valido: i progressi non sono stati toccati."));
+        showMsg(ui("progressReadError", "Non è stato possibile leggere il file: i progressi non sono stati toccati."));
       };
       reader.readAsText(file);
     });

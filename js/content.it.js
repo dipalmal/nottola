@@ -45,8 +45,8 @@ window.GUFO_I18N.it = {
     reflectionPrompt: "E tu, cosa ne pensi adesso? Prova a scrivere il tuo pensiero.",
     reflectionPlaceholder: "Il mio pensiero…",
     reflectionSaved: "Pensiero salvato.",
-    confirmReset: "Vuoi davvero azzerare tutti i progressi? Le tappe di tutti i sentieri verranno azzerate.",
-    resetDone: "Progressi azzerati. Si ricomincia!",
+    confirmReset: "Vuoi davvero azzerare i progressi dei sentieri? Verranno cancellate le risposte e le riflessioni di tutti e quattro i sentieri. I miti già letti non verranno cancellati.",
+    resetDone: "Progressi dei sentieri azzerati. Si ricomincia!",
     installed: "Il Gufo Perché è installato! Lo trovi tra le app.",
     installHint: "Per installarlo, usa il menu del browser: «Installa app» o «Aggiungi alla schermata Home».",
     offlineReady: "Pronto! Il gioco funziona anche senza internet.",
@@ -57,9 +57,12 @@ window.GUFO_I18N.it = {
     progressConfirmImport: "Vuoi sostituire i progressi di questo dispositivo con quelli del file?",
     progressImported: "Progressi caricati. Il gioco si riapre…",
     progressError: "Il file non è valido: i progressi non sono stati toccati.",
+    progressReadError: "Non è stato possibile leggere il file: i progressi non sono stati toccati.",
+    progressSaveError: "Non è stato possibile salvare i progressi su questo dispositivo: i dati di prima non sono stati cambiati.",
+    progressSaveLost: "Non è stato possibile salvare i progressi e nemmeno ripristinare quelli di prima. Ricarica la pagina e controlla i progressi.",
     sheetFeedbackLabel: "Il gufo commenta",
     sheetReflectionTitle: "La mia riflessione",
-    version: "Versione 1.7.42"
+    version: "Versione 1.7.43"
   },
   about: {
     p1: "Il Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. C’è anche la sezione «I miti della filosofia»: dodici miti antichi con un racconto, un’idea, il perché del gufo e una domanda aperta. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",

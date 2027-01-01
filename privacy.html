@@ -40,15 +40,16 @@
     </ul>
 
     <h2>Cosa resta sul dispositivo</h2>
-    <p>Le stelle e le tappe fatte si salvano <strong>solo nel browser del dispositivo</strong> (memoria locale del browser, <code>localStorage</code>), per farti ritrovare i progressi quando torni. Il gioco usa due voci:</p>
+    <p>Le stelle, le tappe fatte e le riflessioni scritte si salvano <strong>solo nel browser del dispositivo</strong> (memoria locale del browser, <code>localStorage</code>), per farti ritrovare i progressi quando torni. Il gioco usa due voci:</p>
     <ul>
-      <li><code>gufo-perche-v2</code> — lingua, suono, fascia d’età, tema scelto, risposte date, stelle e tappe;</li>
+      <li><code>gufo-perche-v2</code> — lingua, suono, fascia d’età, tema scelto, risposte date, stelle, tappe e riflessioni scritte;</li>
       <li><code>gufo-perche-miti-v1</code> — quali miti della filosofia sono già stati letti.</li>
     </ul>
+    <p><strong>Riflessioni scritte.</strong> Le riflessioni sono testi liberi che scegli tu di scrivere: possono contenere dati personali. Restano solo nella memoria locale del dispositivo, non vengono inviate a nessuno e non compaiono nelle statistiche. Finiscono nel file JSON solo se scegli di salvare i progressi. Si cancellano con «Azzera i progressi» (che azzera risposte e riflessioni dei sentieri), con il pulsante «Rigioca» del singolo sentiero oppure svuotando i dati del sito dal browser.</p>
     <p>Queste voci non sono file separati e non stanno nella cache: sono chiavi dentro il database della memoria locale del browser. Per vederle, per esempio in Chrome o Edge, apri gli strumenti per sviluppatori (F12) → <strong>Applicazione</strong> → <strong>Local Storage</strong> → <code>dipalmal.github.io/nottola</code>. Questi dati:</p>
     <ul>
       <li>non escono dal dispositivo e non arrivano a nessuno;</li>
-      <li>si possono cancellare con «Azzera i progressi» nel gioco (cancella <code>gufo-perche-v2</code>), oppure svuotando i dati del sito dal browser (cancella anche <code>gufo-perche-miti-v1</code>).</li>
+      <li>si possono cancellare con «Azzera i progressi» nel gioco: cancella <code>gufo-perche-v2</code>, cioè risposte e riflessioni dei quattro sentieri, ma <strong>non</strong> <code>gufo-perche-miti-v1</code> (i miti già letti). Per cancellare anche i miti già letti bisogna svuotare i dati del sito dal browser, che cancella entrambe le voci.</li>
     </ul>
     <p>Per svuotare i dati del sito dal browser:</p>
     <ul>
@@ -61,7 +62,7 @@
     <p>Svuotare i dati del sito cancella anche la copia dei file del gioco per l’uso senza internet (cache del service worker). Svuotare solo la cache del browser, invece, non cancella i progressi.</p>
 
     <h2>Salvataggio dei progressi su file</h2>
-    <p>Nella pagina iniziale, vicino a «Azzera i progressi», si possono salvare i progressi in un file JSON («Salva i progressi in un file»). Il file viene creato dal browser sul dispositivo e contiene risposte, stelle, riflessioni scritte, fascia e tema scelti, impostazione del suono e miti già letti. Non viene inviato a nessuno: resta dove lo salvi tu. Con «Carica i progressi da un file» il browser legge il file in locale e scrive i dati nella memoria locale del dispositivo, dopo una richiesta di conferma. Un file non valido viene rifiutato e i progressi presenti non cambiano. Cancellare il file dai tuoi documenti non cancella i progressi nel browser, e viceversa.</p>
+    <p>Nella pagina iniziale, vicino a «Azzera i progressi», si possono salvare i progressi in un file JSON («Salva i progressi in un file»). Il file viene creato dal browser sul dispositivo e contiene risposte, stelle, riflessioni scritte, fascia e tema scelti, impostazione del suono e miti già letti. Non viene inviato a nessuno: resta dove lo salvi tu. Con «Carica i progressi da un file» il browser legge il file in locale e scrive i dati nella memoria locale del dispositivo, dopo una richiesta di conferma: sostituisce sia i progressi dei sentieri sia i miti già letti. Un file non valido o illeggibile viene rifiutato e i progressi presenti non cambiano. Se il salvataggio nella memoria del dispositivo fallisce, il gioco ripristina i dati di prima e avvisa; se non riesce a ripristinarli, chiede di ricaricare la pagina e controllare i progressi. Cancellare il file dai tuoi documenti non cancella i progressi nel browser, e viceversa.</p>
 
     <h2>Uso senza internet</h2>
     <p>Il funzionamento senza internet salva nel browser una copia dei file del gioco (cache del service worker). Anche questa copia resta sul dispositivo e si cancella svuotando i dati del sito dal browser.</p>
@@ -75,7 +76,7 @@
     <h2>Contatti</h2>
     <p>Per domande sulla privacy puoi scrivere all’autore aprendo una segnalazione sul repository GitHub del progetto: <a href="https://github.com/dipalmal/nottola" target="_blank" rel="noopener noreferrer">https://github.com/dipalmal/nottola</a>.</p>
 
-    <p>Ultimo aggiornamento: 31 dicembre 2026.</p>
+    <p>Ultimo aggiornamento: 1 gennaio 2027.</p>
 
     <footer class="scheda-foot">
       <p><strong>Il Gufo Perché</strong> · <a href="licenza.html">Licenza</a> · <a href="./">Torna al gioco</a></p>

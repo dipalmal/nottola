@@ -30,11 +30,11 @@
         question: "Che cosa ti aiuta a trovare la strada quando un problema sembra un labirinto?"
       },
       {
-        id: "icaro", icon: "🪶", theme: "Limiti", band: "8-10", source: "Mito greco, Icaro e Dedalo",
+        id: "icaro", icon: "🪶", theme: "Limiti e desiderio", band: "8-10", source: "Mito greco, Icaro e Dedalo",
         title: "Icaro e Dedalo",
-        story: "Dedalo era un grande inventore, chiuso con il figlio Icaro in un labirinto altissimo. Per fuggire costruì due paia di ali fatte di penne e cera. Prima del volo avvertì il figlio: «Non volare troppo basso, vicino al mare, né troppo alto, vicino al sole». Icaro partì leggero, ma l’ebbrezza del volo lo spinse sempre più in alto. Il calore del sole sciolse la cera: le ali si ruppero e Icaro cadde in mare. Il mare, da allora, porta il suo nome: Icaro, il ragazzo che voleva toccare il cielo.",
-        idea: "Volare lontano si può, se si conoscono i propri limiti.",
-        why: { q: "Perché conoscere i propri limiti può aiutare a crescere?", a: "Perché un limite dice fin dove possiamo arrivare senza farci male: Dedalo conosceva il punto in cui la cera si scioglie. Alcuni limiti si possono spostare con l’impegno, altri restano. Il mito lascia aperta una domanda: quando un limite protegge e quando, invece, vorremmo superarlo?" },
+        story: "Dedalo era un grande inventore, chiuso con il figlio Icaro in un labirinto altissimo. Per fuggire costruì due paia di ali fatte di penne e cera. Prima del volo avvertì il figlio: «Non volare troppo basso, vicino al mare, né troppo alto, vicino al sole». Icaro partì leggero, ma l’ebbrezza del volo lo spinse sempre più in alto. Il calore del sole sciolse la cera: le ali si ruppero e Icaro cadde in mare, nel tratto che da allora si chiama Mare Icario.",
+        idea: "Il desiderio di andare oltre i limiti può portare lontano, ma ha un prezzo.",
+        why: { q: "Perché il mito di Icaro fa pensare sia ai limiti sia al desiderio di superarli?", a: "Perché Icaro vuole volare sempre più in alto e Dedalo lo avverte: vicino al sole la cera si scioglie. Il mito non dice solo «fermati»: parla del desiderio di superare i propri limiti, che può portare lontano e costare caro. C’è chi vede in Dedalo la voce dell’esperienza e in Icaro la curiosità di chi prova. Il mito lascia aperta una domanda: quando un limite protegge e quando, invece, vorremmo superarlo?" },
         question: "Quando un limite aiuta a crescere e quando, invece, vorresti superarlo? Perché?"
       },
       {
@@ -102,12 +102,12 @@
         question: "Che cosa dipende dalle nostre scelte e che cosa, invece, non possiamo scegliere?"
       },
       {
-        id: "sisifo", icon: "🪨", theme: "Costanza", band: "media", source: "Mito greco, raccontato da Albert Camus",
+        id: "sisifo", icon: "🪨", theme: "Assurdo", band: "media", source: "Mito greco, raccontato da Albert Camus",
         title: "Sisifo",
-        story: "Sisifo, re di Corinto, ingannò persino gli dèi due volte, e per punizione fu condannato da Zeus a spingere un enorme masso su per una montagna. Ogni volta che arrivava in cima, il masso rotolava di nuovo a valle. E Sisifo doveva ricominciare. Il filosofo Albert Camus, nel Novecento, ha raccontato di nuovo questo mito: mentre Sisifo scende a riprendere il suo masso, il suo volto è sereno. «Bisogna immaginare Sisifo felice», scrive: perché il senso non sta nell’arrivare in cima, ma nello scegliere di continuare.",
-        idea: "Camus immagina Sisifo felice mentre ricomincia da capo.",
-        why: { q: "Perché continuare a spingere il masso può avere un senso?", a: "Perché a volte la vita ci mette davanti fatiche che non dipendono da noi: una materia difficile, una delusione, un problema che torna. Camus immagina Sisifo felice non perché la sua punizione sia bella, ma perché sceglie di non arrendersi e di guardare in faccia la sua giornata. Anche studiare ogni giorno per un sogno lontano è un po’ come spingere un masso: conta il gesto, non solo la cima. E per te che cosa dà senso a una fatica che ricomincia?" },
-        question: "Che cosa può dare senso a una fatica che ricomincia sempre da capo?"
+        story: "Sisifo, re di Corinto, ingannò persino gli dèi due volte, e per punizione fu condannato da Zeus a spingere un enorme masso su per una montagna. Ogni volta che arrivava in cima, il masso rotolava di nuovo a valle. E Sisifo doveva ricominciare. Il filosofo Albert Camus, nel Novecento, ha raccontato di nuovo questo mito: mentre Sisifo scende a riprendere il suo masso, il suo volto è sereno. Camus immagina Sisifo felice non perché la punizione finisca, ma perché guarda in faccia l’assurdità della sua condizione e le si ribella con lucidità: «Bisogna immaginare Sisifo felice», scrive.",
+        idea: "Camus immagina Sisifo lucido e ribelle di fronte all’assurdo.",
+        why: { q: "Perché Sisifo, secondo Camus, può essere felice?", a: "Perché Camus non usa il mito come invito a non arrendersi: chiama «assurda» una vita in cui la fatica ricomincia sempre e il mondo non risponde al nostro bisogno di senso. Sisifo è lucido: sa che il masso rotolerà di nuovo e non si racconta che andrà diversamente. La sua rivolta non vince la punizione, ma gli lascia qualcosa che gli dèi non controllano: la consapevolezza di sé e la scelta di guardare in faccia la propria condizione. Il mito non dà una ricetta: apre una domanda. Che cosa vuol dire, per te, guardare in faccia una fatica che ricomincia?" },
+        question: "Che cosa vuol dire guardare in faccia una fatica che ricomincia sempre, senza ingannarsi?"
       }
     ]
   };
