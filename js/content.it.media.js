@@ -8,9 +8,9 @@
       question: "Quanto conta quello che gli altri pensano di noi?",
       why: { q: "Perché non siamo il numero di «mi piace» che riceviamo?", a: "Perché un «mi piace» registra una reazione, non racconta chi sei. Hannah Arendt ha descritto il pensare come un dialogo silenzioso con sé stessi: una buona occasione per domandarsi se stiamo scegliendo in base a ciò che riteniamo importante o soltanto per ottenere approvazione." },
       options: [
-        { text: "Ripenso a perché avevo pubblicato la foto: mi piaceva a me, e questo basta.", feedback: "Il tuo valore non dipende da un contatore. Chiediti sempre: «Questo mi rappresenta?»" },
-        { text: "Cancello tutto e decido di non pubblicare mai più niente.", feedback: "Capire cosa ti ferisce è utile, ma ritirarsi non è l’unica strada. Puoi scegliere con calma cosa condividere e con chi." },
-        { text: "Ripubblico finché non ottengo abbastanza «mi piace».", feedback: "I «mi piace» non sono una bilancia del tuo valore. Cercarli a tutti i costi ti fa dipendere dal giudizio degli altri." }
+        { text: "Provo a capire perché mi ha ferito quel commento: la foto mi piaceva, e forse basta così.", feedback: "Un «mi piace» registra una reazione, non racconta chi sei. Chiedersi se la foto ti rappresenta sposta l’attenzione dal giudizio degli altri a quello che pensi tu." },
+        { text: "La lascio cancellata per ora: non mi va di sentirmi giudicato, e forse quella foto non era per questo gruppo.", feedback: "Togliere una foto può proteggere da un giudizio che ferisce. Alcuni lo fanno per stare tranquilli, altri per capire che cosa condividere e con chi." },
+        { text: "La ripubblico con un’altra didascalia, più leggera, per far vedere che la battuta non mi tocca.", feedback: "Rispondere con ironia può cambiare il tono di un commento. Può anche alimentare la discussione: dipende da che cosa vuoi ottenere." }
       ]
     },
     {
@@ -19,9 +19,9 @@
       question: "Come si distingue una notizia vera da una falsa?",
       why: { q: "Perché la verità ha bisogno di prove?", a: "Perché dire «è vero» perché lo dicono tutti non è un buon motivo. Una notizia va verificata: chi lo dice? quali prove ci sono? Se non ci sono, si sospende il giudizio. Socrate chiamava «sapienza» sapere di non sapere." },
       options: [
-        { text: "Non la condivido e cerco la fonte: chi lo dice? Ci sono prove?", feedback: "Verificare prima di condividere è il primo dovere di chi pensa con la propria testa." },
-        { text: "La condivido: se la dicono tutti, sarà vera.", feedback: "«Lo dicono tutti» non è una prova: a volte tutti sbagliano. Una notizia falsa può fare molto male a una persona." },
-        { text: "Rido e la condivido, tanto è solo uno scherzo.", feedback: "Anche gli scherzi, se spacciati per veri, possono ingannare. Prima di condividere, chiediti: è vero?" }
+        { text: "Non la condivido e cerco la fonte: chi lo dice? Ci sono prove?", feedback: "Cercare la fonte è un modo per non farsi guidare dalle apparenze. Controllare richiede tempo, e a volte la notizia è proprio vera." },
+        { text: "La condivido con un «dicono che…»: così nessuno può dire che l’ho inventata io.", feedback: "Scrivere «dicono che» prende le distanze, ma il messaggio arriva lo stesso. Una notizia falsa può fare molto male a una persona, anche con un punto di domanda." },
+        { text: "La mando agli amici come battuta: si capisce che non è vera.", feedback: "Una battuta può sembrare innocua a chi la scrive. Chi la riceve può crederci e passarla ad altri: il tono scherzoso non accompagna sempre il messaggio." }
       ]
     },
     {
@@ -30,9 +30,9 @@
       question: "Che cosa vuol dire imparare davvero?",
       why: { q: "Perché usare l’IA senza pensare è come farsi portare in spalla?", a: "Perché uno strumento può aiutarti a produrre un testo senza garantirti che tu abbia capito ciò che contiene. L’IA può essere utile per cercare spunti, confrontare idee o rivedere una bozza; la responsabilità di verificare, comprendere e dichiarare come l’hai usata resta tua. La maieutica socratica, il dialogo che aiuta a far emergere le idee, ricorda che imparare non è soltanto ricevere una risposta." },
       options: [
-        { text: "Scrivo il mio testo, poi uso l’IA solo per correggere gli errori.", feedback: "Lo strumento aiuta, ma le idee e la fatica restano tue." },
-        { text: "Consegno il testo dell’IA senza leggerlo.", feedback: "Farai presto, ma non imparerai nulla. E se la maestra fa domande, non saprai rispondere." },
-        { text: "Uso l’IA e poi racconto alla maestra che l’ho scritto io.", feedback: "C’è un inganno: l’IA non ti ha sostituito solo nella scrittura, ma anche nella verità. Dire come hai lavorato cambia la storia." }
+        { text: "Scrivo prima una bozza mia, poi chiedo all’IA di suggerirmi come migliorarla.", feedback: "Una bozza propria dà qualcosa su cui ragionare. I suggerimenti dello strumento possono essere utili o fuori strada: ogni modifica va verificata." },
+        { text: "Chiedo all’IA spiegazioni e domande sull’argomento, poi scrivo io il testo.", feedback: "L’IA può funzionare come un compagno che interroga. La maieutica socratica ricorda che imparare non è ricevere una risposta, ma arrivare a capirla." },
+        { text: "Faccio scrivere all’IA una bozza, poi la riscrivo e controllo ogni frase.", feedback: "Una bozza pronta fa risparmiare tempo, o toglie il momento in cui nascono le idee. I compiti chiedono spesso di dire come si è lavorato: dichiarare l’uso dell’IA fa parte del patto con la maestra." }
       ]
     },
     {
@@ -41,9 +41,9 @@
       question: "Che responsabilità ho per ciò che accade online?",
       why: { q: "Perché online le parole fanno più rumore?", a: "Perché un messaggio può raggiungere molte persone e restare visibile anche dopo che chi l’ha scritto ha smesso di pensarci. Non sei responsabile di tutto ciò che fanno gli altri, ma puoi scegliere di non alimentare l’attacco, sostenere chi è preso di mira e chiedere aiuto a un adulto." },
       options: [
-        { text: "Non partecipo e scrivo in privato allo studente: «Non sono d’accordo con loro, ci sono io».", feedback: "Offrire sostegno a chi è preso di mira può cambiare tutto. E si può parlarne anche con un adulto." },
-        { text: "Non scrivo niente, ma non faccio altro: non è un mio problema.", feedback: "Lo schermo non cancella la responsabilità. Chi tace davanti a un’ingiustizia, anche online, la lascia continuare." },
-        { text: "Faccio una battuta ancora più divertente.", feedback: "La «battuta» contro una persona è un attacco. Online resta scritta, la vedono tutti e ferisce a lungo." }
+        { text: "Non partecipo e scrivo in privato allo studente: «Non sono d’accordo con loro, ci sono io».", feedback: "Scrivere in privato a chi è preso di mira offre un appoggio concreto. Resta il dubbio se basti, o se serva anche parlarne nel gruppo o con un adulto." },
+        { text: "Parlo con i compagni che scrivono, uno per uno: forse smettono senza bisogno di una scenata.", feedback: "Parlare a quattr’occhi può far cambiare idea senza mettere qualcuno alla gogna. Può anche non bastare, se il gruppo trova forza nella complicità." },
+        { text: "Esco dal gruppo senza dire niente: non voglio essere parte di questo.", feedback: "Uscire dichiara che non condividi quel modo di stare insieme. Chi è preso di mira, però, resta nel gruppo da solo." }
       ]
     },
     {
@@ -52,9 +52,9 @@
       question: "Che cosa faresti se uscissi dalla caverna?",
       why: { q: "Perché Platone racconta la caverna?", a: "Nel racconto di Platone, i prigionieri scambiano le ombre per la realtà perché non hanno mai visto altro. Uscire dalla caverna rappresenta un percorso difficile di conoscenza e trasformazione. Il mito invita anche a domandarci perché, a volte, facciamo fatica ad accettare idee che mettono in discussione ciò che credevamo." },
       options: [
-        { text: "Tornerei nella caverna a raccontare agli altri che cosa ho visto.", feedback: "È il senso del mito di Platone: la conoscenza vale di più se si condivide, portando luce dove c’è confusione." },
-        { text: "Resto fuori da solo, godendomi il sole: gli altri si arrangino.", feedback: "Platone diceva che il filosofo ha il dovere di tornare tra gli altri: una verità tenuta per sé non aiuta nessuno." },
-        { text: "Tornerei e direi: «Ho ragione io, siete tutti ignoranti».", feedback: "Così nessuno ti ascolterebbe. Chi ha capito qualcosa di nuovo può aiutare gli altri a vedere, con pazienza." }
+        { text: "Tornerei a raccontare agli altri che cosa ho visto, senza pretendere che mi credano.", feedback: "Nel mito, chi esce torna tra gli altri: la conoscenza vale di più se si condivide. Tornare costa fatica, perché gli altri possono non crederti." },
+        { text: "Resto fuori: chi vuole sapere può fare il mio stesso percorso.", feedback: "Restare fuori è una scelta comprensibile: chi ha conosciuto qualcosa di nuovo può aver bisogno di tempo. Platone legge il ritorno come un dovere; altri leggono il diritto di godere di ciò che si è capito." },
+        { text: "Tornerei, ma prima ascolterei che cosa pensano loro: forse hanno visto qualcosa che io non so.", feedback: "Ascoltare prima di parlare trasforma il ritorno in un dialogo. Una domanda: gli altri possono vedere altro, o in fondo è la stessa caverna?" }
       ]
     },
     {
@@ -63,9 +63,9 @@
       question: "Che cosa si può fare davanti a una prepotenza?",
       why: { q: "Perché la paura non toglie il diritto di intervenire?", a: "Perché la paura è comprensibile, ma non deve lasciarti senza possibilità di agire. Non devi affrontare il prepotente da solo: puoi stare accanto alla persona colpita, documentare ciò che accade senza diffonderlo e chiedere aiuto a un adulto. La responsabilità non coincide con l’esporsi a un pericolo." },
       options: [
-        { text: "Aiuto il compagno a raccogliere i libri e poi avviso un adulto.", feedback: "Sostenere chi è in difficoltà e non lasciarlo solo: un modo per non lasciare decidere la paura." },
-        { text: "Non intervengo: non voglio che il prepotente ce l’abbia con me.", feedback: "La paura è umana. Ma anche un piccolo gesto, come stare accanto a chi è stato spinto, rompe la solitudine." },
-        { text: "Vado a spingere il prepotente per farlo smettere.", feedback: "Capiamo la rabbia, ma la violenza chiama altra violenza. La forza vera sa fermare un’ingiustizia senza diventare come chi la commette." }
+        { text: "Aiuto il compagno a raccogliere i libri e poi ne parlo con un adulto.", feedback: "Stare vicino a chi è stato colpito e coinvolgere un adulto spezza la solitudine. Resta da vedere se l’adulto interviene senza esporre il compagno." },
+        { text: "Non intervengo in quel momento, ma dopo vado dal compagno a chiedergli come sta.", feedback: "Farsi vedere dopo può essere un modo di esserci senza esporsi. Chi ha subito la prepotenza, però, può aver sentito la solitudine anche in quel momento." },
+        { text: "Dico al ragazzo più grande, davanti agli altri: «Non è divertente, smetti».", feedback: "Prendere posizione davanti agli altri può fermare la prepotenza, o spostarla su di te. La paura è umana: la domanda è che cosa vuoi rischiare." }
       ]
     },
     {
@@ -74,9 +74,9 @@
       question: "Che senso ha la morte nella vita?",
       why: { q: "Perché i filosofi dicono che pensare alla morte aiuta a vivere?", a: "Perché la consapevolezza della nostra finitezza può farci riflettere su come usiamo il tempo e su ciò che conta. Epicuro cercava di ridurre la paura della morte, ma non esiste una frase che cancelli il dolore di un lutto. Davanti alla perdita di qualcuno, spesso la cosa più importante è esserci, senza pretendere di trovare subito una spiegazione." },
       options: [
-        { text: "Gli dico: «Mi dispiace. Se vuoi, ci sono».", feedback: "Esserci con poche parole sincere dice più di mille frasi fatte." },
-        { text: "Non gli dico niente, per non farlo stare peggio, ma poi mi pento.", feedback: "Il silenzio a volte sembra prudente, ma chi soffre può sentirsi abbandonato. Una frase semplice come «mi dispiace» apre una porta." },
-        { text: "Gli dico: «Su, non pensarci!», e cambio discorso.", feedback: "Vuoi consolarlo, ma il dolore non si spegne con un ordine. Rispettare la tristezza degli altri è già una forma di aiuto." }
+        { text: "Gli dico: «Mi dispiace. Se vuoi, ci sono».", feedback: "Poche parole sincere possono dire più di molti discorsi. Non tutti, però, vogliono parlarne subito." },
+        { text: "Gli sto vicino senza dire niente: forse le parole adesso lo farebbero stare peggio.", feedback: "La presenza silenziosa è un modo di esserci. C’è il rischio che l’altro la prenda per indifferenza: una frase breve può sciogliere il dubbio." },
+        { text: "Gli dico: «Su, non pensarci» e gli propongo di giocare insieme.", feedback: "Proporre un gioco fa vedere che la vita continua. Alcuni lo vivono come una cura, altri come una fuga: dipende dal momento e dalla persona." }
       ]
     },
     {
@@ -85,9 +85,9 @@
       question: "Amare vuol dire tenere l’altro per sé?",
       why: { q: "Perché la gelosia non è la prova dell’amore?", a: "Perché chi ama vuole la libertà dell’altro, non la sua gabbia. Simone de Beauvoir scriveva che l’amore vero riconosce l’altro come persona libera, non come cosa da possedere. La gelosia dice paura, non affetto." },
       options: [
-        { text: "Ne parlo con sincerità: gli dico che mi sento insicuro, senza accusarlo.", feedback: "Esprimere la propria paura senza voler possedere l’altro è un modo di voler bene." },
-        { text: "Gli chiedo di non vedere più quegli amici.", feedback: "Imporre un divieto sembra proteggere, ma in realtà chiude l’altro in una gabbia. L’amore vero non ha bisogno di gabbie." },
-        { text: "Non dico niente e controllo di nascosto il suo telefono.", feedback: "Controllare di nascosto non calma la gelosia: la alimenta. Parlarne, con calma e con rispetto, è un’altra strada." }
+        { text: "Ne parlo con sincerità: gli dico che mi sento insicuro, senza accusarlo.", feedback: "Dire la propria paura senza accusare apre un confronto. L’altra persona può ascoltare, o sentirsi comunque sotto esame." },
+        { text: "Chiedo un po’ più di tempo da passare insieme: sento la sua mancanza.", feedback: "Chiedere più tempo per sé è un modo di dire che ci tieni. Una richiesta può diventare un conto da pagare: dipende se resta un desiderio o diventa una condizione." },
+        { text: "Controllo il suo telefono quando si allontana: se non c’è niente, smetto di preoccuparmi.", feedback: "Cercare prove può dare sollievo per un po’. La fiducia che dipende da un controllo continuo chiede di essere ripetuta: la domanda è che cosa davvero ti rassicura." }
       ]
     },
     {
@@ -96,9 +96,9 @@
       question: "Libertà vuol dire fare quello che si vuole?",
       why: { q: "Perché la libertà è una responsabilità?", a: "Perché ogni scelta che facciamo ci dice chi siamo. Sartre scriveva che «l’uomo è condannato a essere libero»: non possiamo non scegliere, e ogni scelta lascia un segno. Libero non è chi non ha limiti: è chi sceglie sapendo quello che fa." },
       options: [
-        { text: "Dico: «Hai ragione: sono libero, quindi sono anche responsabile delle mie scelte».", feedback: "La libertà si lega alla responsabilità: scegliere e accettare le conseguenze." },
-        { text: "Dico: «Faccio come voglio io e non mi importa delle conseguenze».", feedback: "Così la libertà diventa un capriccio. Chi ignora le conseguenze finisce per non essere libero nemmeno dalle loro conseguenze." },
-        { text: "Dico: «Allora non siamo liberi: facciamo solo quello che vogliono gli altri».", feedback: "Subire tutto non è libertà, ma nemmeno la libertà assoluta esiste: si impara a scegliere con la propria testa, anche dentro regole comuni." }
+        { text: "Dico: «Hai ragione: sono libero, quindi sono anche responsabile delle mie scelte».", feedback: "Legare libertà e responsabilità vuol dire che ogni scelta lascia un segno. Resta il problema di chi non ha scelto le condizioni in cui vive." },
+        { text: "Dico: «Se faccio quello che voglio, poi sono io a pagare le conseguenze: è un affare mio».", feedback: "Prendersi le proprie conseguenze è una forma di libertà. A volte, però, le conseguenze ricadono anche sugli altri." },
+        { text: "Dico: «Allora non siamo davvero liberi: dipendiamo dalle regole e dagli altri».", feedback: "Sartre direbbe che anche non scegliere è una scelta. L’ambiente e le aspettative degli altri pesano: quanto, e si possono cambiare?" }
       ]
     },
     {
@@ -107,9 +107,9 @@
       question: "Quando una regola è ingiusta, che cosa si può fare?",
       why: { q: "Perché si può disobbedire a una legge ingiusta senza usare la violenza?", a: "Perché la disobbedienza civile, come la chiamava Thoreau e come faceva Gandhi, non è violenza: è dire pubblicamente «questa legge è sbagliata» e accettarne le conseguenze per cambiarla. Antigone, nella tragedia di Sofocle, sfida una legge ingiusta in nome di un dovere più grande." },
       options: [
-        { text: "Ne parlo con calma con i rappresentanti e con la scuola, e propongo una regola diversa.", feedback: "Cambiare una regola ingiusta con il dialogo e le buone ragioni: una strada possibile." },
-        { text: "Infrango la regola ogni giorno e dico: «Tanto è ingiusta».", feedback: "Se la regola è ingiusta, contestarla è diverso dal tradirla in silenzio: dirlo chiaramente permette di proporre un cambiamento." },
-        { text: "Organizzo una protesta con i compagni, con cartelli e discorsi, senza violenza.", feedback: "Manifestare pacificamente è un diritto. Rendete chiare le ragioni e cercate il dialogo: è così che si cambia una regola." }
+        { text: "Ne parlo con calma con i rappresentanti e con la scuola, e propongo una regola diversa.", feedback: "Proporre un cambiamento attraverso il dialogo richiede tempo e ascolto. Qualcuno può obiettare che le vie ufficiali sono lente." },
+        { text: "Non rispetto la regola e lo dico apertamente, andando incontro alle conseguenze.", feedback: "Dire pubblicamente che una regola è sbagliata e accettarne le conseguenze è la strada che Thoreau e Gandhi chiamarono disobbedienza civile. La domanda è se apre un cambiamento o rompe la convivenza." },
+        { text: "Organizzo una protesta con i compagni, con cartelli e discorsi, senza violenza.", feedback: "Manifestare è un diritto e rende visibile il problema. Per cambiare una regola, però, servono anche qualcuno che ascolti le ragioni." }
       ]
     },
     {
@@ -118,9 +118,9 @@
       question: "Perché si punisce?",
       why: { q: "Perché la giustizia non è vendetta?", a: "Perché la vendetta fa male per restituire il male, mentre la giustizia cerca di riparare e di impedire che si ripeta. Cesare Beccaria, nel Settecento, sosteneva che le pene devono essere giuste e umane, non crudeli. Punire serve a insegnare, non a far soffrire." },
       options: [
-        { text: "Propongo: il compagno aiuti a riparare il danno e nessuno lo umilia.", feedback: "Una punizione che ripara il danno dà una possibilità di imparare." },
-        { text: "Chiedo che venga punito duramente, per fargli capire chi comanda.", feedback: "La paura fa rispettare la regola per un po’, ma non insegna la giustizia. Una punizione eccessiva umilia e allontana." },
-        { text: "Dico che non va fatto niente: era solo un gioco.", feedback: "Era un gioco, ma una finestra rotta è un danno reale. Chi sbaglia può rimediare: è il senso della responsabilità." }
+        { text: "Propongo: il compagno aiuti a riparare il danno e nessuno lo umilia.", feedback: "Riparare il danno dà la possibilità di rimediare. Qualcuno chiede anche una conseguenza chiara, per non far passare il messaggio che rompere non costi nulla." },
+        { text: "Chiedo una punizione esemplare: se nessuno paga, gli altri penseranno che si può fare.", feedback: "Una punizione esemplare spaventa chi guarda, ma può insegnare solo la paura. Beccaria chiedeva pene giuste e umane: la domanda è che cosa serve davvero a far capire l’errore." },
+        { text: "Propongo di non punirlo: era un gioco, e lui si scusa di già.", feedback: "Perdonare un errore senza colpa può aiutare. Una finestra rotta, però, resta rotta: chi si fa carico del danno?" }
       ]
     },
     {
@@ -129,9 +129,9 @@
       question: "Che cosa vuol dire «pregiudizio»?",
       why: { q: "Perché il pregiudizio è una trappola per la mente?", a: "Perché un pregiudizio giudica prima di conoscere: mette un’etichetta a milioni di persone. È un’idea senza esame. L’unico antidoto è conoscere, ascoltare e chiedersi: «Chi me lo dice? Su quale prova?»" },
       options: [
-        { text: "Dico: «Conosco una persona di quel posto e non è così».", feedback: "Rispondere a un pregiudizio con la conoscenza è un modo per combatterlo." },
-        { text: "Non dico niente: ognuno pensa quello che vuole, e il pregiudizio resta.", feedback: "Le opinioni si possono discutere, ma il pregiudizio che ferisce merita risposta. Il silenzio lo lascia passare." },
-        { text: "Dico: «Sì, in fondo è vero, sono tutti un po’ così», e rido.", feedback: "Accomodarsi su un’etichetta è comodo e ingiusto. Ogni persona è una storia, non una categoria." }
+        { text: "Dico: «Conosco una persona di quel posto e non è così».", feedback: "Raccontare una persona concreta contrasta un’etichetta. Un solo esempio, però, può essere preso per un’eccezione." },
+        { text: "Non dico niente: litigare rinforzerebbe chi vuole solo provocarmi.", feedback: "Il silenzio può evitare una lite. Lo lascia però passare come un’idea qualsiasi: che cosa succede a chi lo ascolta?" },
+        { text: "Rispondo con una battuta: «E io che pensavo di essere unica». Forse capisce che sta generalizzando.", feedback: "L’ironia può far riflettere senza attaccare. Può anche essere fraintesa, o dare l’idea che il pregiudizio sia solo uno scherzo." }
       ]
     },
     {
@@ -140,9 +140,9 @@
       question: "La guerra può essere giusta?",
       why: { q: "Perché la pace è più difficile della guerra?", a: "Perché la guerra sembra una soluzione rapida, ma lascia macerie e odio. Filosofi come Kant hanno immaginato una «pace perpetua» fondata sul diritto e sul dialogo. Costruire la pace richiede più coraggio che sparare." },
       options: [
-        { text: "Dico: «Difendersi può essere necessario, ma la guerra va evitata con il dialogo e il diritto».", feedback: "Riconosce i limiti della guerra e indica la strada della pace, difficile ma possibile." },
-        { text: "Dico: «La guerra è sempre sbagliata, punto. Chi si difende è come chi attacca».", feedback: "La pace è l’ideale, ma la storia è più complessa: difendersi non è uguale ad aggredire. Il pensiero critico riflette, non semplifica." },
-        { text: "Dico: «Se ci attaccano, dobbiamo rispondere con la forza: la pace si difende anche così».", feedback: "La difesa è comprensibile, ma la forza non è l’unica risposta. Il pensiero critico cerca anche vie diplomatiche." }
+        { text: "Dico: «La guerra è sempre sbagliata: anche rispondere con le armi fa crescere la violenza».", feedback: "Il pacifismo mette la nonviolenza come principio, non come ultima spiaggia. La domanda che pone è scomoda: si può restare pacifisti davanti a chi attacca?" },
+        { text: "Dico: «Se ci attaccano, dobbiamo rispondere con la forza: la pace si difende anche così».", feedback: "La difesa armata chiede come fermare un’aggressione senza diventare aggressori. La domanda è dove finisce la difesa e comincia la guerra." },
+        { text: "Dico: «La guerra va evitata con il dialogo e il diritto; le armi sono l’ultima risorsa».", feedback: "Il diritto e il dialogo richiedono tempo e hanno molti fallimenti. Kant immaginava una «pace perpetua» fondata sul diritto: un ideale difficile." }
       ]
     },
     {
@@ -151,9 +151,9 @@
       question: "Di chi è la responsabilità del pianeta?",
       why: { q: "Perché i piccoli gesti contano anche per il clima?", a: "Perché il clima è un «bene comune»: nessuno lo possiede e tutti lo danneggiano o lo curano. Se ognuno pensa «lo faccio solo io», alla fine nessuno fa niente. Cambiare abitudini e chiedere leggi giuste sono due facce della stessa responsabilità." },
       options: [
-        { text: "Cambio le mie abitudini e partecipo a iniziative per il clima.", feedback: "Impegno personale e impegno collettivo insieme: il pianeta è la casa di tutti." },
-        { text: "Penso: «Tanto la mia parte è piccolissima» e non cambio niente, ma mi sento in colpa.", feedback: "Se tutti pensano così, nessuno fa la propria parte. La somma di tanti «piccolissimi» gesti è enorme." },
-        { text: "Dico: «È colpa solo dei grandi», e non faccio nulla.", feedback: "Le scelte dei potenti pesano molto, ma anche i cittadini contano: con i consumi, il voto e le richieste. La responsabilità non si scarica su altri." }
+        { text: "Cambio le mie abitudini e partecipo a iniziative per il clima.", feedback: "Impegno personale e impegno collettivo insieme: il pianeta è la casa di tutti. Un gesto singolo pesa poco: la domanda è se, ripetuto e chiesto da molti, cambi anche le regole." },
+        { text: "Continuo la mia vita di sempre: la mia parte è così piccola che non cambia niente.", feedback: "Se tutti pensano così, la somma fa zero. Un gesto individuale, però, da solo non ferma i ghiacciai: servono anche leggi e scelte collettive." },
+        { text: "Partecipo a una protesta e chiedo leggi più severe, ma non cambio le mie abitudini.", feedback: "Chiedere regole giuste sposta il problema sui sistemi. La domanda è se si può chiedere agli altri quello che non si fa." }
       ]
     },
     {
@@ -162,9 +162,9 @@
       question: "Che rapporto abbiamo con gli animali?",
       why: { q: "Perché gli animali non sono «cose»?", a: "Perché provano dolore, paura e affetto. Il filosofo Peter Singer, nel Novecento, ha chiesto di considerare gli interessi degli animali, non solo quelli degli esseri umani. Mangiare carne non è un crimine, ma chiedersi come trattiamo gli animali è una domanda etica seria." },
       options: [
-        { text: "Dico: «Possiamo mangiare carne, ma non dovremmo far soffrire inutilmente gli animali».", feedback: "Il rispetto per gli animali si misura anche in come vengono allevati e trattati." },
-        { text: "Dico: «Gli animali sono solo cibo e non provano niente».", feedback: "Sappiamo che provano dolore e paura. Ignorarlo rende il nostro rapporto con loro più povero, non più libero." },
-        { text: "Dico che nessuno dovrebbe mangiare carne, e chi lo fa è una persona cattiva.", feedback: "Scegliere di non mangiare carne è una scelta etica rispettabile, ma giudicare gli altri con ferocia non aiuta il dialogo." }
+        { text: "Dico: «Possiamo mangiare carne, ma non dovremmo far soffrire inutilmente gli animali».", feedback: "Questa posizione accetta l’allevamento e ne chiede limiti. Singer chiede di considerare gli interessi degli animali: quanto peso hanno rispetto al gusto?" },
+        { text: "Dico: «Mangiare carne è normale: gli animali sono allevati per questo».", feedback: "È la posizione di chi guarda a una pratica antica. Resta la domanda se il fatto che una cosa si faccia da sempre la renda giusta." },
+        { text: "Dico: «Se sappiamo che soffrono, non dovremmo mangiarli: gli animali non sono cibo».", feedback: "Scegliere di non mangiare carne è una posizione etica con una sua logica. Porla come regola per tutti chiede di spiegare perché e di lasciare spazio a chi la pensa diversamente." }
       ]
     },
     {
@@ -173,9 +173,9 @@
       question: "Che cos’è la felicità?",
       why: { q: "Perché i desideri non finiscono mai?", a: "Perché il desiderio si accende sempre di nuovo: appena lo ottieni, ne nasce un altro. Epicuro distingueva i desideri naturali, come il cibo e l’amicizia, dai desideri vani, come il lusso e il successo. La felicità non è avere tutto, ma godere di ciò che vale." },
       options: [
-        { text: "Mi fermo a godermi quello che ho e mi chiedo: «Di che cosa ho davvero bisogno?»", feedback: "Distinguere i bisogni dai capricci è una delle lezioni più antiche della filosofia." },
-        { text: "Faccio subito una lista di altre cose da comprare.", feedback: "Riempire la lista non riempie la felicità. Prova a chiederti: quanto durano davvero questi desideri?" },
-        { text: "Decido che non sarò mai felice se non avrò tutto.", feedback: "Volere tutto vuol dire non essere mai sazi. La felicità cresce quando impari a riconoscere il bene che hai." }
+        { text: "Mi fermo a godermi quello che ho e mi chiedo: «Di che cosa ho davvero bisogno?»", feedback: "Distinguere desiderio e bisogno è una delle lezioni più antiche. A volte, però, il desiderio di qualcosa di nuovo spinge a scoprire." },
+        { text: "Comincio a mettere da parte per comprarla: un obiettivo mi dà voglia di fare.", feedback: "Un progetto può dare energia e soddisfazione. La domanda è se la felicità arriva con l’oggetto o con il percorso." },
+        { text: "Penso che la felicità sia avere tutto quello che si desidera.", feedback: "Desiderare molto può spingere lontano. Vuol dire allora che chi ha poco non può essere felice? Epicuro distingueva i bisogni naturali dai desideri vani." }
       ]
     },
     {
@@ -184,9 +184,9 @@
       question: "Che cosa vuol dire avere successo?",
       why: { q: "Perché il successo non è solo una classifica?", a: "Perché una classifica misura una cosa sola: una prestazione. Ma una vita riuscita comprende anche la gentilezza, la curiosità, l’onestà e le relazioni. Aristotele chiamava «eudaimonia» il fiorire della persona: non vincere contro gli altri, ma diventare pienamente sé stessi." },
       options: [
-        { text: "Dico: «Riuscire vuol dire diventare la persona che posso essere».", feedback: "Il successo comprende anche la crescita personale, non solo la gara." },
-        { text: "Dico: «Riuscire vuol dire essere il primo della classe, e basta».", feedback: "I voti sono importanti, ma sono una parte. Chi ha solo voti e nessuna curiosità rischia di fermarsi presto." },
-        { text: "Dico: «Se non sono il primo, sono un fallito», e mi abbasso.", feedback: "Pensarlo fa male e non è vero. Ogni persona cresce con tempi e strade diverse: la gara contro sé stessi è già abbastanza." }
+        { text: "Dico: «Riuscire vuol dire diventare la persona che posso essere».", feedback: "L’idea di fiorire come persona viene da Aristotele, che la chiamava «eudaimonia». Non dice che cosa fare quando la realtà chiede voti e risultati." },
+        { text: "Dico: «Riuscire vuol dire essere il primo della classe: chi è bravo lo si vede dai voti».", feedback: "La classifica è un modo semplice per capire chi ha capito. Misura una prestazione, non tutto quello che una persona sa fare." },
+        { text: "Dico: «Se non sono il primo, per me è un fallimento».", feedback: "Questa idea spinge a impegnarsi e fa paura. Chiedersi se la gara è contro gli altri o contro sé stessi cambia il modo di studiare." }
       ]
     },
     {
@@ -195,9 +195,9 @@
       question: "Che cosa rende legittimo un potere?",
       why: { q: "Perché il potere ha bisogno di limiti?", a: "Perché chi ha potere può usarlo per il bene di tutti o solo per sé. Platone e Aristotele dicevano che il potere giusto è quello che serve alla comunità, non a chi lo detiene. Anche «il capo» di un gruppo di amici deve ascoltare, altrimenti comanda invece di guidare." },
       options: [
-        { text: "Propongo che le decisioni si prendano insieme, anche ascoltando chi non parla mai.", feedback: "Un gruppo si basa sull’ascolto e sulla partecipazione, non sulla paura." },
-        { text: "Sto zitto: è più facile andare d’accordo con il capo.", feedback: "Andare d’accordo tacendo prepara il terreno a un gruppo ingiusto. La tua voce è un contrappeso." },
-        { text: "Sfido il capo con un altro gruppo ancora più esclusivo.", feedback: "Sostituire un potere con un altro potere non risolve: cambiano i capi, non il modo di stare insieme." }
+        { text: "Propongo che le decisioni si prendano insieme, anche ascoltando chi non parla mai.", feedback: "Decidere insieme dà voce a tutti, ma può essere lento. Platone e Aristotele chiedevano che il potere serva alla comunità: quanto tempo si è disposti a dare all’ascolto?" },
+        { text: "Sto zitto: litigare con il capo mi escluderebbe dal gruppo.", feedback: "Restare nel gruppo ha un valore. Tacere, però, lascia che le decisioni le prenda sempre uno solo." },
+        { text: "Mi allontano con chi la pensa come me: forse si sta meglio in un gruppo più piccolo.", feedback: "Uscire può proteggere da un ambiente che non funziona. Lascia però il gruppo com’era, e chi resta senza alternativa." }
       ]
     },
     {
@@ -206,9 +206,9 @@
       question: "Quanto contano gli altri nelle mie scelte?",
       why: { q: "Perché dire «no» può essere un atto di libertà?", a: "Perché la libertà non è fare quello che fanno tutti: è scegliere secondo la propria coscienza. Kant diceva: «Abbi il coraggio di usare il tuo intelletto». Dire «no» agli amici richiede coraggio, ma un’amicizia che ricatta non è vera amicizia." },
       options: [
-        { text: "Dico: «Vi voglio bene, ma su questo non ci sto».", feedback: "Dire «no» con calma e senza aggressione lascia aperto il dialogo." },
-        { text: "Faccio quello che dicono: non voglio perderli, anche se non mi va.", feedback: "La paura di restare soli è forte. Ma se per restare devi tradire te stesso, il prezzo è troppo alto." },
-        { text: "Litigo e li accuso di essere cattivi amici, e me ne vado.", feedback: "Il «no» è chiaro, ma le parole dure chiudono il dialogo. Prova a dire con calma: «Questo non lo faccio»." }
+        { text: "Dico: «Vi voglio bene, ma su questo non ci sto».", feedback: "Dire «no» con calma lascia aperto il dialogo. C’è il rischio di restare soli: la domanda è che cosa sia davvero un’amicizia." },
+        { text: "Faccio quello che dicono: per questa volta non voglio litigare.", feedback: "Cedere può mantenere la pace. Chiedersi se il prezzo è solo una sera o una parte di sé stessi è già un modo di scegliere." },
+        { text: "Dico: «Se siete miei amici, dovreste capirlo» e me ne vado.", feedback: "La frase mette alla prova l’amicizia e chiarisce che qualcosa non va. Può anche chiudere la porta a una spiegazione." }
       ]
     },
     {
@@ -217,9 +217,9 @@
       question: "La noia è un male o può essere utile?",
       why: { q: "Perché la noia può accendere la creatività?", a: "Perché quando non c’è niente da fare, la mente comincia a cercare. Filosofi e artisti hanno spesso avuto le idee migliori nei momenti vuoti. Pascal diceva che l’uomo fugge dalla noia per non pensare alle domande importanti." },
       options: [
-        { text: "Lascio la noia un po’ e poi provo a inventarmi qualcosa: scrivo, disegno, osservo.", feedback: "La noia può essere una porta: se non scappi subito, ti porta alla creatività." },
-        { text: "Prendo il telefono e scorro video finché non si ricarica.", feedback: "Riempire il vuoto con lo schermo è facile, ma non fa nascere idee. Prova a resistere cinque minuti." },
-        { text: "Mi lamento e dico: «Non c’è mai niente da fare!»", feedback: "Il lamento spegne la fantasia. Chiediti: «Che cosa potrei inventare con quello che ho qui?»" }
+        { text: "Lascio la noia un po’ e poi provo a inventarmi qualcosa: scrivo, disegno, osservo.", feedback: "La noia può lasciare spazio alla creatività. Non a tutti succede subito: c’è chi si annoia soltanto." },
+        { text: "Guardo video finché il telefono si ricarica: almeno il tempo passa.", feedback: "Riempire il vuoto è facile, e a volte è proprio quello che serve. La domanda è se dopo il tempo è passato o è stato consumato." },
+        { text: "Telefono a un amico per uscire: la noia si batte cercando compagnia.", feedback: "Cercare compagnia è un modo per non restare soli con il vuoto. Pascal diceva che l’uomo fugge dalla noia per non pensare alle domande importanti." }
       ]
     },
     {
@@ -228,9 +228,9 @@
       question: "Perché esiste la sofferenza?",
       why: { q: "Perché i filosofi si chiedono perché esiste il male?", a: "Perché è una delle domande più antiche: se c’è un Dio buono, perché permette il dolore innocente? Alcuni rispondono che l’uomo è libero e può scegliere il male; altri che il dolore resta un mistero da non giustificare mai. La domanda resta il compito più difficile della ragione." },
       options: [
-        { text: "Dico: «Non so spiegarlo, ma posso fare qualcosa per chi soffre».", feedback: "Lottare contro il dolore, anche in piccolo, può fare più di ogni spiegazione." },
-        { text: "Dico: «Se il dolore esiste, allora non esiste nessun bene».", feedback: "Il dolore è reale, ma anche la solidarietà e la cura lo sono. Una risposta troppo veloce non rende giustizia alla complessità." },
-        { text: "Dico: «La sofferenza degli altri non mi riguarda».", feedback: "Chiudere gli occhi è comodo, ma rende il mondo più freddo. La nostra attenzione può già essere un aiuto." }
+        { text: "Dico: «Non so spiegarlo, ma posso fare qualcosa per chi soffre».", feedback: "Riconoscere di non avere una spiegazione e agire può fare più che una teoria. Resta la domanda: perché proprio gli innocenti?" },
+        { text: "Dico: «Se esiste tutto questo dolore, allora il mondo non può essere stato creato bene».", feedback: "È la domanda che i filosofi chiamano «problema del male». Chi risponde parla di libertà umana; altri dicono che il dolore resta un mistero." },
+        { text: "Dico: «La sofferenza ha sempre un senso, anche se non lo vediamo».", feedback: "Cercare un senso nel dolore può aiutare a sopportarlo. Per chi soffre, però, una spiegazione non sempre basta." }
       ]
     },
     {
@@ -239,9 +239,9 @@
       question: "Si può dubitare e avere fede?",
       why: { q: "Perché il dubbio può essere una strada verso la fede?", a: "Perché credere senza mai porsi domande è abitudine, non fede. Agostino e Tommaso d’Aquino cercavano di capire ciò in cui credevano, e il dubbio li spingeva a studiare. Rispettare chi crede e chi non crede è la base della convivenza." },
       options: [
-        { text: "Dico: «Ci penso ancora, e rispetto chi crede e chi non crede».", feedback: "Le domande più grandi non hanno risposte facili: portarle con sé è già filosofia." },
-        { text: "Dico: «Chi non crede è una persona cattiva».", feedback: "La fede non si misura disprezzando gli altri. Molte persone buone credono e molte altre buone non credono." },
-        { text: "Dico: «Basta, non voglio pensarci: è una cosa da adulti».", feedback: "Le domande su Dio e sul senso della vita riguardano tutti. Puoi affrontarle piano piano, parlando con chi ti ascolta." }
+        { text: "Dico: «Ci penso ancora, e rispetto chi crede e chi non crede».", feedback: "Portare la domanda con sé è una posizione onesta. Alcuni dicono che, senza una risposta, non si può scegliere." },
+        { text: "Dico: «Credo, e mi fido di chi mi ha insegnato a credere».", feedback: "Affidarsi a una tradizione e a persone care è un modo di credere. Agostino e Tommaso cercavano di capire ciò in cui credevano: credere e domandare possono convivere?" },
+        { text: "Dico: «Non lo so e non me lo chiedo: ci sono cose più importanti».", feedback: "Lasciare aperta la domanda è una scelta. Il dubbio, per altri, non è mancanza di fede ma una strada per capirla meglio." }
       ]
     },
     {
@@ -250,9 +250,9 @@
       question: "Che cosa mi rende me stesso nel tempo?",
       why: { q: "Perché non siamo solo i nostri ruoli?", a: "Perché i ruoli cambiano: la scuola, gli amici, le abitudini. Ma resta qualcosa: la memoria di quello che abbiamo vissuto, i valori che scegliamo, il modo in cui pensiamo. Locke diceva che l’identità è la continuità della coscienza; Hume, che siamo un flusso di esperienze." },
       options: [
-        { text: "Dico: «Sono le mie scelte e le persone che amo a rendermi me stesso».", feedback: "L’identità non è una fotografia: è la storia che costruiamo scegliendo." },
-        { text: "Dico: «Sono solo il mio nome e il mio aspetto», e mi fermo lì.", feedback: "Nome e aspetto sono una parte, ma non tutta. Dentro di te c’è molto più di ciò che si vede allo specchio." },
-        { text: "Dico: «Non so chi sono, quindi sono nessuno», e mi arrendo.", feedback: "Non sapere ancora è una tappa normale: l’identità si costruisce con il tempo, con le domande e con le esperienze." }
+        { text: "Dico: «Sono le mie scelte e le persone che amo a rendermi me stesso».", feedback: "L’identità come storia che si costruisce è una risposta antica. Locke la legava alla memoria; Hume diceva che siamo un flusso di esperienze." },
+        { text: "Dico: «Sono i miei ruoli: studente, figlio, amico».", feedback: "I ruoli ci dicono dove stiamo nel mondo. Se cambiano tutti insieme, la domanda «chi sono io?» torna a farsi sentire." },
+        { text: "Dico: «Sono come mi vedono gli altri».", feedback: "Lo sguardo degli altri costruisce una parte di noi. Che cosa resta se gli altri cambiano idea?" }
       ]
     },
     {
@@ -261,9 +261,9 @@
       question: "Che cosa rende bella una persona?",
       why: { q: "Perché le immagini perfette dei social sono un inganno?", a: "Perché mostrano solo un istante scelto e ritoccato. Dietro ogni foto «perfetta» c’è una vita normale, con insicurezze e giornate difficili. La vera bellezza non è una maschera: è l’armonia tra ciò che siamo e ciò che mostriamo." },
       options: [
-        { text: "Dico: «Le foto perfette sono solo un momento scelto: io valgo per quello che sono».", feedback: "Smontare l’inganno della perfezione lascia spazio a chi siamo davvero." },
-        { text: "Passo ore a confrontarmi e a modificare le mie foto.", feedback: "Confrontarsi con immagini ritoccate è una gara persa in partenza. La tua unicità non ha bisogno di filtri." },
-        { text: "Dico: «Voglio piacere agli altri, quindi mi preoccupo molto del mio aspetto».", feedback: "Preoccuparsi dell’aspetto è normale, ma non è tutto. Il valore di una persona non si misura in «mi piace»." }
+        { text: "Dico: «Le foto perfette sono solo un momento scelto: io valgo per quello che sono».", feedback: "Smontare l’inganno della perfezione aiuta a non misurarsi con immagini ritoccate. Resta il bisogno di piacere, che non si spegne con una frase." },
+        { text: "Ritocco le mie foto con i filtri: così mi piaccio di più.", feedback: "Il filtro può essere un gioco o una maschera. La domanda è se serve per mostrare un lato di te o per nascondere una parte che non ami." },
+        { text: "Dico: «Mi importa piacere: l’aspetto è il primo modo in cui gli altri mi conoscono».", feedback: "Curarsi dell’aspetto è normale e dice qualcosa di sé. Quanto conta il giudizio di chi guarda più di come ti senti tu?" }
       ]
     },
     {
@@ -272,9 +272,9 @@
       question: "Si può fare un male per evitare un male più grande?",
       why: { q: "Perché il dilemma del carrello divide i filosofi?", a: "Perché mette in tensione due principi: «non fare mai del male a un innocente» e «salva il maggior numero di persone». Gli utilitaristi scelgono la leva, Kant direbbe che non si può usare una persona come mezzo. Non c’è una risposta facile: il valore del dilemma è obbligarci a pensare." },
       options: [
-        { text: "Dico: «Tiro la leva: salvare cinque vite vale più di una».", feedback: "Salvare il maggior numero di persone: è la posizione utilitarista." },
-        { text: "Dico: «Non tiro la leva: non posso usare una persona come mezzo».", feedback: "Non usare una persona come mezzo: è la posizione kantiana." },
-        { text: "Dico: «Non faccio niente, così non mi sporco le mani».", feedback: "Non scegliere è ancora una scelta, con le sue conseguenze. Anche la comodità, a volte, ha un costo etico." }
+        { text: "Dico: «Tiro la leva: salvare cinque vite vale più di una».", feedback: "È la posizione utilitarista: il bene vale più per il numero di persone salvate. Chiede di accettare che una vita innocente sia stata usata come mezzo." },
+        { text: "Dico: «Non tiro la leva: non posso usare una persona come mezzo».", feedback: "È la posizione kantiana: non si usa una persona, anche per salvarne altre. Si può obiettare che non scegliere lascia morire cinque persone." },
+        { text: "Dico: «Non tiro la leva: non sono stato io a legare quelle persone ai binari».", feedback: "C’è chi sostiene che senza un’azione non ci sia colpa. Altri rispondono che anche non agire ha conseguenze: non scegliere è ancora una scelta." }
       ]
     },
     {
@@ -283,8 +283,8 @@
       question: "Che cosa si fa quando la lealtà e la verità vanno in conflitto?",
       why: { q: "Perché alcuni dilemmi non hanno una risposta facile?", a: "Perché qui entrano in gioco valori diversi: la lealtà verso un amico, la responsabilità verso chi potrebbe essere danneggiato, la verità e le conseguenze delle nostre azioni. Kant direbbe che non si mente mai; l’utilitarismo guarderebbe alle conseguenze. Il dilemma non serve a indovinare la risposta giusta: serve a imparare a pesare i valori e a cercare soluzioni che non tradiscano nessuno." },
       options: [
-        { text: "Mantengo la promessa, ma cerco di convincere l’amico a dire la verità lui stesso.", feedback: "Una via che rispetta la lealtà e insieme la responsabilità: non è sempre possibile, ma tentare è già filosofia." },
-        { text: "Racconto tutto, perché la verità viene prima di ogni promessa.", feedback: "Mettere la verità e la responsabilità verso gli altri al primo posto: è una scelta tra valori in conflitto." },
+        { text: "Mantengo la promessa, ma cerco di convincere l’amico a dire la verità lui stesso.", feedback: "Una via che rispetta lealtà e responsabilità, quando funziona. L’altra persona, però, potrebbe non essere d’accordo." },
+        { text: "Racconto tutto, perché la verità viene prima di ogni promessa.", feedback: "Mettere la verità e la responsabilità verso gli altri al primo posto è una scelta tra valori in conflitto. Kant direbbe che non si mente mai; l’utilitarismo guarderebbe alle conseguenze." },
         { text: "Cerco un’altra soluzione: parlo con un adulto di fiducia senza tradire nessuno.", feedback: "Una terza via: non rompere il legame e non voltare le spalle a chi è in difficoltà. Anche questo è un modo di ragionare." }
       ]
     },
@@ -294,9 +294,9 @@
       question: "Che cosa impariamo a scuola, oltre alle materie?",
       why: { q: "Perché studiare non è solo accumulare nozioni?", a: "Perché studiare allena il pensiero: a leggere, a discutere, a riconoscere un errore, a capire il mondo. Socrate diceva che una vita senza ricerca non vale la pena di essere vissuta. Le nozioni cambiano, ma la capacità di pensare resta per sempre." },
       options: [
-        { text: "Dico: «Studio anche per imparare a pensare e a capire il mondo, non solo per i voti».", feedback: "La scuola non è un magazzino di nozioni: è una palestra di pensiero." },
-        { text: "Dico: «Se una cosa non serve per il lavoro, non ha senso studiarla».", feedback: "Il lavoro cambia, e il mondo cambia con lui. Una mente allenata a capire vale più di una qualifica sola." },
-        { text: "Dico: «Si studia solo per obbedire agli adulti».", feedback: "Obbedire senza capire rende la scuola noiosa. Chiediti piuttosto: che cosa vorrei sapere davvero?" }
+        { text: "Dico: «Studio anche per imparare a pensare e a capire il mondo, non solo per i voti».", feedback: "La scuola allena il pensiero: leggere, discutere, riconoscere un errore. Le nozioni cambiano, la capacità di pensare resta; ma anche i voti aprono porte." },
+        { text: "Dico: «Studio per avere un buon lavoro: il resto è tempo perso».", feedback: "Vedere la scuola come un passaggio verso il lavoro è realistico. Il lavoro cambia, e il mondo con lui: quanto dura una qualifica presa senza capire?" },
+        { text: "Dico: «Studio perché devo: senza scuola non si va da nessuna parte».", feedback: "Riconoscere un obbligo è onesto. Socrate diceva che una vita senza ricerca non vale la pena di essere vissuta: che cosa resta dello studio quando l’obbligo finisce?" }
       ]
     },
     {
@@ -305,9 +305,9 @@
       question: "Che cosa si fa quando si è in conflitto con chi ci vuole bene?",
       why: { q: "Perché il conflitto può essere utile?", a: "Perché dove ci sono persone diverse, ci sono anche opinioni diverse. Il conflitto non è il male: il male è non saperlo affrontare. Ascoltare le ragioni dell’altro e spiegare le proprie con calma si chiama «dialogo», ed è la base della vita comune." },
       options: [
-        { text: "Dopo essermi calmato, vado a parlarne con calma.", feedback: "Trasformare un litigio in dialogo richiede impegno e fa crescere la fiducia." },
-        { text: "Sto chiuso in camera e non parlo per tutta la sera, ma non risolvo nulla.", feedback: "Il silenzio punisce l’altro, ma non risolve. Le buone ragioni crescono quando si ha il coraggio di dire e di ascoltare." },
-        { text: "Dico: «Non mi capite mai!» e vado via, sbattendo la porta.", feedback: "La frase accusa, non spiega. Prova a dire che cosa vuoi e che cosa temi: è più difficile, ma funziona." }
+        { text: "Dopo essermi calmato, vado a parlarne con calma.", feedback: "Trasformare un litigio in dialogo richiede tempo. Non sempre l’altra parte è pronta ad ascoltare." },
+        { text: "Sto in camera mia: adesso parlargli mi farebbe solo urlare di nuovo.", feedback: "Prendere tempo protegge dal peggio. Il silenzio, però, può diventare un’arma: l’altro non sa che cosa pensi." },
+        { text: "Dico: «Non mi capite mai!» e sbatto la porta.", feedback: "La frase accusa, non spiega: lascia l’altro a difendersi e non dice che cosa vuoi. Provare a dire che cosa vuoi e che cosa temi è più difficile, e può cambiare il litigio." }
       ]
     },
     {
@@ -316,9 +316,9 @@
       question: "Come si affronta l’incertezza del futuro?",
       why: { q: "Perché non possiamo sapere tutto in anticipo?", a: "Perché il futuro non è scritto: si costruisce con le scelte di oggi. Non esiste una scelta perfetta che garantisca tutto; esiste la scelta che, ragionando, ci somiglia di più. Kierkegaard diceva: «La vita si comprende guardando indietro, ma si deve vivere guardando avanti»." },
       options: [
-        { text: "Raccolgo le informazioni, ascolto i consigli e poi scelgo quello che mi somiglia di più.", feedback: "Né subire le scelte degli altri né decidere a caso: informarsi, riflettere, scegliere." },
-        { text: "Faccio scegliere ai miei genitori: così se va male non è colpa mia.", feedback: "La responsabilità spaventa, ma evitarla non protegge: la tua vita resta tua. Partecipare alla scelta è un modo per non subirla." },
-        { text: "Scelgo come i miei amici, così stiamo insieme.", feedback: "Stare con gli amici è bello, ma la scuola superiore dura anni: sceglierla per gli altri potrebbe non essere giusto per te." }
+        { text: "Raccolgo le informazioni, ascolto i consigli e poi scelgo quello che mi somiglia di più.", feedback: "Informarsi e scegliere è una strada solida. Non esiste una scelta perfetta: esiste quella che, ragionando, ci somiglia di più." },
+        { text: "Lascio scegliere ai miei genitori: conoscono il mondo meglio di me.", feedback: "Fidarsi di chi ha più esperienza è ragionevole. La domanda è se quella scelta la sentirai tua tra cinque anni." },
+        { text: "Scelgo la stessa scuola dei miei amici: stare insieme è importante.", feedback: "Stare con gli amici è bello, ma la scuola superiore dura anni: chiedersi se sia giusta per te è un’altra domanda." }
       ]
     },
     {
@@ -327,9 +327,9 @@
       question: "Le cose ci fanno felici?",
       why: { q: "Perché la pubblicità promette felicità?", a: "Perché spesso non propone soltanto un oggetto: associa l’acquisto a un’immagine di felicità, successo o appartenenza. Zygmunt Bauman ha analizzato una società in cui il consumo contribuisce a costruire identità e desideri. Questo non significa che comprare sia sempre sbagliato: la domanda è se stiamo scegliendo noi o seguendo un desiderio costruito da altri." },
       options: [
-        { text: "Dico: «Se compro solo per la marca, sto comprando un’immagine».", feedback: "Distinguere ciò che vuoi da ciò che vogliono farti desiderare è una forma di libertà." },
-        { text: "Faccio di tutto per comprarle: senza quelle scarpe non valgo niente, dico.", feedback: "Nessun oggetto dà valore a una persona. Se devi dimostrare chi sei con una marca, la marca decide per te." },
-        { text: "Le compro a rate, tanto la pubblicità dice che sarò felice, e mi indebito.", feedback: "Le rate arrivano ogni mese; la felicità promessa, di solito, no. Prova a chiederti che cosa desideri davvero." }
+        { text: "Le compro: mi piacciono davvero e ho messo da parte per questo.", feedback: "Un desiderio scelto e un risparmio sono una ragione valida. Chiedersi se ti piace la scarpa o l’idea di averla fa parte della scelta." },
+        { text: "Non le compro: se le voglio solo perché ce l’hanno tutti, sto comprando un’immagine.", feedback: "Distinguere ciò che vuoi da ciò che vogliono farti desiderare è una forma di libertà. A volte un oggetto desiderato è anche un modo di stare con gli altri." },
+        { text: "Le compro a rate: la pubblicità dice che sarò felice e non voglio aspettare.", feedback: "Le rate diluiscono il costo e chiedono mesi di pagamenti. Bauman parla di una società in cui il consumo costruisce l’identità: la domanda è chi decide che cosa ti serve." }
       ]
     }
   ];
