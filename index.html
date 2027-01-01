@@ -88,6 +88,7 @@
         <div class="home-actions" id="aboutProgress">
           <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="restart" hidden>Ricomincia da capo</button>
           <button type="button" class="btn btn-ghost" id="reflectionsBtn">Le mie riflessioni</button>
+          <button type="button" class="btn btn-ghost" id="themesBtn">Esplora per tema</button>
           <button type="button" class="btn btn-ghost" id="exportProgressBtn" data-i18n="progressExport">Salva i progressi in un file</button>
           <button type="button" class="btn btn-ghost" id="importProgressBtn" data-i18n="progressImport">Carica i progressi da un file</button>
         </div>
@@ -184,6 +185,16 @@
   <footer class="footer">
     <p data-i18n="footer">Per maggiori dettagli, clicca sulla «i» in alto.</p>
   </footer>
+
+  <!-- FINESTRA TEMI -->
+  <div class="modal" id="themesModal" hidden>
+    <div class="modal-backdrop" data-close="themesModal"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="themesTitle">
+      <button type="button" class="modal-close" data-close="themesModal" aria-label="Chiudi">✕</button>
+      <h2 id="themesTitle">Esplora per tema</h2>
+      <div id="themesBody"></div>
+    </div>
+  </div>
 
   <!-- FINESTRA RIFLESSIONI -->
   <div class="modal" id="reflectionsModal" hidden>
