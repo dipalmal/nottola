@@ -41,6 +41,10 @@
     </div>
 
     <div class="topbar-actions">
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Lingua">
+        <button type="button" data-lang="it" class="active">IT</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
       <button type="button" class="icon-btn" id="installBtn" hidden data-i18n-title="installTitle" title="Installa il gioco">
         <span aria-hidden="true">⬇︎</span>
         <span class="install-label" data-i18n="install">Installa</span>
@@ -94,7 +98,7 @@
         </div>
         <p class="home-progress" id="progressMsg" role="status" aria-live="polite" hidden></p>
         <input type="file" id="importProgressInput" accept=".json,application/json" hidden>
-        <p class="hint" data-i18n="homeHint">Quattro sentieri: 5–7 anni, 8–10 anni, scuola media e famiglia · Funziona anche senza internet · Si installa come app</p>
+        <p class="hint" data-i18n="homeHint">Tre sentieri: 5–7 anni, 8–10 anni, scuola media · Funziona anche senza internet · Si installa come app</p>
       </div>
     </section>
 
@@ -200,6 +204,7 @@
   <div class="modal" id="reflectionsModal" hidden>
     <div class="modal-backdrop" data-close="reflectionsModal"></div>
     <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="reflectionsTitle">
+      <button type="button" class="modal-close" data-close="reflectionsModal" aria-label="Chiudi">✕</button>
       <h2 id="reflectionsTitle">Le mie riflessioni</h2>
       <div id="reflectionsBody"></div>
     </div>
@@ -212,7 +217,7 @@
       <button type="button" class="modal-close" data-close="aboutModal" aria-label="Chiudi">✕</button>
       <h2 id="aboutTitle" data-i18n="aboutTitle">Per genitori e insegnanti</h2>
       <div id="aboutBody"></div>
-      <p class="about-version" data-i18n="version">Versione 1.7.49</p>
+      <p class="about-version" data-i18n="version">Versione 1.7.48</p>
     </div>
   </div>
 
@@ -224,6 +229,11 @@
   <script src="js/content.it.8-10.js"></script>
   <script src="js/content.it.media.js"></script>
   <script src="js/content.it.famiglia.js"></script>
+  <script src="js/content.en.js"></script>
+  <script src="js/content.en.5-7.js"></script>
+  <script src="js/content.en.8-10.js"></script>
+  <script src="js/content.en.media.js"></script>
+  <script src="js/content.en.famiglia.js"></script>
   <script src="js/app.js"></script>
   <script src="js/progress-file.js"></script>
   <!-- Statistiche di visita: GoatCounter (conteggi aggregati, senza cookie) -->
