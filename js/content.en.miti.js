@@ -28,7 +28,7 @@
       { id: "icaro", icon: "🪶", theme: "Limits and desire", band: "8-10", source: "Greek myth, Icarus and Daedalus",
         title: "Icarus and Daedalus",
         story: "Daedalus was a great inventor, locked with his son Icarus in a very tall labyrinth. To escape he built two pairs of wings made of feathers and wax. Before the flight he warned his son: «Don't fly too low, near the sea, nor too high, near the sun». Icarus set off light, but the thrill of flight pushed him ever higher. The sun's heat melted the wax: the wings broke and Icarus fell into the sea, in the stretch that from then on is called the Icarian Sea.",
-        idea: "The desire to go beyone one's limits can take you far, but it has a price.",
+        idea: "The desire to go beyond one's limits can take you far, but it has a price.",
         why: { q: "Why does the myth of Icarus make us think of both limits and the desire to overcome them?", a: "Because Icarus wants to fly ever higher and Daedalus warns him: near the sun the wax melts. The myth does not only say «stop»: it speaks of the desire to overcome one's limits, which can take you far and cost dearly. Some see in Daedalus the voice of experience and in Icarus the curiosity of whoever tries. The myth leaves an open question: when does a limit protect and when, instead, would we like to overcome it?" },
         question: "When does a limit help you grow and when, instead, would you like to overcome it? Why?" },
       { id: "prometeo", icon: "🔥", theme: "Justice", band: "8-10", source: "Plato, Protagoras",
