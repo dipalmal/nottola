@@ -9,7 +9,7 @@
       why: { q: "Perché una promessa è come un ponte?", a: "Perché un ponte unisce due rive che, senza di lui, restano separate. La fiducia funziona così: io ti confido una cosa importante e tu mi dici «mi fido di te». Se il ponte cade, si resta lontani. Per questo la lealtà è una delle prime forme di giustizia." },
       options: [
         { text: "Non rispondo e cambio discorso: una promessa è un tesoro.", feedback: "Proteggere il segreto di Giulia vuol dire custodire la fiducia: io mi fido di te, tu ti fidi di me." },
-        { text: "Racconto tutto: magari non è un segreto così importante, e poi mi scuso.", feedback: "La curiosità spinge a sapere. Ma chiediti: se fossi tu al posto di Giulia, come ti sentiresti? A volte pensare al posto dell’altro aiuta a scegliere." },
+        { text: "Rispondo: «So qualcosa, ma non posso parlare: chiedi a lei».", feedback: "Mandare l’altra compagna da Giulia protegge il segreto e non alimenta le voci: la fiducia resta intera." },
         { text: "Rispondo: «Non posso parlare di Giulia. Se vuoi, ti racconto una cosa mia».", feedback: "Così proteggi il segreto e non lasci l’altra compagna a mani vuote. Si chiama lealtà." }
       ]
     },
@@ -19,9 +19,9 @@
       question: "Dire la verità è sempre la scelta migliore?",
       why: { q: "Perché la verità sta in piedi da sola?", a: "Perché dire la verità permette agli altri di capire che cosa è successo e di fidarsi di noi. Ma essere sinceri non significa dire qualsiasi cosa in qualsiasi modo: contano anche il rispetto, la sicurezza e le conseguenze. Vale la pena chiedersi come rimediare al danno." },
       options: [
-        { text: "Dico: «Sono stato io, mi dispiace».", feedback: "Dire la verità è difficile: chi mente deve ricordare le proprie bugie, chi è sincero ha una sola storia da raccontare." },
-        { text: "Dico che è stato il gatto.", feedback: "Le bugie pesano: quando si scoprono, fanno perdere la fiducia. Come ti sentiresti dopo?" },
-        { text: "Non rispondo e vado in camera mia.", feedback: "Il silenzio è comodo, ma il problema resta lì. A volte una frase difficile detta con calma risolve più di cento scuse." }
+        { text: "Dico: «Sono stato io, mi dispiace» e chiedo come posso rimediare.", feedback: "Dire la verità è difficile: chi mente deve ricordare le proprie bugie, chi è sincero ha una sola storia da raccontare." },
+        { text: "Dico che il vaso è caduto mentre giocavo, senza dire altro.", feedback: "Dici una parte di verità. Chiediti se basta: la mamma potrebbe volere sapere di più, e la nonna tenere a quel vaso." },
+        { text: "Lo dico alla nonna per prima: il vaso era il suo.", feedback: "Parlare con chi il vaso lo amava è un gesto di rispetto. Anche la mamma, però, merita di sapere che cosa è successo." }
       ]
     },
     {
@@ -31,7 +31,7 @@
       why: { q: "Perché la giustizia è dare a ciascuno la sua parte?", a: "Perché decidere insieme significa considerare tutti, non soltanto chi arriva prima o parla più forte. Dividere in parti uguali è una possibilità; ma se qualcuno ha più fame o ci sono altre circostanze, può essere giusto discuterne. Platone collegava la giustizia all’armonia tra le parti: non è una formula per tagliare le torte, ma un invito a pensare al bene comune." },
       options: [
         { text: "Propongo di dividerla in tre pezzi uguali.", feedback: "Dividere in parti uguali è un’idea antica. Si chiama giustizia: dare a ognuno la sua parte." },
-        { text: "La prendo io: tanto sono arrivato prima.", feedback: "«Arrivo prima, tocca a me» è una regola… ma è giusta per tutti? Chi resta senza, cosa pensa di te?" },
+        { text: "Propongo che la prenda chi ha più fame, perché per lui conta di più.", feedback: "La giustizia può guardare ai bisogni, non solo alle parti uguali: chi ha più fame ha una ragione in più. Ma gli altri restano senza: è giusto?" },
         { text: "Propongo: la divide uno di noi, ma sceglie per ultimo.", feedback: "Se chi taglia sceglie per ultimo, farà i pezzi più uguali possibile. È un trucco di giustizia che si usa davvero." }
       ]
     },
@@ -39,11 +39,11 @@
       id: "regole", icon: "📜", theme: "Regole", title: "La regola che non capisco",
       situation: "A scuola c’è una regola: «Non si corre in corridoio». Oggi però hai tanta voglia di correre e il corridoio è vuoto.",
       question: "Perché seguire una regola anche quando nessuno guarda?",
-      why: { q: "Perché una regola vale anche quando nessuno ci guarda?", a: "Perché una regola può proteggerci anche quando nessuno controlla. Però è ragionevole domandarsi se sia utile e giusta: obbedire senza capire non è la stessa cosa che riconoscerne il senso. Una regola condivisa dovrebbe poter essere spiegata e, se necessario, discussa." },
+      why: { q: "Perché una regola vale anche quando nessuno ci guarda?", a: "Perché una regola può proteggerci anche quando nessuno controlla. Leibniz pensava che il mondo sia ordinato da una ragione profonda: per lui le regole giuste non sono arbitrarie, ma riflettono un ordine razionale che vale per tutti. Però è ragionevole domandarsi se una regola sia utile e giusta: obbedire senza capire non è la stessa cosa che riconoscerne il senso. Una regola condivisa dovrebbe poter essere spiegata e, se necessario, discussa." },
       options: [
-        { text: "Non corro: la regola serve anche a me.", feedback: "Leibniz pensava che il mondo sia ordinato da una ragione profonda: le regole giuste non sono arbitrarie, ma riflettono un ordine razionale che vale per tutti. Seguirle non è obbedire a caso: è riconoscere quel senso." },
-        { text: "Corro piano piano, tanto non faccio male a nessuno.", feedback: "Cerchi un compromesso. Ma attenzione: se ognuno decide da solo quando rompere la regola, la regola non esiste più." },
-        { text: "Non corro solo perché c’è la maestra, ma appena esce corro.", feedback: "Così la regola diventa una paura, non una scelta. Seguire una regola perché se ne capisce il senso è diverso dal seguirla per paura." }
+        { text: "Non corro: la regola serve anche a me.", feedback: "Seguire la regola anche quando il corridoio è vuoto vuol dire riconoscerne il senso: non è obbedire per paura, è scegliere." },
+        { text: "Corro lo stesso: il corridoio è vuoto e nessuno si fa male.", feedback: "A volte la regola sembra più grande del pericolo reale. Chiediti però che cosa succede se ognuno decide da solo quando vale e quando no." },
+        { text: "Chiedo alla maestra perché esiste questa regola: forse c’è un motivo che non conosco.", feedback: "Chiedere il senso di una regola non è ribellarsi: è il primo modo per capirla e, se serve, migliorarla." }
       ]
     },
     {
@@ -54,7 +54,7 @@
       options: [
         { text: "Non rido e dico: «Smettetela, non è divertente».", feedback: "Fermare una presa in giro è difficile: rischi di restare solo. Ma la persona presa in giro non è più sola." },
         { text: "Rido un pochino, solo per non restare fuori dal gruppo.", feedback: "Vuoi essere accettato, ed è normale. Ma chiediti: è più importante ridere con loro o stare bene con te stesso?" },
-        { text: "Non dico niente e mi allontano.", feedback: "Allontanarsi evita di ridere, ma il compagno resta solo. A volte basta una frase gentile per cambiare la giornata di qualcuno." }
+        { text: "Non rido, mi allontano e dopo vado a parlare con il compagno.", feedback: "Allontanarsi evita di ridere e avvicinarsi dopo è un gesto concreto: il compagno scopre di non essere solo." }
       ]
     },
     {
@@ -63,9 +63,9 @@
       question: "Che cosa vuol dire conoscere qualcuno?",
       why: { q: "Perché conoscere qualcuno fa sparire la parola «diverso»?", a: "Perché la paura dell’altro nasce spesso da ciò che non conosciamo. Quando chiedi, assaggi e ascolti, l’estraneo diventa una persona. Socrate diceva «so di non sapere»: chi sa di non sapere ha voglia di imparare." },
       options: [
-        { text: "Mi avvicino e le chiedo di farmi assaggiare il suo cibo.", feedback: "Conoscere è come viaggiare senza spostarsi. Socrate diceva: «So di non sapere»: chi sa di non sapere ha voglia di imparare." },
-        { text: "Sto con i miei amici di sempre e aspetto che si faccia avanti lei, anche se è sola.", feedback: "Aspettare è una scelta. Il primo passo però è il più difficile: e spesso chi arriva nuovo ha più paura di te." },
-        { text: "La guardo da lontano: è troppo diversa da me, e non so che dire.", feedback: "«Diversa» è una parola che esiste solo se non conosci. Appena la conosci, la diversità diventa una scoperta." }
+        { text: "Mi avvicino e le chiedo di farmi assaggiare il suo cibo.", feedback: "Conoscere è come viaggiare senza spostarsi: ogni domanda apre un pezzo di mondo." },
+        { text: "La saluto e le sorrido, ma aspetto che si faccia avanti lei quando si sente pronta.", feedback: "Aspettare è una scelta rispettosa: il primo passo però è il più difficile, e spesso chi arriva nuovo ha più paura di te." },
+        { text: "Le chiedo come si dice «ciao» nella sua lingua e provo a dirlo.", feedback: "Fare il primo passo con una parola è semplice e coraggioso: le mostri che ti interessa conoscerla." }
       ]
     },
     {
@@ -75,7 +75,7 @@
       why: { q: "Perché il mondo è di tutti e di nessuno?", a: "Perché nessuno ha costruito gli alberi, il mare o il cielo: li abbiamo ricevuti in dono. I filosofi chiamano la Terra «casa comune», perché ci viviamo tutti, anche quelli che verranno dopo di noi. Averne cura è una forma di giustizia." },
       options: [
         { text: "Raccolgo la cartaccia e avviso un adulto del ramo malato.", feedback: "Il pianeta non ha padroni: è di tutti e anche un po’ tuo. Prendersene cura è una forma di giustizia verso chi verrà dopo di noi." },
-        { text: "Lascio stare: la cartaccia non è mia.", feedback: "Hai ragione, non l’hai messa tu. Ma se nessuno la raccoglie, il parco resta sporco: a volte «non è mia» lascia il problema a chi passa dopo." },
+        { text: "Raccolgo la cartaccia al volo e raggiungo gli amici.", feedback: "Un gesto piccolo fatto in fretta è già un gesto. Il ramo malato, però, può cadere: dirlo a un adulto protegge te e gli altri." },
         { text: "Raccolgo la cartaccia, ma non dico niente del ramo.", feedback: "Raccogliere la cartaccia aiuta. Il ramo malato può cadere: parlare con un adulto protegge te e gli altri." }
       ]
     },
@@ -86,7 +86,7 @@
       why: { q: "Perché mantenere una promessa è un patto?", a: "Perché una promessa è una parola che diventa un legame. Io ti do la mia parola e tu mi dai la tua fiducia: è un patto. Chi mantiene la parola costruisce fiducia e può essere creduto." },
       options: [
         { text: "Vado da Marco e gli chiedo di venire insieme alla festa dopo.", feedback: "Mantieni la parola e cerchi una soluzione per tutti. Una promessa è un ponte tra te e l’altro: se lo togli, si resta separati." },
-        { text: "Vado alla festa: Marco capirà, e glielo spiego dopo.", feedback: "Forse capirà, ma forse si sentirà poco importante. Chiedersi «e se fosse lui a farlo a me?» aiuta a capire che cosa conta." },
+        { text: "Vado alla festa e glielo spiego dopo, chiedendogli scusa.", feedback: "Forse capirà, ma forse si sentirà poco importante. Chiedersi «e se fosse lui a farlo a me?» aiuta a capire che cosa conta." },
         { text: "Vado alla festa solo se prima avviso Marco e gli propongo un altro giorno.", feedback: "A volte non si può fare tutto. Dire la verità in anticipo è molto diverso dallo sparire." }
       ]
     },
@@ -96,16 +96,16 @@
       question: "Chi è più sapiente: chi sa o chi vuole imparare?",
       why: { q: "Perché «non lo so» può essere una risposta saggia?", a: "Perché riconoscere di non sapere apre la porta a imparare. Socrate stupiva tutti dicendo «so di non sapere»: per lui il vero sapere comincia da una domanda. Chi finge di sapere, invece, chiude quella porta." },
       options: [
-        { text: "Alzo la mano e dico: «Non lo so, ma mi piacerebbe scoprirlo».", feedback: "Socrate diceva di essere sapiente solo perché sapeva di non sapere. La curiosità è il motore della conoscenza." },
-        { text: "Rispondo quello che mi ha detto il compagno, per non stare zitto.", feedback: "Restare zitti a volte è imbarazzante, è vero. Però ripetere una cosa senza capirla non ti fa crescere. Il coraggio di dire «non lo so» si impara." },
-        { text: "Non rispondo e spero che la maestra scelga un altro.", feedback: "Sperare che la domanda passi funziona… per un minuto. Le domande non fatte, però, restano dentro di noi." }
+        { text: "Alzo la mano e dico: «Non lo so, ma mi piacerebbe scoprirlo».", feedback: "Dire «non lo so» non è una sconfitta: è il punto da cui parte ogni scoperta." },
+        { text: "Chiedo aiuto al compagno: «Come hai fatto a trovare la tua risposta?»", feedback: "Chiedere come si arriva a una risposta è già imparare: il metodo conta più della soluzione." },
+        { text: "Non rispondo: mi serve tempo per pensarci.", feedback: "Prendersi tempo è una scelta legittima: puoi dire «ci penso e te lo dico dopo»." }
       ]
     },
     {
       id: "portafoglio", icon: "💛", theme: "Felicità", title: "Il portafoglio trovato",
       situation: "Sul marciapiede trovi un portafoglio con dei soldi e un documento. Nessuno ti ha visto. Pensi a una cosa che vorresti comprare da tanto tempo.",
       question: "Le cose hanno un valore, ma anche una storia. Quale conta di più?",
-      why: { q: "Perché essere giusti ci fa stare bene?", a: "Perché dentro di noi sentiamo quando facciamo del bene. Epicuro cercava la felicità nelle cose semplici e serene, e i filosofi chiamano «coscienza» quella voce che ci dice che cosa è giusto. Ascoltarla ci fa stare bene con noi stessi." },
+      why: { q: "Perché essere giusti ci fa stare bene?", a: "Perché dentro di noi sentiamo quando facciamo del bene. Epicuro cercava la felicità nella serenità e nell’assenza di timori: tenere per sé ciò che manca a un altro porta con sé un’ombra. I filosofi chiamano «coscienza» quella voce che ci dice che cosa è giusto: ascoltarla ci fa stare bene con noi stessi." },
       options: [
         { text: "Lo porto a un adulto o dai carabinieri.", feedback: "Pensare alla persona a cui manca quel portafoglio è empatia: sentire quello che sente l’altro. È il cuore dell’etica." },
         { text: "Mi tengo i soldi: chi trova, tiene, dicono tutti.", feedback: "È un detto antico: «chi trova, tiene». Chiediti però chi, forse, sta piangendo per quel portafoglio: il detto non lo dice." },
@@ -119,8 +119,8 @@
       why: { q: "Perché copiare è come mangiare la cena di un altro?", a: "Perché il compito serve a te, a far crescere la tua testa. Copiare è come mangiare la cena di un altro: ti senti sazio... ma tu non sei cresciuto. La conoscenza vera passa dalle domande e dagli errori." },
       options: [
         { text: "Non copio: dico alla maestra che non l’ho fatto e lo faccio oggi.", feedback: "Dire la verità e fare il compito da solo: così scopri che cosa sai fare davvero." },
-        { text: "Copio tutto, ma poi lo ripeto a voce mia.", feedback: "Cerchi un compromesso. Ma copiare non insegna: chiedi piuttosto al compagno di spiegarti il compito." },
-        { text: "Copio: la maestra non se ne accorgerà mai.", feedback: "Forse non se ne accorge, ma la verifica arriva! E lì si vede chi ha capito davvero." }
+        { text: "Copio, ma poi chiedo al compagno di spiegarmi il compito.", feedback: "Cerchi di non restare indietro. Chiedere una spiegazione è già un passo: capire da soli è un altro." },
+        { text: "Copio tutto: oggi non avevo tempo, lo ripasso nel fine settimana.", feedback: "Rimandare lo studio al fine settimana può funzionare. Chiediti però che cosa resta in testa quando il compito è già stato consegnato." }
       ]
     },
     {
@@ -130,7 +130,7 @@
       why: { q: "Perché escludere qualcuno è una piccola ingiustizia?", a: "Perché escludere fa sentire una persona «di troppo». Il gioco è di tutti, non di chi arriva primo. Una comunità è giusta quando lascia una porta aperta a tutti, anche a chi è meno bravo." },
       options: [
         { text: "Dico: «Giochiamo tutti: facciamo due squadre miste».", feedback: "Così nessuno resta fuori e il gioco diventa di tutti." },
-        { text: "Sono d’accordo con quello che lo esclude.", feedback: "Vuoi vincere. Che cosa prova, però, il compagno che resta fuori?" },
+        { text: "Propongo: «Lo facciamo giocare come portiere, così nessuno resta fuori».", feedback: "Cerchi un posto per tutti senza rinunciare al gioco: a volte l’inclusione chiede una soluzione in più." },
         { text: "Non dico niente e lascio decidere agli altri.", feedback: "Restare in silenzio lascia decidere chi parla più forte. La tua voce può cambiare le cose." }
       ]
     },
@@ -153,7 +153,7 @@
       options: [
         { text: "Sposto lo sguardo e non leggo.", feedback: "Rispettare lo spazio degli altri è un segno di fiducia e di rispetto." },
         { text: "Do un’occhiata, tanto lui non lo saprà mai.", feedback: "Forse non lo saprà, ma la fiducia funziona lo stesso: se fosse lui a leggere le tue cose, come ti sentiresti?" },
-        { text: "Prendo il telefono e gli chiedo: «Posso leggere?»", feedback: "Chiedere prima è diverso che sbirciare. Ma una chat privata tra due persone resta un posto loro: è di chi scrive." }
+        { text: "Gli dico: «La tua chat è rimasta aperta» e non guardo.", feedback: "Avvisare è un gesto di fiducia: lo aiuti a proteggere le sue cose." }
       ]
     },
     {
@@ -163,7 +163,7 @@
       why: { q: "Perché la morte fa parte della vita?", a: "Perché tutto ciò che vive ha un inizio e una fine: le piante, gli animali, le persone. I filosofi dicono che sapere di morire ci insegna ad avere cura del tempo e di chi amiamo. La tristezza è il segno di quanto abbiamo voluto bene." },
       options: [
         { text: "Chiedo alla mamma di aiutarmi a salutarlo e lo ricordo con un disegno.", feedback: "Salutare chi abbiamo amato aiuta il cuore a guarire. Ricordarlo con un disegno è un modo per farlo." },
-        { text: "Dico: «Non mi importa niente» e vado a giocare.", feedback: "A volte facciamo finta di niente perché fa male. Ma la tristezza è normale: significa che gli volevi bene." },
+        { text: "Chiedo alla mamma se possiamo seppellirlo in giardino.", feedback: "Dare un saluto al pesce rosso aiuta a dire addio: un rito semplice può fare bene." },
         { text: "Dico: «Non voglio parlarne, mi fa paura».", feedback: "La paura è normale, e parlarne con un adulto ti aiuta. Le domande sulla morte si fanno piano piano, insieme." }
       ]
     },
@@ -174,8 +174,8 @@
       why: { q: "Perché il tempo è come un fiume?", a: "Perché scorre e non torna indietro. Seneca diceva di non sciuparlo, perché è la cosa più preziosa che abbiamo. Un po’ di schermo va bene; il tempo all’aria aperta e con gli amici lascia ricordi." },
       options: [
         { text: "Esco a giocare: lo schermo lo uso dopo.", feedback: "Il pallone e gli amici sono lì fuori, e lo schermo ti aspetta a casa." },
-        { text: "Resto davanti allo schermo per tutto il pomeriggio.", feedback: "Un po’ di gioco va bene, ma tutto il pomeriggio... Fuori il sole ti aspetta e gli amici si stancheranno di chiamarti." },
-        { text: "Esco, ma brontolo perché preferivo lo schermo.", feedback: "Prova a giocare davvero: spesso ci si diverte più di quanto si pensasse." }
+        { text: "Resto a giocare: oggi gli amici possono giocare anche senza di me.", feedback: "Un pomeriggio di gioco non è un male. Quello che conta è chiederti che cosa perdi e che cosa scegli." },
+        { text: "Propongo agli amici di giocare un po’ a casa mia dopo il pallone.", feedback: "Unire le due cose è una soluzione: stai con gli amici e trovi tempo anche per la partita." }
       ]
     },
     {
@@ -186,7 +186,7 @@
       options: [
         { text: "Non la pubblico e la cancello: lui ha detto no.", feedback: "La sua immagine appartiene a lui: rispettare il suo «no» è un segno di dignità." },
         { text: "La pubblico lo stesso: è solo una foto buffa.", feedback: "«Solo una foto» può ferire. Lui ha detto no: pubblicarla comunque vuol dire non ascoltarlo." },
-        { text: "La pubblico, ma poi la cancello se si arrabbia.", feedback: "Ormai l’hanno vista tutti. Chiedere prima è un’altra cosa: la fiducia si costruisce un po’ alla volta." }
+        { text: "La tengo per me: non la pubblico, e gliela mostro per riderne insieme.", feedback: "Tenerla privata rispetta il suo no. Mostrargliela è un modo per stare insieme senza esporlo." }
       ]
     },
     {
@@ -196,7 +196,7 @@
       why: { q: "Perché l’aspetto non è tutto di una persona?", a: "Perché una persona è molto più del suo viso: è le sue idee, i suoi gesti, il modo in cui tratta gli altri. La bellezza più grande è quella che si vede dal di dentro." },
       options: [
         { text: "Dico: «Prendere in giro non è divertente. Io sono fatto anche di altro».", feedback: "Vali più del tuo aspetto: ricordarlo aiuta a non dare a una presa in giro il potere di definirti." },
-        { text: "Mi vergogno e voglio cambiare subito come sono.", feedback: "L’insicurezza arriva a tutti, ma non devi cambiare per colpa di una presa in giro. Il problema è chi deride, non tu." },
+        { text: "Rispondo: «Il mio aspetto non si tocca» e mi allontano.", feedback: "Mettere un confine è legittimo. Allontanarsi protegge, anche se la ferita resta: parlarne con qualcuno ti aiuta." },
         { text: "Gli rispondo con un’altra presa in giro.", feedback: "La presa in giro chiama altra presa in giro. Fermare la catena: «Basta, non è divertente»." }
       ]
     },
@@ -230,7 +230,7 @@
       options: [
         { text: "Gli dico: «Ti voglio bene. Parliamone con un adulto insieme».", feedback: "Prendere sul serio la sua sofferenza e cercare aiuto insieme: è un modo di volergli bene." },
         { text: "Prometto di non dire niente, e non faccio altro, anche se mi pesa.", feedback: "Mantenere la promessa sembra giusto, ma l’amico resta solo con il suo dolore. A volte chiedere aiuto è più importante della promessa." },
-        { text: "Lo racconto a tutti per trovare aiuto.", feedback: "Si può parlarne con lui e con un adulto fidato, senza spargere la voce." }
+        { text: "Lo dico a un adulto di cui mi fido, chiedendogli di non dire a nessuno che me l’ha raccontato.", feedback: "Cercare aiuto è giusto: spiegando la situazione a un adulto fidato proteggi anche lui." }
       ]
     },
     {
@@ -240,8 +240,8 @@
       why: { q: "Perché sbagliare non è la fine del mondo?", a: "Perché l’errore non dice quanto vali: dice dove puoi crescere. I filosofi sono quelli che sbagliano domanda dopo domanda, e proprio così scoprono qualcosa di nuovo." },
       options: [
         { text: "Chiedo alla maestra di spiegarmi dove ho sbagliato e riprovo.", feedback: "Sbagliare è il primo passo per imparare: chiedere di capire l’errore aiuta a crescere." },
-        { text: "Straccio il compito e dico: «Non sono capace».", feedback: "Un voto basso non dice chi sei. Chi impara a chiedere «dove ho sbagliato?» cresce ogni giorno." },
-        { text: "Dico che la maestra ha sbagliato a correggere.", feedback: "A volte capita anche ai grandi di sbagliare! Ma prima di dire che è colpa della maestra, chiedile di spiegarti." }
+        { text: "Chiedo al compagno che ha preso dieci come si è preparato.", feedback: "Chiedere a chi è andato bene è un modo per imparare: ognuno trova la sua strada." },
+        { text: "Metto il compito nello zaino: ci penserò un altro giorno.", feedback: "Rimandare è umano: serve tempo per digerire un brutto voto. Quando torni a guardarlo, chiediti dove hai sbagliato." }
       ]
     },
     {
@@ -262,8 +262,8 @@
       why: { q: "Perché la libertà ha bisogno di regole?", a: "Perché essere liberi non vuol dire fare tutto quello che si vuole: vuol dire scegliere sapendo che si vive con gli altri. Si chiama «responsabilità»: la libertà cresce insieme alla capacità di dire di sì e di no con le buone ragioni." },
       options: [
         { text: "Ne parlo con calma: «Posso restare? Mi impegno a finire il progetto».", feedback: "Parlare con calma e proporre un accordo è un modo di essere liberi restando responsabili." },
-        { text: "Dico: «Faccio come voglio io!» e sbatto la porta, tanto non mi ascolta nessuno.", feedback: "Dire «faccio come voglio» fa sentire liberi... per un minuto. Poi si resta soli. La libertà vera si spiega con calma." },
-        { text: "Non dico niente e vado in montagna con il muso, e non mi diverto.", feedback: "Vai con loro, ma dentro sei arrabbiato. Provare a dire che cosa vorresti è un passo avanti." }
+        { text: "Spiego che il progetto è importante per me e chiedo un’altra domenica per la montagna.", feedback: "Dire che cosa vorresti è più forte che sbattere la porta. A volte gli adulti accettano di trattare." },
+        { text: "Vado in montagna: il progetto può aspettare, e stare con i miei genitori mi piace.", feedback: "Può essere una scelta serena. Chiediti solo se il progetto ti resta in testa tutto il giorno." }
       ]
     },
     {
@@ -273,7 +273,7 @@
       why: { q: "Perché il cane in auto al sole è in pericolo?", a: "Perché in poco tempo l’auto diventa un forno e il cane non può scendere. Aspettare il padrone può essere fatale: un adulto deve chiamare subito il 112." },
       options: [
         { text: "Cerco subito un adulto: il cane in auto al sole rischia di morire.", feedback: "Un adulto chiama subito il 112: il cane in auto al sole può morire in pochi minuti." },
-        { text: "Picchio sul vetro per farlo smettere di abbaiare, ma non serve a niente.", feedback: "Il cane abbaia perché sta male. Picchiare sul vetro non lo aiuta: serve un adulto che apra l’auto." },
+        { text: "Chiedo in giro di chi è l’auto e cerco il padrone.", feedback: "Cercare il padrone è utile, ma il tempo conta: un adulto che chiama il 112 può salvare il cane prima." },
         { text: "Non è un mio problema: vado via, e non ci penso più.", feedback: "Forse non è il tuo cane, ma è una vita che soffre. Un adulto avvisato può salvarlo." }
       ]
     },
@@ -285,7 +285,7 @@
       options: [
         { text: "Metto ogni cosa nel bidone giusto.", feedback: "Piccolo gesto, grande effetto: il pianeta è la casa di tutti e tu te ne prendi cura." },
         { text: "Metto tutto nel primo cestino che trovo.", feedback: "Fai presto, ma i rifiuti mescolati non si possono riciclare. Un secondo in più fa bene al pianeta." },
-        { text: "Lascio la carta per terra: tanto la puliscono.", feedback: "Qualcuno la pulirà... per te e per tutti gli altri. Non lasciare il proprio peso sulle spalle degli altri." }
+        { text: "Metto tutto nel cestino sotto casa mia, dove non c’è la differenziata.", feedback: "Il gesto è onesto, ma l’occasione è persa: qui i bidoni giusti sono a portata di mano." }
       ]
     },
     {
@@ -296,7 +296,7 @@
       options: [
         { text: "Dico: «Anche un gesto gentile è bello, forse il più bello di tutti».", feedback: "La bellezza non è solo quello che si vede: è anche quello che si sente nel cuore." },
         { text: "Dico: «È bello solo quello che piace a me».", feedback: "Ognuno ha i suoi gusti. Ma il bello ci sorprende: a volte è proprio quello che non conosciamo." },
-        { text: "Dico: «La bellezza non esiste, è una cosa da grandi».", feedback: "La bellezza si può incontrare: guarda un cielo stellato o un bambino che ride." }
+        { text: "Dico: «La bellezza è una cosa che non si può spiegare».", feedback: "Anche il mistero fa parte del bello. Ma provare a dire perché una cosa ci piace è già un buon allenamento." }
       ]
     },
     {
@@ -306,7 +306,7 @@
       why: { q: "Perché ognuno deve poter partecipare?", a: "Perché tutti hanno il diritto di giocare e di imparare. Si chiama «inclusione»: non fare le cose per gli altri, ma trovare il modo perché tutti possano farle. La diversità non è un problema: arricchisce." },
       options: [
         { text: "Gli chiedo: «Come possiamo giocare insieme? Tu che cosa preferisci?»", feedback: "Chiedere a lui come si sente e che cosa gli piace è il primo passo per stare bene insieme." },
-        { text: "Penso: «Lui non può, quindi lo lasciamo stare».", feedback: "Magari alcune cose sono difficili, ma insieme si trova sempre un modo. Escluderlo vuol dire perdere un amico." },
+        { text: "Propongo ai compagni di organizzare i giochi in modo che lui possa fare l’arbitro o il capitano.", feedback: "Trovare un ruolo per tutti è inclusione: chiedere prima a lui che cosa preferisce rende la proposta ancora più giusta." },
         { text: "Gli faccio tutto io, senza chiedergli niente.", feedback: "Vuoi aiutarlo. Ma chiediglielo prima: a volte vuole fare da solo, e chiedere è già rispetto." }
       ]
     },
@@ -318,7 +318,7 @@
       options: [
         { text: "Lo divido con lui e mangiamo insieme.", feedback: "Condividere il pane vuol dire far passare la fame ma anche la solitudine." },
         { text: "Mangio il mio panino: ognuno pensi al suo.", feedback: "Hai fame anche tu. Ma un compagno senza merenda può sentire anche di essere solo: un pezzo di panino cambia la giornata." },
-        { text: "Gli dico: «La prossima volta portala anche tu».", feedback: "È vero che conviene ricordarsela. Ma oggi lui non ha niente: una parola gentile aiuta più di un rimprovero." }
+        { text: "Ne parlo con un adulto: forse a scuola c’è una merenda in più per chi la dimentica.", feedback: "Cercare una soluzione insieme a un adulto è un buon passo: intanto un pezzo di panino non costa niente." }
       ]
     },
     {
@@ -329,7 +329,7 @@
       options: [
         { text: "Dico: «Ancora non lo so, ma mi piace scoprire le cose».", feedback: "Non sapere ancora è una porta aperta: la curiosità ti porterà lontano." },
         { text: "Dico che non mi interessa niente del futuro.", feedback: "Il futuro sembra lontano, ma si costruisce un giorno alla volta. Anche una piccola cosa che ti piace può essere un inizio." },
-        { text: "Scelgo quello che dice il mio amico, tanto sono uguale a lui.", feedback: "Sei libero di sognare quello che vuoi tu, non quello degli altri. Prova a chiederti: che cosa mi piace davvero?" }
+        { text: "Dico: «Il lavoro non conta: basta essere felici».", feedback: "La felicità conta, sì. Chiediti però che cosa ti rende felice: spesso si nasconde dentro quello che ti piace fare." }
       ]
     }
   ];
