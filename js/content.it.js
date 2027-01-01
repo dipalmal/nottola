@@ -15,7 +15,7 @@ window.GUFO_I18N.it = {
     eyebrow: "Filosofia ed etica per crescere",
     heroTitle: "Ciao, sono il Gufo Perché!",
     heroText: "Ti accompagno lungo un sentiero di domande. Scegli quello giusto per la tua età: non ci sono risposte da imparare a memoria, qui si gioca a trovare buone ragioni!",
-    statStars: "stelle",
+    statBands: "sentieri completati",
     statDone: "tappe fatte",
     start: "Inizia il sentiero",
     continue: "Continua il sentiero",
@@ -31,7 +31,10 @@ window.GUFO_I18N.it = {
     next: "Avanti",
     finish: "Vedi il finale",
     finaleEyebrow: "Sentiero completato",
-    finaleTitle: "Che filosofo sei diventato!",
+    finaleTitle: "Hai fatto tutte le domande!",
+    finaleText: "Hai affrontato tutte le domande del sentiero: questo è il traguardo. Non ci sono risposte da ricordare a memoria. Puoi riprendere le domande quando vuoi, da solo o con altri.",
+    stepsLabel: "tappe",
+    whyOpen: "E tu, che cosa ne pensi?",
     replay: "Rigioca",
     toMap: "Torna alla mappa",
     footer: "Per maggiori dettagli, clicca sulla «i» in alto.",
@@ -42,7 +45,7 @@ window.GUFO_I18N.it = {
     reflectionPrompt: "E tu, cosa ne pensi adesso? Prova a scrivere il tuo pensiero.",
     reflectionPlaceholder: "Il mio pensiero…",
     reflectionSaved: "Pensiero salvato.",
-    confirmReset: "Vuoi davvero azzerare tutti i progressi? Le stelle di tutti i sentieri verranno azzerate.",
+    confirmReset: "Vuoi davvero azzerare tutti i progressi? Le tappe di tutti i sentieri verranno azzerate.",
     resetDone: "Progressi azzerati. Si ricomincia!",
     installed: "Il Gufo Perché è installato! Lo trovi tra le app.",
     installHint: "Per installarlo, usa il menu del browser: «Installa app» o «Aggiungi alla schermata Home».",
@@ -56,7 +59,7 @@ window.GUFO_I18N.it = {
     progressError: "Il file non è valido: i progressi non sono stati toccati.",
     sheetFeedbackLabel: "Il gufo commenta",
     sheetReflectionTitle: "La mia riflessione",
-    version: "Versione 1.7.39"
+    version: "Versione 1.7.40"
   },
   about: {
     p1: "Il Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. C’è anche la sezione «I miti della filosofia»: dodici miti antichi con un racconto, un’idea, il perché del gufo e una domanda aperta. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
@@ -102,33 +105,35 @@ window.GUFO_I18N.it = {
     licenseLink: "Leggi la licenza completa",
     credit: ""
   },
-  ranks: [
-    { min: 0, name: "Gufo curioso", text: "Hai iniziato il sentiero dei perché. Ogni domanda è un passo avanti: continua a esplorare!", quote: "«La filosofia comincia con la meraviglia.» — Platone" },
-    { min: 0.4, name: "Gufo pensatore", text: "Stai percorrendo il sentiero: ogni domanda affrontata è un passo avanti. Continua con calma.", quote: "«So di non sapere.» — Socrate" },
-    { min: 0.7, name: "Gufo saggio", text: "Hai affrontato molte domande e hai scritto le tue riflessioni. Brava, bravo!", quote: "«Penso, dunque sono.» — Cartesio" },
-    { min: 0.9, name: "Grande filosofo", text: "Hai affrontato il sentiero e hai scritto le tue riflessioni personali. Ora costruiscine altri!", quote: "«La nottola di Minerva spicca il volo sul far della sera.» — Hegel" }
-  ],
   bands: {
     "5-7": {
       reflection: "E se il bambino fossi tu? Che cosa proveresti?",
+      whyOpen: "E tu che cosa ne pensi? C’è una risposta diversa dalla mia?",
+      quote: "«La filosofia comincia con la meraviglia.» — Platone",
       label: "5–7 anni",
       name: "Primi perché",
       desc: "Domande semplici e vicine alla vita di ogni giorno: condividere, dire la verità, chiedere scusa, aspettare il proprio turno, avere coraggio."
     },
     "8-10": {
       reflection: "Hai pensato anche all’altro punto di vista? Quale?",
+      whyOpen: "Sei d’accordo? Prova a dire una ragione diversa.",
+      quote: "«So di non sapere.» — Socrate",
       label: "8–10 anni",
       name: "Piccoli filosofi",
       desc: "Dilemmi su amicizia, giustizia, regole, coraggio, natura e felicità, con le idee dei grandi filosofi raccontate con parole semplici."
     },
     "media": {
       reflection: "Quale valore hai messo al primo posto, e perché?",
+      whyOpen: "Che cosa pensi di questa risposta? Sapresti sostenerne un’altra?",
+      quote: "«Penso, dunque sono.» — Cartesio",
       label: "Scuola media",
       name: "Giovani pensatori",
       desc: "Le domande del nostro tempo: libertà, giustizia, ambiente, social media, identità, amore, guerra e pace, felicità."
     },
     "famiglia": {
       reflection: "Che cosa hai imparato di te e degli altri?",
+      whyOpen: "Che cosa ne pensate insieme? C’è un’altra risposta possibile?",
+      quote: "«La nottola di Minerva spicca il volo sul far della sera.» — Hegel",
       label: "Famiglia",
       name: "Insieme",
       desc: "Dieci domande da giocare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, fiducia."

@@ -17,7 +17,7 @@ Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il to
 - **Scuola media — «Giovani pensatori»**: identità, social media, fake news, intelligenza artificiale, cyberbullismo, libertà, disobbedienza civile, punizione, guerra e pace, ambiente, diritti animali, felicità, potere, fede, dilemma del carrello, futuro.
 - **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura. Anche qui le tre possibilità sono posizioni sostenibili e i commenti sono neutri.
 
-A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono la parte «Verso la Philosophy for Children» e tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano due stelle per ogni domanda, una per la risposta e una per la riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
+A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono la parte «Verso la Philosophy for Children» e tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: ogni tappa fatta vale una stella di partecipazione e la riflessione personale è facoltativa, senza stelle. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
 
 Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambiente…). Durante il gioco, sopra la mappa del sentiero, le etichette si possono toccare per giocare solo le domande di un tema; «Tutti i temi» riporta al sentiero completo.
 
@@ -28,12 +28,13 @@ I contenuti sono scritti per far riflettere e per esercitare il pensiero, non pe
 - **Nessuna risposta è «giusta» o «sbagliata».** Ogni possibilità riceve un commento neutro (`feedback`): spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non ci sono lodi, rimproveri né verdetti.
 - **Tutte e tre le possibilità sono sostenibili.** Soprattutto nella scuola media e nel sentiero Famiglia nessuna opzione è scritta per essere scartata subito: le tre voci sono posizioni difendibili, di lunghezza simile. Anche «Il perché del gufo» resta aperto e non chiude la domanda.
 - **I miti seguono la stessa regola.** L’idea e «Il perché del gufo» presentano il punto di vista del mito senza verdetto, e la domanda per pensare resta aperta.
-- **Nessun punteggio sulle scelte.** Le opzioni non hanno stelle e non hanno il campo `stars`: scegliere non dà punti e non toglie punti. La stella compare solo quando la tappa è stata fatta.
-- **Dopo il commento arriva «Il perché del gufo»**: la domanda del perché e l’idea di un filosofo, raccontata con parole adatte all’età.
+- **Nessun punteggio sulle scelte.** Le opzioni non hanno stelle e non hanno il campo `stars`: scegliere non dà punti e non toglie punti. La stella compare solo quando la tappa è stata fatta e dice soltanto che hai partecipato.
+- **Dopo il commento arriva «Il perché del gufo»**: la domanda del perché e l’idea di un filosofo, raccontata con parole adatte all’età. Ogni filosofo citato serve al ragionamento: non è un nome messo lì per fare scena.
+- **Il gufo rilancia con una domanda aperta.** Dopo «Il perché del gufo» compare una domanda della fascia («E tu che cosa ne pensi? C’è una risposta diversa dalla mia?», «Sei d’accordo? Prova a dire una ragione diversa.», «Che cosa pensi di questa risposta? Sapresti sostenerne un’altra?», «Che cosa ne pensate insieme? C’è un’altra risposta possibile?»): la spiegazione apre, non chiude.
 - **Poi il gufo chiede una riflessione personale.** La domanda cambia con la fascia d’età: «E se il bambino fossi tu? Che cosa proveresti?» (5–7 anni), «Hai pensato anche all’altro punto di vista? Quale?» (8–10 anni), «Quale valore hai messo al primo posto, e perché?» (scuola media), «Che cosa hai imparato di te e degli altri?» (Famiglia). Il testo scritto resta nel dispositivo.
-- **Due stelle per ogni domanda**: una per aver risposto (★) e una per aver scritto la riflessione (★★). Rango e finale del sentiero si basano sulle stelle raccolte. La riflessione si può scrivere anche a mano sulla scheda stampabile.
+- **Una stella per ogni tappa fatta**: la stella (★) segna solo che la tappa è stata fatta, cioè la partecipazione. Non ci sono stelle per la riflessione e non ci sono ranghi: il finale del sentiero è un messaggio di partecipazione, senza voti né misure della profondità del pensiero. La riflessione si può scrivere anche a mano sulla scheda stampabile.
 
-Le domande di riflessione stanno in `js/content.it.js`, in `bands.<fascia>.reflection`.
+Le domande di riflessione stanno in `js/content.it.js`, in `bands.<fascia>.reflection`; la domanda aperta che il gufo rilancia dopo il perché sta in `bands.<fascia>.whyOpen`, e la citazione finale in `bands.<fascia>.quote`.
 
 ## Verso la Philosophy for Children
 
@@ -60,7 +61,7 @@ La P4C è il metodo messo a punto da Lipman e Sharp: la classe diventa una «com
 | **La filosofia come domanda.** «Non ci sono risposte da imparare a memoria»; al centro ci sono il «perché?» e le buone ragioni. Ogni scelta riceve una spiegazione. | **La ricerca aperta.** Si sceglie tra tre opzioni: la struttura resta da quiz. La domanda è già data, e in varie tappe la spiegazione favorisce una risposta. |
 | **Le dimensioni del pensare.** Il gioco tocca il pensiero critico (ragioni, punti di vista) e quello «curante» (empatia, rispetto, cura); i miti aggiungono un po’ di immaginazione. | **La comunità di ricerca.** Si gioca da soli su un dispositivo: nessun dialogo tra pari, nessuno costruisce sulle idee dell’altro, nessuna regola del dialogo costruita insieme. «Ascolto» ed «empatia» sono temi, non esperienze vissute. |
 | **La progressione per età** (5–7, 8–10, media) e l’uso di storie (i miti), come nei materiali P4C. | **Il ruolo del facilitatore.** L’adulto non ha una guida per condurre la discussione (solo pochi consigli). Nessun romanzo con personaggi che dialogano, nessun esercizio di logica (esempi e controesempi). |
-| **Il bambino al centro.** La riflessione personale finale («E tu, cosa ne pensi adesso?») e la consegna di non dover cambiare idea. Il sentiero «Insieme» e i consigli a genitori e insegnanti suggeriscono l’adulto come compagno di ricerca. | **Il pensiero che nasce dal gruppo.** «Il perché del gufo» porta l’idea di un filosofo dall’alto; in P4C i concetti nascono dalla discussione. Stelle, ranghi e «Grande filosofo» sono gamification estranea alla P4C. La riflessione resta privata e non c’è autovalutazione del percorso. |
+| **Il bambino al centro.** La riflessione personale finale («E tu, cosa ne pensi adesso?») e la consegna di non dover cambiare idea. Il sentiero «Insieme» e i consigli a genitori e insegnanti suggeriscono l’adulto come compagno di ricerca. | **Il pensiero che nasce dal gruppo.** «Il perché del gufo» porta l’idea di un filosofo dall’alto; in P4C i concetti nascono dalla discussione. La stella di partecipazione e il finale sono un piccolo premio estraneo alla P4C. La riflessione resta privata e non c’è autovalutazione del percorso. |
 
 **In una frase.** Il Gufo Perché riprende dalla P4C lo spirito — partire dai casi concreti, allenare il perché e le ragioni, far pensare il bambino per sé — ma non la sua pratica centrale, la comunità di ricerca. Per la scuola conviene presentarlo come «stimolo ispirato alla P4C», da usare in classe con l’insegnante che apre il dialogo, non come «metodo P4C».
 
@@ -130,8 +131,10 @@ Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
 
 Regole per i testi:
 
-- Ogni `feedback` resta neutro: spiega o apre una domanda. Non mettere lodi, rimproveri, verdetti né «giusto»/«sbagliato», e non bocciare una scelta.
-- Non aggiungere a un’opzione il campo `stars`: le stelle sono solo due per domanda (risposta e riflessione) e le assegna il gioco.
+- Ogni `feedback` resta neutro: spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non mettere lodi, rimproveri, verdetti né «giusto»/«sbagliato», e non bocciare una scelta.
+- In ogni dilemma almeno due possibilità devono essere davvero difendibili: niente opzioni scritte per essere scartate subito.
+- Ogni filosofo citato in `why.a` o in un `feedback` deve contribuire al ragionamento con la sua idea: se il nome si può togliere senza cambiare nulla, va tolto.
+- Non aggiungere a un’opzione il campo `stars`: la stella segna solo che la tappa è stata fatta e la assegna il gioco. Non ci sono stelle per la riflessione né ranghi.
 - Ogni fascia ha 30 domande (10 per Famiglia). Se ne aggiungi o togli, aggiorna il numero nei testi e nella scheda.
 - La domanda di riflessione della fascia sta in `bands.<fascia>.reflection` in `js/content.it.js`.
 

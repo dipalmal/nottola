@@ -305,7 +305,7 @@
     return list;
   }
 
-  /* Etichette dei temi della fascia, nell'ordine in cui compaiono. */
+  /* Etichette dei temi della fascia, nell’ordine in cui compaiono. */
   function themesOfBand(key) {
     var seen = [];
     cards(key, null).forEach(function (c) {
@@ -324,28 +324,6 @@
     return -1;
   }
 
-  function totalStars(key, theme) {
-    var b = key || state.band;
-    var sum = 0;
-    var chosen = state.choices[b] || {};
-    /* Una stella per ogni domanda affrontata. */
-    cards(b, themeFor(b, theme)).forEach(function (c) {
-      var idx = chosen[c.id];
-      if (idx !== undefined && c.options[idx]) sum += 1;
-    });
-    /* Una seconda stella per ogni riflessione personale scritta. */
-    var refls = state.reflections[b] || {};
-    cards(b, themeFor(b, theme)).forEach(function (c) {
-      if (refls[c.id] && String(refls[c.id]).trim().length > 0) sum += 1;
-    });
-    return sum;
-  }
-
-  function maxStars(key, theme) {
-    /* Due stelle per domanda: una per la risposta, una per la riflessione. */
-    return cards(key, theme).length * 2;
-  }
-
   function doneCount(key, theme) {
     var b = key || state.band;
     var chosen = state.choices[b] || {};
@@ -358,21 +336,6 @@
     var n = 0;
     BANDS.forEach(function (b) { n += doneCount(b, null); });
     return n;
-  }
-
-  function allStars() {
-    var n = 0;
-    BANDS.forEach(function (b) { n += totalStars(b, null); });
-    return n;
-  }
-
-  function rankFor(ratio) {
-    var ranks = content.ranks;
-    var chosen = ranks[0];
-    for (var i = 0; i < ranks.length; i++) {
-      if (ratio >= ranks[i].min) chosen = ranks[i];
-    }
-    return chosen;
   }
 
   /* ---------- schermate ---------- */
@@ -388,7 +351,12 @@
     var done = allDone();
     $("homeStats").hidden = done === 0;
     $("resetBtn").hidden = done === 0;
-    $("statStars").textContent = allStars();
+    var finishedBands = 0;
+    BANDS.forEach(function (b) {
+      var list = cards(b, null);
+      if (list.length > 0 && doneCount(b, null) === list.length) finishedBands++;
+    });
+    $("statBands").textContent = finishedBands;
     $("statDone").textContent = done + " / " + BANDS.reduce(function (n, b) { return n + cards(b, null).length; }, 0);
 
     var chooser = $("bandChooser");
@@ -402,7 +370,7 @@
       btn.type = "button";
       btn.className = "band-card band-" + idx;
       btn.setAttribute("data-band", b);
-      var metaText = d + " / " + list.length + (d > 0 ? " · ★ " + totalStars(b, null) : "");
+      var metaText = d + " / " + list.length;
       var go = finished ? t("toMap") : (d > 0 ? t("continue") : t("start"));
       btn.innerHTML =
         '<span class="band-badge"></span>' +
@@ -609,6 +577,8 @@
     if (c.why && whyBox) {
       $("feedbackWhyQ").innerHTML = linkify(c.why.q);
       $("feedbackWhyA").innerHTML = linkify(c.why.a);
+      var whyOpen = $("feedbackWhyOpen");
+      if (whyOpen) whyOpen.textContent = bandMeta(state.band).whyOpen || t("whyOpen");
       whyBox.hidden = false;
     } else if (whyBox) {
       whyBox.hidden = true;
@@ -625,16 +595,10 @@
       input.placeholder = t("reflectionPlaceholder");
       var saved = (state.reflections[state.band] || {})[c.id] || "";
       input.value = saved;
-      var updateStars = function () {
-        var hasRefl = (input.value || "").trim().length > 0;
-        $("feedbackStars").textContent = hasRefl ? "★★" : "★";
-      };
-      updateStars();
       input.oninput = function () {
         if (!state.reflections[state.band]) state.reflections[state.band] = {};
         state.reflections[state.band][c.id] = input.value;
         save();
-        updateStars();
       };
     }
     if (animate) {
@@ -680,22 +644,11 @@
 
   function renderFinale() {
     if (!state.band) return;
-    var got = totalStars();
-    var max = maxStars();
-    var ratio = max > 0 ? got / max : 0;
-    var rank = rankFor(ratio);
     var meta = bandMeta(state.band);
     var themePart = state.theme ? " · " + t("themeLabel") + ": " + state.theme : "";
-    $("finaleRank").textContent = rank.name + " · " + (meta.label || "") + themePart + " · " + got + " / " + max + " ★";
-    $("finaleText").textContent = rank.text;
-    $("finaleQuote").innerHTML = linkify(rank.quote);
-
-    var round = Math.round(ratio * 5);
-    var starsHtml = "";
-    for (var s = 0; s < 5; s++) {
-      starsHtml += '<span class="' + (s < round ? "on" : "off") + '">' + (s < round ? "★" : "☆") + "</span>";
-    }
-    $("finaleStars").innerHTML = starsHtml;
+    $("finaleRank").textContent = (meta.label || "") + themePart + " · " + cards().length + " " + t("stepsLabel");
+    $("finaleText").textContent = t("finaleText");
+    $("finaleQuote").innerHTML = linkify(meta.quote || "");
   }
 
   /* ---------- modale e toast ---------- */
