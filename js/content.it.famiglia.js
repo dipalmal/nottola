@@ -17,7 +17,7 @@
       id: "orari", icon: "🏠", theme: "Regole", title: "Le regole di casa",
       situation: "In casa c’è una regola: il telefono si lascia fuori dalla camera la sera. Tu pensi che sia troppo severa.",
       question: "A che cosa servono le regole di casa?",
-      why: { q: "Perché le regole aiutano a stare insieme?", a: "Perché una casa è come una piccola comunità: senza regole comuni ognuno farebbe come vuole e nascerebbero litigi. Le regole non sono catene: sono un accordo. Anche Aristotele diceva che l’uomo è un animale che vive insieme agli altri." },
+      why: { q: "A che cosa servono le regole di casa?", a: "Una casa è come una piccola comunità: senza regole comuni ognuno farebbe come vuole e nascerebbero litigi. Le regole possono essere un accordo, non catene. Anche Aristotele diceva che l’uomo è un animale che vive insieme agli altri. C’è però chi pensa che a casa servano meno regole. Che cosa ne pensate insieme?" },
       options: [
         { text: "Chiedo di parlarne con calma: «Perché questa regola?».", feedback: "Chiedere il perché non è disobbedire: è provare a capire e a migliorare l’accordo. Che cosa risponderesti se fossi tu a doverla spiegare?" },
         { text: "La rispetto, ma continuo a pensare che sia troppo severa.", feedback: "Rispettare una regola e non condividerla può convivere. Che cosa potrebbe farti cambiare idea? E che cosa pensa chi l’ha scritta?" },
@@ -28,7 +28,7 @@
       id: "parola", icon: "💬", theme: "Perdono", title: "La parola dura",
       situation: "Litighi con tuo fratello e gli dici una parola molto dura. Lui si chiude in camera.",
       question: "Si può aggiustare una parola che ha fatto male?",
-      why: { q: "Perché chiedere scusa è più forte che avere ragione?", a: "Perché avere ragione serve a vincere, mentre chiedere scusa serve a restare insieme. Le parole non si cancellano, ma si possono accompagnare con un gesto: un «mi dispiace» detto davvero cambia il clima di tutta la casa." },
+      why: { q: "Che cosa cambia quando chiediamo scusa?", a: "C’è chi pensa che avere ragione serva a vincere, mentre chiedere scusa serva a restare insieme. Le parole non si cancellano, ma si possono accompagnare con un gesto: un «mi dispiace» detto davvero può cambiare il clima di tutta la casa. A volte però chiedere scusa è difficile, e a volte una parola da sola non basta. Che cosa ne pensate?" },
       options: [
         { text: "Busso alla porta e dico: «Scusa, quella parola è stata ingiusta».", feedback: "Un «scusa» sincero non ti fa perdere: ti fa ritrovare tuo fratello. La parola resta, ma il gesto cambia il clima di casa." },
         { text: "Gli scrivo un biglietto con «mi dispiace» e aspetto che lo legga.", feedback: "Un biglietto lascia all’altro lo spazio per rispondere quando vuole. È un modo per dire «ci sono» senza forzare la porta." },
@@ -39,7 +39,7 @@
       id: "grazie", icon: "🌻", theme: "Gratitudine", title: "Grazie per cosa?",
       situation: "Ogni giorno qualcuno prepara la cena, lava i piatti, ti aiuta con i compiti. Non lo noti quasi mai.",
       question: "Che cosa cambia a dire «grazie»?",
-      why: { q: "Perché la gratitudine rende più ricchi?", a: "Perché chi dice «grazie» si accorge di ciò che riceve. Non è una formula vuota: è dire all’altro «ho visto quello che fai per me». Il grazie è un dono che si può fare ogni giorno." },
+      why: { q: "Che cosa cambia a dire «grazie»?", a: "Chi dice «grazie» si accorge di ciò che riceve. Non è una formula vuota: è dire all’altro «ho visto quello che fai per me». Il grazie può essere un dono che si fa ogni giorno. C’è però chi pensa che il grazie si debba dire solo quando serve. Che cosa ne pensate?" },
       options: [
         { text: "Dico «grazie» e racconto che cosa ha significato per me.", feedback: "Un grazie che dice che cosa hai notato fa capire all’altro che il suo gesto è arrivato. Che cosa cambia per chi lo riceve?" },
         { text: "Dico «grazie», ma distratto, mentre penso ad altro.", feedback: "Il grazie detto con il cuore ha bisogno degli occhi. Prova a guardare chi ti aiuta: la stessa frase può suonare diversa." },
@@ -50,7 +50,7 @@
       id: "amico", icon: "🌧️", theme: "Ascolto", title: "Il pomeriggio grigio",
       situation: "Un tuo amico è triste e non vuole parlare. Gli altri dicono: «Lascialo stare, gli passa».",
       question: "Come si sta vicini a chi è triste?",
-      why: { q: "Perché a volte basta restare vicini?", a: "Perché la tristezza a volte non chiede soluzioni, chiede compagnia. Restare lì, senza insistere, dice all’altro: «non sei solo». È quello che gli antichi chiamavano amicizia: un bene che si condivide anche nel silenzio." },
+      why: { q: "Come si sta vicini a chi è triste?", a: "La tristezza a volte non chiede soluzioni, chiede compagnia. Restare lì, senza insistere, può dire all’altro: «non sei solo». È quello che gli antichi chiamavano amicizia: un bene che si condivide anche nel silenzio. A volte però bisogna anche saper dire una parola. Che cosa ne pensate?" },
       options: [
         { text: "Mi siedo accanto a lui e dico: «Ci sono».", feedback: "Offri una porta aperta senza forzare: è un modo gentile per stare vicino. Anche il silenzio, accanto, può dire qualcosa." },
         { text: "Gli dico qualcosa di allegro per distrarlo.", feedback: "Cambiare aria può aiutare a respirare. A volte, però, dire «non è niente» spegne quello che sente: chiedergli che cosa gli serve è un’altra strada." },
@@ -61,7 +61,7 @@
       id: "dieci", icon: "⏳", theme: "Tempo", title: "Dieci minuti",
       situation: "Tuo fratello più piccolo ti chiede di giocare. Tu rispondi: «Adesso no, ho da fare». Lui torna tre volte.",
       question: "Quanto vale il tempo che dedichi agli altri?",
-      why: { q: "Perché il tempo è il regalo più grande?", a: "Perché non si può fabbricare né comprare: quando lo dai a qualcuno, gli dai un pezzo della tua vita. Per questo dieci minuti attenti valgono più di un’ora distratti." },
+      why: { q: "Quanto vale il tempo che dedichi agli altri?", a: "Non si può fabbricare né comprare: quando lo dai a qualcuno, gli dai un pezzo della tua vita. Per questo dieci minuti attenti possono valere più di un’ora distratti. C’è chi pensa però che il tempo per gli altri debba essere più lungo. Che cosa ne pensate?" },
       options: [
         { text: "Gli dico: «Tra dieci minuti giochiamo insieme: promesso».", feedback: "Gli dai un tempo preciso e lo mantieni: così si sente importante. Un tempo breve ma vero vale più di un tempo lungo promesso e non dato." },
         { text: "Gli dico di sì, ma intanto continuo a fare altro.", feedback: "Si può essere presenti anche facendo altro? Lui però se ne accorge, e rischia di restare deluso." },
@@ -83,7 +83,7 @@
       id: "muro", icon: "🎨", theme: "Verità", title: "Il disegno sul muro",
       situation: "Hai fatto un disegno con i pennarelli proprio sul muro del corridoio. Nessuno ti ha visto.",
       question: "Perché dire la verità a casa è così importante?",
-      why: { q: "Perché la verità rende liberi?", a: "Perché chi nasconde una cosa deve continuare a nasconderla, e resta in ansia. Chi dice la verità, anche quando è difficile, torna libero: può essere aiutato e può sistemare il danno." },
+      why: { q: "Perché dire la verità a casa è così importante?", a: "Chi nasconde una cosa deve continuare a nasconderla, e resta in ansia. Chi dice la verità, anche quando è difficile, torna libero: può essere aiutato e può sistemare il danno. C’è però chi pensa che a volte una piccola bugia eviti un dolore. Che cosa ne pensate?" },
       options: [
         { text: "Lo dico subito a un adulto e mi offro di ripulire.", feedback: "Dire la verità e offrirsi di riparare aiuta a rimediare. Che cosa cambia se la scoprono dopo?" },
         { text: "Lo racconto più tardi, quando trovo il momento giusto.", feedback: "Rimandare si può, ma la cosa resta lì. Che cosa pesa di più: il disegno o il silenzio?" },
@@ -94,7 +94,7 @@
       id: "opinione", icon: "🦁", theme: "Coraggio", title: "Dire la mia",
       situation: "In famiglia si decide che cosa fare domenica. Tutti vogliono una cosa che a te non piace, e nessuno ti chiede niente.",
       question: "Come si dice la propria opinione senza litigare?",
-      why: { q: "Perché il coraggio non è urlare?", a: "Perché il coraggio vero è dire quello che pensi con calma, senza zittire gli altri. Chi alza la voce vuole vincere; chi parla con rispetto vuole capirsi. E chi tace per paura lascia decidere sempre gli altri." },
+      why: { q: "Come si dice la propria opinione senza litigare?", a: "Il coraggio vero può essere dire quello che pensi con calma, senza zittire gli altri. Chi alza la voce vuole vincere; chi parla con rispetto vuole capirsi. Chi tace per paura lascia decidere sempre gli altri. A volte però urlare è il modo in cui qualcuno esprime una rabbia. Che cosa ne pensate?" },
       options: [
         { text: "Chiedo: «Posso dire la mia?» e spiego che cosa preferirei.", feedback: "Dire la tua idea con rispetto: così gli altri possono ascoltarla davvero." },
         { text: "Aspetto un altro momento per dirla, quando siamo più tranquilli.", feedback: "Scegliere il momento giusto può aiutare a essere ascoltati. Che cosa cambia a dirlo a mente fredda?" },
@@ -105,7 +105,7 @@
       id: "giorno", icon: "🤝", theme: "Cura", title: "Un giorno difficile",
       situation: "Un adulto di casa torna stanco dal lavoro, non ha voglia di parlare e si siede sul divano.",
       question: "Come si prende cura di qualcuno che è stanco?",
-      why: { q: "Perché i piccoli gesti contano?", a: "Perché non serve fare cose grandi per volere bene: basta accorgersi dell’altro. Un bicchiere d’acqua, un abbraccio silenzioso, un gioco messo a posto. Sono gesti piccoli, ma dicono: «ti vedo»." },
+      why: { q: "Come si prende cura di qualcuno che è stanco?", a: "Non serve fare cose grandi per volere bene: basta accorgersi dell’altro. Un bicchiere d’acqua, un abbraccio silenzioso, un gioco messo a posto. Sono gesti piccoli, ma possono dire: «ti vedo». C’è chi pensa che i piccoli gesti non bastino. Che cosa ne pensate?" },
       options: [
         { text: "Gli porto un bicchiere d’acqua e gli dico: «Se vuoi, dopo giochiamo».", feedback: "Ti sei accorto di lui e gli hai offerto compagnia senza mettergli fretta." },
         { text: "Gli chiedo di giocare: ho aspettato tutto il giorno.", feedback: "Capita di volere attenzione, ma in questo momento lui ha bisogno di calma. Un po’ di attesa è un regalo." },
