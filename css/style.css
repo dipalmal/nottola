@@ -652,24 +652,25 @@ main {
   padding: clamp(20px, 4vw, 32px);
   box-shadow: var(--shadow);
 }
-.modal-box h2 { margin: 0 0 12px; font-size: 1.5rem; font-weight: 900; padding-right: 36px; }
+.modal-box h2 { margin: 0 0 12px; font-size: 1.5rem; font-weight: 900; padding-right: 48px; }
 .modal-box p { line-height: 1.55; margin: 0 0 10px; color: #37356b; }
 .modal-close {
   position: absolute;
-  top: 12px;
-  right: 12px;
-  width: 38px;
-  height: 38px;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 0;
   background: var(--cream-2);
   color: var(--ink);
-  font-size: 1rem;
+  font-size: 1.15rem;
   font-weight: 900;
   cursor: pointer;
 }
 .modal-close:hover { background: #f3dfb4; }
 .about-whys-title { margin: 16px 0 8px; font-size: 1.05rem; font-weight: 900; color: var(--ink); }
+.about-guide-sub { margin: 12px 0 6px; font-size: 1rem; font-weight: 900; color: var(--ink); }
 .about-whys { display: grid; gap: 8px; margin-bottom: 14px; }
 .about-why { background: #fff7e4; border: 2px dashed #e6cf94; border-radius: 14px; padding: 10px 12px; }
 .modal-box .about-why p { margin: 0; }
@@ -920,6 +921,27 @@ body.scheda {
   .scheda-option-feedback, .scheda-feedback-label { color: #111 !important; }
   .scheda-card, .scheda-card * { color: #111 !important; }
   .scheda-why, .scheda-why *, .mito-idea, .mito-idea * { background: transparent !important; }
+
+  /* Finestra «Per genitori e insegnanti»: si stampa tutto il testo, senza tagli. */
+  body.modal-open { background: #fff !important; overflow: visible !important; }
+  body.modal-open > *:not(#aboutModal) { display: none !important; }
+  body.modal-open .modal { position: static; padding: 0; display: block; }
+  body.modal-open .modal-backdrop,
+  body.modal-open .modal-close { display: none !important; }
+  body.modal-open .modal-box { position: static; width: auto; max-height: none; overflow: visible; box-shadow: none; border-radius: 0; padding: 0; background: #fff; }
+  body.modal-open .modal-box h2,
+  body.modal-open .about-whys-title,
+  body.modal-open .about-guide-sub { color: #111 !important; }
+  body.modal-open .modal-box p,
+  body.modal-open .about-tips,
+  body.modal-open .about-pfc-steps,
+  body.modal-open .about-sheets,
+  body.modal-open .about-license,
+  body.modal-open .about-credit { color: #111 !important; }
+  body.modal-open .about-why,
+  body.modal-open .about-license { background: transparent !important; border-color: #999 !important; }
+  body.modal-open .about-pfc-steps li,
+  body.modal-open .about-tips li { break-inside: avoid; }
 }
 
 /* ---------- riflessione finale ---------- */

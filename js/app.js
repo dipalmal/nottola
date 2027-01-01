@@ -195,12 +195,12 @@
       });
       html += '</ol>';
       if (g.questions && g.questions.length) {
-        html += '<p class="about-sheets"><strong>' + escapeHtml(g.questionsTitle || "") + '</strong></p><ul class="about-tips">';
+        html += '<h4 class="about-guide-sub">' + escapeHtml(g.questionsTitle || "") + '</h4><ul class="about-tips">';
         g.questions.forEach(function (q) { html += '<li>' + linkify(q) + '</li>'; });
         html += '</ul>';
       }
       if (g.rules && g.rules.length) {
-        html += '<p class="about-sheets"><strong>' + escapeHtml(g.rulesTitle || "") + '</strong></p><ul class="about-tips">';
+        html += '<h4 class="about-guide-sub">' + escapeHtml(g.rulesTitle || "") + '</h4><ul class="about-tips">';
         g.rules.forEach(function (r) { html += '<li>' + linkify(r) + '</li>'; });
         html += '</ul>';
       }
