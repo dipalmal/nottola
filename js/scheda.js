@@ -15,7 +15,7 @@
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&quot;", "'": "&#39;" }[c];
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
 
@@ -70,8 +70,8 @@
   var PHILOSOPHERS_EN = {
     "Socrates": "Socrates",
     "Plato": "Plato",
-    "Aristotle": "Aristotele",
-    "Descartes": "Rene%C3%A9_Descartes",
+    "Aristotle": "Aristotle",
+    "Descartes": "Ren%C3%A9_Descartes",
     "Kant": "Immanuel_Kant",
     "Hegel": "Georg_Wilhelm_Friedrich_Hegel",
     "Leibniz": "Gottfried_Wilhelm_Leibniz",
@@ -113,7 +113,7 @@
   };
 
   var PHILO_NAMES = Object.keys(PHILOSOPHERS).concat(Object.keys(PHILOSOPHERS_EN)).sort(function (a, b) { return b.length - a.length; });
-  var PHILO_RE = new RegExp("(^|[^A-Za-zWÀ-ÿ])(" + PHILO_NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
+  var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + PHILO_NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
 
   /* Testo semplice -> HTML sicuro, con i link ai filosofi. */
   function linkify(text) {
@@ -141,7 +141,7 @@
     BANDS.forEach(function (b) {
       var m = meta(b);
       html += '<a class="scheda-tab' + (b === active ? " active" : "") + '" href="' + schedaUrl(b) + '"' +
-        (b === active ? ' aria-current="page"' : "") + '>' + esc(M.label || b) + '</a>';
+        (b === active ? ' aria-current="page"' : "") + '>' + esc(m.label || b) + '</a>';
     });
     html += '<a class="scheda-tab' + (active === "miti" ? " active" : "") + '" href="' + schedaUrl("miti") + '"' +
       (active === "miti" ? ' aria-current="page"' : "") + '>Miti</a>';
@@ -172,4 +172,126 @@
 
   function linesHtml(n) {
     var h = '<div class="scheda-lines" aria-hidden="true">';
-    for (v
+    for (var i = 0; i < n; i++) h += "<span></span>";
+    return h + "</div>";
+  }
+
+  /* Riquadro per la riflessione personale: la domanda della fascia e righe per scrivere. */
+  function reflectionHtml(prompt) {
+    return '<div class="scheda-reflection">' +
+      '<p class="scheda-reflection-title">' + esc(ui("sheetReflectionTitle", "La mia riflessione")) + '</p>' +
+      (prompt ? '<p class="scheda-reflection-prompt">' + esc(prompt) + '</p>' : '') +
+      linesHtml(3) + '</div>';
+  }
+
+  function cardsHtml(band) {
+    var list = meta(band).cards || [];
+    var html = "";
+    list.forEach(function (c, i) {
+      html += '<section class="scheda-card">' +
+        '<header class="scheda-card-head"><span class="scheda-num" aria-hidden="true">' + (i + 1) + '</span>' +
+        '<div><p class="scheda-theme">' + esc(c.theme) + '</p><h2>' + esc(c.title) + '</h2></div></header>' +
+        '<p class="scheda-situation">' + linkify(c.situation) + '</p>' +
+        '<p class="scheda-question"><span aria-hidden="true">🦉</span> ' + linkify(c.question) + '</p>' +
+        '<ol class="scheda-options">';
+      mixedOptions(c.options).forEach(function (o) {
+        html += '<li><p class="scheda-option-text">' + linkify(o.text) + '</p>' +
+          '<p class="scheda-option-feedback"><span class="scheda-feedback-label">' +
+          esc(ui("sheetFeedbackLabel", "Il gufo commenta")) + ':</span> ' + linkify(o.feedback || "") + '</p></li>';
+      });
+      html += '</ol>';
+      if (c.why && c.why.a) {
+        html += '<div class="scheda-why"><p class="scheda-why-q">' + esc(ui("whyLabel", "Il perché del gufo")) + ': ' +
+          linkify(c.why.q) + '</p><p>' + linkify(c.why.a) + '</p></div>';
+      }
+      html += reflectionHtml(meta(band).reflection || ui("reflectionPrompt", "E tu, cosa ne pensi adesso? Prova a scrivere il tuo pensiero."));
+      html += '</section>';
+    });
+    return html;
+  }
+
+  function renderIndex() {
+    var html = '<nav class="scheda-nav" aria-label="Sentieri">' +
+      '<a class="scheda-tab scheda-back" href="./">← Torna al gioco</a></nav>' +
+      '<h1 class="scheda-title">Schede didattiche stampabili</h1>' +
+      '<p class="scheda-intro">Scegli un sentiero: si apre una scheda pronta da stampare con le domande, le tre possibilità (tutte sostenibili) con il commento neutro del gufo, «Il perché del gufo» e uno spazio per la riflessione personale. ' +
+      'Ogni scheda si può usare a scuola o a casa; per giocare online torna al <a href="./">gioco</a>.</p><ul class="scheda-intro">';
+    BANDS.forEach(function (b) {
+      var m = meta(b);
+      var n = (m.cards || []).length;
+      html += '<li><a class="scheda-tab" href="' + schedaUrl(b) + '">' + esc(m.label || b) + '</a> — ' +
+        esc(m.name || "") + ' (' + n + ' domande)</li>';
+    });
+    var mitiN = ((C.miti && C.miti.cards) || []).length;
+    html += '<li><a class="scheda-tab" href="' + schedaUrl("miti") + '">I miti della filosofia</a> — ' +
+      'racconto, idea, perché del gufo e domanda aperta (' + mitiN + ' miti)</li>';
+    html += '</ul>' + footHtml();
+    root.innerHTML = html;
+    document.title = "Schede didattiche — Il Gufo Perché";
+  }
+
+  function renderBand(band) {
+    var m = meta(band);
+    var list = m.cards || [];
+    var html = navHtml(band) +
+      '<h1 class="scheda-title">' + esc(m.label || band) + (m.name ? ' — ' + esc(m.name) : '') + '</h1>' +
+      '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
+      list.length + ' domande</p>' +
+      '<p class="scheda-legend">Leggete la situazione e la domanda. Ognuno sceglie la possibilità che gli sembra migliore, poi si leggono i commenti del gufo: sono neutri, nessuno è un verdetto e nessuna scelta viene bocciata. ' +
+      'Ogni possibilità è una posizione che si può sostenere: confrontate le ragioni e provate a dire che cosa vi farebbe cambiare idea. Poi c’è «Il perché del gufo» e, alla fine, la riflessione personale da scrivere nello spazio apposito.' +
+      (band === "famiglia" ? ' Questo sentiero è pensato per giocare insieme, bambini e adulti.' : '') + '</p>' +
+      '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
+      cardsHtml(band) + footHtml();
+    root.innerHTML = html;
+    document.title = "Scheda didattica — " + (m.label || band) + " — Il Gufo Perché";
+    var btn = document.getElementById("printBtn");
+    if (btn) btn.addEventListener("click", function () { window.print(); });
+  }
+
+  function mitiCardsHtml() {
+    var M = C.miti || { cards: [] };
+    var html = "";
+    (M.cards || []).forEach(function (c, i) {
+      var band = meta(c.band).label || c.band || "";
+      html += '<section class="scheda-card mito-card">' +
+        '<header class="scheda-card-head"><span class="scheda-num" aria-hidden="true">' + (i + 1) + '</span>' +
+        '<div><p class="scheda-theme">' + esc(c.theme) + (band ? ' · ' + esc(band) : '') + '</p>' +
+        '<h2>' + esc(c.title) + '</h2></div></header>' +
+        (c.source ? '<p class="mito-meta">' + esc(M.sourceLabel || "Da") + ': ' + linkify(c.source) + '</p>' : '') +
+        '<p class="scheda-situation">' + linkify(c.story) + '</p>' +
+        '<p class="mito-idea"><span class="mito-label">' + esc(M.ideaLabel || "L’idea") + '</span>' + linkify(c.idea) + '</p>' +
+        (c.why && c.why.a ? '<div class="scheda-why"><p class="scheda-why-q">' + esc(ui("whyLabel", "Il perché del gufo")) + ': ' +
+          linkify(c.why.q) + '</p><p>' + linkify(c.why.a) + '</p></div>' : '') +
+        '<p class="scheda-question mito-question"><span aria-hidden="true">🦉</span> ' + esc(M.questionLabel || "Domanda per pensare") +
+        ': ' + linkify(c.question) + '</p>' +
+        reflectionHtml(c.question) +
+        '</section>';
+    });
+    return html;
+  }
+
+  function renderMiti() {
+    var M = C.miti || { cards: [] };
+    var list = M.cards || [];
+    var html = navHtml("miti") +
+      '<h1 class="scheda-title">' + esc(M.title || "I miti della filosofia") + '</h1>' +
+      '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
+      list.length + ' miti</p>' +
+      '<p class="scheda-legend">' + esc(M.legend || "") + '</p>' +
+      '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
+      mitiCardsHtml() + footHtml();
+    root.innerHTML = html;
+    document.title = "Scheda didattica — I miti della filosofia — Il Gufo Perché";
+    var btn = document.getElementById("printBtn");
+    if (btn) btn.addEventListener("click", function () { window.print(); });
+  }
+
+  var requested = param("band");
+  if (requested === "miti") {
+    renderMiti();
+  } else if (BANDS.indexOf(requested) !== -1) {
+    renderBand(requested);
+  } else {
+    renderIndex();
+  }
+})();
