@@ -1,0 +1,94 @@
+name: Temporary why patch B
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Applica la modifica B
+        run: |
+          base64 -d > /tmp/patch.py.gz <<'B64'
+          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
+          B64
+          gunzip -c /tmp/patch.py.gz > /tmp/patch.py
+          python3 /tmp/patch.py .
+      - name: Commit e push
+        run: |
+          git config user.name "dipalmal"
+          git config user.email "75078489+dipalmal@users.noreply.github.com"
+          git add js/content.it.8-10.js .github/workflows/tmp-B.yml
+          git rm -q .github/workflows/tmp-B.yml
+          git diff --cached --quiet && exit 0
+          git commit -m "Perché del gufo più aperti (B)"
+          git push origin HEAD:main
