@@ -87,6 +87,7 @@
         </a>
         <div class="home-actions" id="aboutProgress">
           <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="restart" hidden>Ricomincia da capo</button>
+          <button type="button" class="btn btn-ghost" id="reflectionsBtn">Le mie riflessioni</button>
           <button type="button" class="btn btn-ghost" id="exportProgressBtn" data-i18n="progressExport">Salva i progressi in un file</button>
           <button type="button" class="btn btn-ghost" id="importProgressBtn" data-i18n="progressImport">Carica i progressi da un file</button>
         </div>
@@ -124,6 +125,7 @@
         <div class="owl-line">
           <div class="owl-mini" id="owlMini" aria-hidden="true"></div>
           <p class="owl-says" id="owlQuestion"></p>
+          <button type="button" class="btn btn-ghost btn-small" id="readAloudBtn" aria-label="Leggi ad alta voce">🔊</button>
         </div>
 
         <div class="options" id="options" role="group"></div>
@@ -182,6 +184,16 @@
   <footer class="footer">
     <p data-i18n="footer">Per maggiori dettagli, clicca sulla «i» in alto.</p>
   </footer>
+
+  <!-- FINESTRA RIFLESSIONI -->
+  <div class="modal" id="reflectionsModal" hidden>
+    <div class="modal-backdrop" data-close="reflectionsModal"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="reflectionsTitle">
+      <button type="button" class="modal-close" data-close="reflectionsModal" aria-label="Chiudi">✕</button>
+      <h2 id="reflectionsTitle">Le mie riflessioni</h2>
+      <div id="reflectionsBody"></div>
+    </div>
+  </div>
 
   <!-- FINESTRA INFORMATIVA -->
   <div class="modal" id="aboutModal" hidden>
