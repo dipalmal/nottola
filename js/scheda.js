@@ -16,6 +16,59 @@
     });
   }
 
+  /* Nomi di filosofi e autori antichi nei testi -> voce di it.wikipedia.org.
+     Ann Margaret Sharp non ha una voce propria: rimanda alla pagina
+     sulla Philosophy for Children, che ne parla insieme a Lipman. */
+  var PHILOSOPHERS = {
+    "Socrate": "Socrate",
+    "Platone": "Platone",
+    "Aristotele": "Aristotele",
+    "Cartesio": "Cartesio",
+    "Kant": "Immanuel_Kant",
+    "Hegel": "Georg_Wilhelm_Friedrich_Hegel",
+    "Leibniz": "Gottfried_Wilhelm_Leibniz",
+    "Epicuro": "Epicuro",
+    "Seneca": "Seneca",
+    "Pascal": "Blaise_Pascal",
+    "Agostino": "Agostino_d%27Ippona",
+    "Tommaso d’Aquino": "Tommaso_d%27Aquino",
+    "Locke": "John_Locke",
+    "Hume": "David_Hume",
+    "Kierkegaard": "S%C3%B8ren_Kierkegaard",
+    "Simone de Beauvoir": "Simone_de_Beauvoir",
+    "Sartre": "Jean-Paul_Sartre",
+    "Hannah Arendt": "Hannah_Arendt",
+    "Peter Singer": "Peter_Singer",
+    "Matthew Lipman": "Matthew_Lipman",
+    "Ann Margaret Sharp": "Philosophy_for_Children",
+    "Zygmunt Bauman": "Zygmunt_Bauman",
+    "Bauman": "Zygmunt_Bauman",
+    "Eraclito": "Eraclito",
+    "Cesare Beccaria": "Cesare_Beccaria",
+    "Sofocle": "Sofocle",
+    "Thomas Hobbes": "Thomas_Hobbes",
+    "Hobbes": "Thomas_Hobbes",
+    "Ovidio": "Ovidio",
+    "Protagora": "Protagora",
+    "Eschilo": "Eschilo",
+    "Esiodo": "Esiodo",
+    "Plutarco": "Plutarco",
+    "Camus": "Albert_Camus",
+    "Omero": "Omero"
+  };
+  var PHILO_NAMES = Object.keys(PHILOSOPHERS).sort(function (a, b) { return b.length - a.length; });
+  var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + PHILO_NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
+
+  /* Testo semplice -> HTML sicuro, con i link ai filosofi. */
+  function linkify(text) {
+    var safe = esc(text);
+    return safe.replace(PHILO_RE, function (match, before, name) {
+      if (!Object.prototype.hasOwnProperty.call(PHILOSOPHERS, name)) return match;
+      return before + '<a class="wiki-link" href="https://it.wikipedia.org/wiki/' + PHILOSOPHERS[name] +
+        '" target="_blank" rel="noopener noreferrer" title="' + esc(name) + ' su Wikipedia">' + name + '</a>';
+    });
+  }
+
   function param(name) {
     var m = new RegExp("[?&]" + name + "=([^&]*)").exec(location.search);
     return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : "";
@@ -80,18 +133,18 @@
       html += '<section class="scheda-card">' +
         '<header class="scheda-card-head"><span class="scheda-num" aria-hidden="true">' + (i + 1) + '</span>' +
         '<div><p class="scheda-theme">' + esc(c.theme) + '</p><h2>' + esc(c.title) + '</h2></div></header>' +
-        '<p class="scheda-situation">' + esc(c.situation) + '</p>' +
-        '<p class="scheda-question"><span aria-hidden="true">🦉</span> ' + esc(c.question) + '</p>' +
+        '<p class="scheda-situation">' + linkify(c.situation) + '</p>' +
+        '<p class="scheda-question"><span aria-hidden="true">🦉</span> ' + linkify(c.question) + '</p>' +
         '<ol class="scheda-options">';
       mixedOptions(c.options).forEach(function (o) {
-        html += '<li><p class="scheda-option-text">' + esc(o.text) + '</p>' +
+        html += '<li><p class="scheda-option-text">' + linkify(o.text) + '</p>' +
           '<p class="scheda-option-feedback"><span class="scheda-feedback-label">' +
-          esc(ui("sheetFeedbackLabel", "Il gufo commenta")) + ':</span> ' + esc(o.feedback || "") + '</p></li>';
+          esc(ui("sheetFeedbackLabel", "Il gufo commenta")) + ':</span> ' + linkify(o.feedback || "") + '</p></li>';
       });
       html += '</ol>';
       if (c.why && c.why.a) {
         html += '<div class="scheda-why"><p class="scheda-why-q">' + esc(ui("whyLabel", "Il perché del gufo")) + ': ' +
-          esc(c.why.q) + '</p><p>' + esc(c.why.a) + '</p></div>';
+          linkify(c.why.q) + '</p><p>' + linkify(c.why.a) + '</p></div>';
       }
       html += reflectionHtml(meta(band).reflection || ui("reflectionPrompt", "E tu, cosa ne pensi adesso? Prova a scrivere il tuo pensiero."));
       html += '</section>';
@@ -146,13 +199,13 @@
         '<header class="scheda-card-head"><span class="scheda-num" aria-hidden="true">' + (i + 1) + '</span>' +
         '<div><p class="scheda-theme">' + esc(c.theme) + (band ? ' · ' + esc(band) : '') + '</p>' +
         '<h2>' + esc(c.title) + '</h2></div></header>' +
-        (c.source ? '<p class="mito-meta">' + esc(M.sourceLabel || "Da") + ': ' + esc(c.source) + '</p>' : '') +
-        '<p class="scheda-situation">' + esc(c.story) + '</p>' +
-        '<p class="mito-idea"><span class="mito-label">' + esc(M.ideaLabel || "L’idea") + '</span>' + esc(c.idea) + '</p>' +
+        (c.source ? '<p class="mito-meta">' + esc(M.sourceLabel || "Da") + ': ' + linkify(c.source) + '</p>' : '') +
+        '<p class="scheda-situation">' + linkify(c.story) + '</p>' +
+        '<p class="mito-idea"><span class="mito-label">' + esc(M.ideaLabel || "L’idea") + '</span>' + linkify(c.idea) + '</p>' +
         (c.why && c.why.a ? '<div class="scheda-why"><p class="scheda-why-q">' + esc(ui("whyLabel", "Il perché del gufo")) + ': ' +
-          esc(c.why.q) + '</p><p>' + esc(c.why.a) + '</p></div>' : '') +
+          linkify(c.why.q) + '</p><p>' + linkify(c.why.a) + '</p></div>' : '') +
         '<p class="scheda-question mito-question"><span aria-hidden="true">🦉</span> ' + esc(M.questionLabel || "Domanda per pensare") +
-        ': ' + esc(c.question) + '</p>' +
+        ': ' + linkify(c.question) + '</p>' +
         reflectionHtml(c.question) +
         '</section>';
     });

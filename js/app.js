@@ -241,7 +241,9 @@
 
   /* ---------- filosofi: link a Wikipedia (in una nuova scheda) ---------- */
 
-  /* Nome come compare nei testi -> voce di it.wikipedia.org */
+  /* Nome come compare nei testi -> voce di it.wikipedia.org.
+     Ann Margaret Sharp non ha una voce propria: rimanda alla pagina
+     sulla Philosophy for Children, che ne parla insieme a Lipman. */
   var PHILOSOPHERS = {
     "Socrate": "Socrate",
     "Platone": "Platone",
@@ -263,7 +265,21 @@
     "Hannah Arendt": "Hannah_Arendt",
     "Peter Singer": "Peter_Singer",
     "Matthew Lipman": "Matthew_Lipman",
-    "Bauman": "Zygmunt_Bauman"
+    "Ann Margaret Sharp": "Philosophy_for_Children",
+    "Zygmunt Bauman": "Zygmunt_Bauman",
+    "Bauman": "Zygmunt_Bauman",
+    "Eraclito": "Eraclito",
+    "Cesare Beccaria": "Cesare_Beccaria",
+    "Sofocle": "Sofocle",
+    "Thomas Hobbes": "Thomas_Hobbes",
+    "Hobbes": "Thomas_Hobbes",
+    "Ovidio": "Ovidio",
+    "Protagora": "Protagora",
+    "Eschilo": "Eschilo",
+    "Esiodo": "Esiodo",
+    "Plutarco": "Plutarco",
+    "Camus": "Albert_Camus",
+    "Omero": "Omero"
   };
 
   /* Regex unica: i nomi più lunghi vengono prima, così «Simone de Beauvoir»

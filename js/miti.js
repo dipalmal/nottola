@@ -18,7 +18,11 @@
     "Plutarco": "Plutarco",
     "Socrate": "Socrate",
     "Aristotele": "Aristotele",
-    "Camus": "Albert_Camus"
+    "Camus": "Albert_Camus",
+    "Protagora": "Protagora",
+    "Ovidio": "Ovidio",
+    "Hobbes": "Thomas_Hobbes",
+    "Eschilo": "Eschilo"
   };
   var NAMES = Object.keys(PHILOSOPHERS).sort(function (a, b) { return b.length - a.length; });
   var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
@@ -88,7 +92,7 @@
       '<h2>' + esc(c.title) + '</h2></div>' +
       '<span class="mito-icon" aria-hidden="true">' + esc(c.icon || "📜") + '</span></header>';
     if (c.source) {
-      html += '<p class="mito-meta">' + esc(M.sourceLabel || "Da") + ': ' + esc(c.source) + '</p>';
+      html += '<p class="mito-meta">' + esc(M.sourceLabel || "Da") + ': ' + linkify(c.source) + '</p>';
     }
     html += '<p class="scheda-situation">' + linkify(c.story) + '</p>' +
       '<p class="mito-idea"><span class="mito-label">' + esc(M.ideaLabel || "L’idea") + '</span>' + linkify(c.idea) + '</p>' +

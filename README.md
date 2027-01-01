@@ -6,7 +6,7 @@ C’è anche la sezione **I miti della filosofia**: dodici miti antichi da legge
 
 Il nome nasce da **Atena**, dea greca della sapienza, e dalla **civetta di Minerva** di Hegel, simbolo del pensiero che spicca il volo.
 
-Il gioco è online, gratis e senza pubblicità, su **https://dipalmal.github.io/nottola/**. Non ha scopi di lucro. I nomi dei filosofi nei testi aprono la voce corrispondente di Wikipedia in italiano in una nuova scheda.
+Il gioco è online, gratis e senza pubblicità, su **https://dipalmal.github.io/nottola/**. Non ha scopi di lucro. I nomi dei filosofi nei testi aprono la voce corrispondente di Wikipedia in italiano in una nuova scheda: vale nel gioco, nelle schede stampabili e nei miti. Ann Margaret Sharp non ha una voce propria e rimanda alla pagina sulla Philosophy for Children.
 
 ## Come si gioca
 
@@ -26,7 +26,7 @@ Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambien
 I contenuti sono scritti per far riflettere e per esercitare il pensiero, non per verificare risposte. Per questo:
 
 - **Nessuna risposta è «giusta» o «sbagliata».** Ogni possibilità riceve un commento neutro (`feedback`): spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non ci sono lodi, rimproveri né verdetti.
-- **Tutte e tre le possibilità sono sostenibili.** Soprattutto nella scuola media e nel sentiero Famiglia nessuna opzione è scritta per essere scartata subito: le tre voci sono posizioni difendibili, di lunghezza simile. Anche «Il perché del gufo» resta aperto e non chiude la domanda.
+- **Tutte e tre le possibilità sono sostenibili.** In tutti i sentieri nessuna opzione è scritta per essere scartata subito: le tre voci sono posizioni difendibili, di lunghezza simile. Anche «Il perché del gufo» resta aperto e non chiude la domanda.
 - **I miti seguono la stessa regola.** L’idea e «Il perché del gufo» presentano il punto di vista del mito senza verdetto, e la domanda per pensare resta aperta.
 - **Nessun punteggio sulle scelte.** Le opzioni non hanno stelle e non hanno il campo `stars`: scegliere non dà punti e non toglie punti. La stella compare solo quando la tappa è stata fatta e dice soltanto che hai partecipato.
 - **Dopo il commento arriva «Il perché del gufo»**: la domanda del perché e l’idea di un filosofo, raccontata con parole adatte all’età. Ogni filosofo citato serve al ragionamento: non è un nome messo lì per fare scena.
@@ -69,7 +69,7 @@ La P4C è il metodo messo a punto da Lipman e Sharp: la classe diventa una «com
 
 Nella pagina iniziale, sotto i sentieri e vicino a «Azzera i progressi», ci sono due pulsanti:
 
-- **Salva i progressi in un file** scarica `gufo-perche-progressi-AAAA-MM-GG.json`. Il file contiene risposte e stelle di tutti i sentieri, riflessioni scritte, ultima fascia e ultimo tema scelti, impostazione del suono e miti già letti.
+- **Salva i progressi in un file** scarica `gufo-perche-progressi-AAAA-MM-GG.json`. Il file contiene risposte di tutti i sentieri, riflessioni scritte, ultima fascia e ultimo tema scelti, impostazione del suono e miti già letti.
 - **Carica i progressi da un file** apre la scelta del file, chiede conferma e sostituisce i progressi del dispositivo. Il gioco si riapre al punto salvato. Un file non valido viene rifiutato con un messaggio e i progressi restano come prima.
 
 Il file si crea e si legge solo nel browser del dispositivo: il gioco non lo invia a nessuno. Contiene le riflessioni scritte, quindi va conservato come un appunto personale. Il formato è JSON, con `app: "il-gufo-perche"`, `kind: "progressi"`, `format: 1`, `exportedAt`, `progress` e `myths`. La logica sta in `js/progress-file.js`.
@@ -80,7 +80,7 @@ Il file si crea e si legge solo nel browser del dispositivo: il gioco non lo inv
 index.html                    pagina unica del gioco
 css/style.css                 stile
 js/content.js                 registro della lingua e delle tre fasce d’età
-js/content.it.js              interfaccia, informativa, ranghi e descrizione dei percorsi
+js/content.it.js              interfaccia, informativa e descrizione dei percorsi
 js/content.it.5-7.js          30 domande per 5–7 anni
 js/content.it.8-10.js         30 domande per 8–10 anni
 js/content.it.media.js        30 domande per la scuola media
@@ -134,6 +134,7 @@ Regole per i testi:
 - Ogni `feedback` resta neutro: spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non mettere lodi, rimproveri, verdetti né «giusto»/«sbagliato», e non bocciare una scelta.
 - In ogni dilemma almeno due possibilità devono essere davvero difendibili: niente opzioni scritte per essere scartate subito.
 - Ogni filosofo citato in `why.a` o in un `feedback` deve contribuire al ragionamento con la sua idea: se il nome si può togliere senza cambiare nulla, va tolto.
+- **Ogni filosofo o pensatore citato nei testi deve avere un link a Wikipedia in italiano.** I nomi sono nella mappa `PHILOSOPHERS` di `js/app.js` (gioco e finestra informativa), di `js/miti.js` (sezione Miti) e di `js/scheda.js` (schede stampabili). Se aggiungi un nome, aggiungilo in tutte e tre le mappe e controlla che la voce di `it.wikipedia.org` esista. Ann Margaret Sharp rimanda a `Philosophy_for_Children` perché non ha una voce propria. I personaggi dei miti (Teseo, Arianna, Icaro, Dedalo, Pandora, Narciso, Cassandra, Sisifo, Gige) e i titoli delle opere non si linkano.
 - Non aggiungere a un’opzione il campo `stars`: la stella segna solo che la tappa è stata fatta e la assegna il gioco. Non ci sono stelle per la riflessione né ranghi.
 - Ogni fascia ha 30 domande (10 per Famiglia). Se ne aggiungi o togli, aggiorna il numero nei testi e nella scheda.
 - La domanda di riflessione della fascia sta in `bands.<fascia>.reflection` in `js/content.it.js`.

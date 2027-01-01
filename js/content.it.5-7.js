@@ -9,7 +9,7 @@
       why: { q: "Perché condividere fa stare bene in due?", a: "A volte giocare insieme rende il gioco più divertente; altre volte si può avere voglia di giocare da soli. Aristotele pensava che l’amicizia fosse importante perché con un amico condividiamo esperienze e impariamo a conoscerci. Ma anche rispettare il desiderio dell’altro fa parte dell’amicizia." },
       options: [
         { text: "Sì, giochiamo insieme.", feedback: "Giocare insieme è una scelta: si sta in due e il gioco può diventare un altro gioco. Che cosa cambia per te?" },
-        { text: "No, è mio: gioco solo io e non voglio prestarlo.", feedback: "Il camioncino è tuo, e puoi dirlo. Che cosa fa il bambino che resta lì? Come si sente?" },
+        { text: "No, adesso gioco da solo: il camioncino è mio.", feedback: "Il camioncino è tuo, e puoi dirlo. Che cosa fa il bambino che resta lì? Come si sente?" },
         { text: "Ti presto il camioncino per un po’, poi me lo ridai.", feedback: "Prestare vuol dire fidarsi e aspettare. In due si può inventare anche un gioco nuovo: che regole gli dai?" }
       ]
     },
@@ -20,8 +20,8 @@
       why: { q: "Perché dire «scusa» aggiusta le cose?", a: "Perché «scusa» dice all’altro: «mi dispiace per te». Non cancella il male, ma fa sapere che ci tieni. Una ferita guarisce meglio se qualcuno si ferma accanto." },
       options: [
         { text: "Vado da Marco, lo aiuto ad alzarsi e dico: «Scusa, non volevo».", feedback: "Fermarsi, aiutare e dire «scusa»: Marco capisce che ti dispiace. La parola ripara un pezzo del male." },
-        { text: "Gli dico: «Non è colpa mia, sei stato tu a metterti in mezzo».", feedback: "Forse non volevi spingerlo. Ma dire «scusa» non è ammettere una colpa: è dire che ti dispiace per lui." },
-        { text: "Scappo via: tanto non mi ha visto nessuno.", feedback: "Scappare è facile, ma il ginocchio di Marco fa male lo stesso. E tu ci penseresti tutto il giorno." }
+        { text: "Lo aiuto ad alzarsi, ma non dico «scusa»: non l’ho fatto apposta.", feedback: "Aiutarlo è già un gesto. Dire «scusa» non è ammettere una colpa: è dire che ti dispiace per lui." },
+        { text: "Vado a chiamare un adulto: non so che cosa fare.", feedback: "Chiamare un adulto è un buon istinto. Marco, però, aspetta anche una parola da te: «scusa»." }
       ]
     },
     {
@@ -31,8 +31,8 @@
       why: { q: "Perché dire la verità è come aprire una finestra?", a: "Perché una finestra aperta fa entrare la luce: tutti vedono chiaro. Una bugia è come una tenda tirata: sembra comodo, ma dentro resta buio. Chi dice la verità può essere aiutato." },
       options: [
         { text: "Vado dalla nonna e dico: «Scusa, ho rotto io la tazza».", feedback: "Dire la verità è coraggioso. La nonna sarà triste per la tazza, ma saprà che può fidarsi di te." },
-        { text: "Nascondo i pezzi sotto il tappeto.", feedback: "La tazza rotta è ancora lì. E la nonna la troverà. Che cosa succede quando si scopre una bugia?" },
-        { text: "Dico che è stato il gatto.", feedback: "Accusare il gatto è ingiusto: lui non può nemmeno spiegarsi. Dire la verità è più difficile, ma ti fa sentire leggero." }
+        { text: "Metto i pezzi in un cassetto: non lo dico e aspetto.", feedback: "La tazza rotta resta un segreto. Che cosa succede quando la nonna la cerca?" },
+        { text: "Dico: «La tazza è caduta»: è vero, ma non dico chi l’ha fatta cadere.", feedback: "Dici una parte di verità. La nonna penserà che sia caduta da sola: vuoi che lo creda?" }
       ]
     },
     {
@@ -42,8 +42,8 @@
       why: { q: "Perché la fila è come una piccola regola di giustizia?", a: "Perché la fila dà a tutti lo stesso tempo: chi arriva prima passa prima. Se tutti passassero davanti, nessuno arriverebbe mai. Aspettare è un modo di voler bene agli altri." },
       options: [
         { text: "Rispetto la fila e aspetto il mio turno.", feedback: "Aspettare è difficile, ma la fila dà a tutti lo stesso tempo. Quando tocca a te, l’altalena è ancora più bella." },
-        { text: "Passo davanti: ho tanta voglia di giocare.", feedback: "La voglia è tanta. Ma chi aspetta dietro di te, come si sente? Anche lui aveva voglia." },
-        { text: "Resto in fila, ma spingo chi è davanti a me.", feedback: "Resti in fila, va bene. Ma spingere non è gentile: si può aspettare con calma, parlando con chi è vicino a te." }
+        { text: "Chiedo a chi è davanti: «Posso passare un attimo? Poi torno al mio posto».", feedback: "Chiedere è diverso dal passare di nascosto. Forse ti dicono sì, forse no: la risposta fa parte del gioco." },
+        { text: "Passo davanti: ho tanta voglia di giocare.", feedback: "La voglia è tanta. Ma chi aspetta dietro di te, come si sente? Anche lui aveva voglia." }
       ]
     },
     {
@@ -54,7 +54,7 @@
       options: [
         { text: "Chiedo: «Mamma, puoi lasciare la luce del corridoio accesa?»", feedback: "Chiedere aiuto non toglie il coraggio: è un modo di affrontare la paura. Così il buio fa meno paura." },
         { text: "Vado nel buio e non dico niente a nessuno.", feedback: "Andare nel buio senza dirlo è un piccolo atto di coraggio. Ma tenere la paura dentro non è bello: parlarne aiuta." },
-        { text: "Dico: «Non vado a dormire, ho paura!» e scappo.", feedback: "Tutti abbiamo paura del buio, anche i grandi. A volte basta dirlo con calma: «Ho paura, mi accompagni?»" }
+        { text: "Chiedo alla mamma: «Mi accompagni e resti un minuto?»", feedback: "Farsi accompagnare è una buona idea: piano piano il corridoio fa meno paura." }
       ]
     },
     {
@@ -65,7 +65,7 @@
       options: [
         { text: "Chiamo un adulto e resto vicino al gattino finché arriva.", feedback: "Chiamare un adulto aiuta il gattino e protegge anche te. Restare vicini gli fa sentire che non è solo." },
         { text: "Lo porto a casa senza dire niente.", feedback: "Vuoi bene al gattino, si vede. Ma un gattino ha bisogno di cure e di cibo: parla con i tuoi genitori." },
-        { text: "Lo accarezzo e poi vado via.", feedback: "Un po’ di coccole gli fanno bene. Ma se il gattino è solo, ha bisogno di qualcuno che lo aiuti davvero." }
+        { text: "Mi siedo vicino al gattino e aspetto: magari arriva qualcuno.", feedback: "Aspettare vicino al gattino è già stare con lui. Se non arriva nessuno, però, serve un adulto." }
       ]
     },
     {
@@ -75,8 +75,8 @@
       why: { q: "Perché i fiori del giardino sono di tutti?", a: "Perché un giardino pubblico è un regalo per tutti: chi lo cura e chi lo guarda. Se ognuno cogliesse un fiore, in un giorno il giardino sarebbe vuoto. Anche le piante sono vive." },
       options: [
         { text: "Lascio il fiore: è bello lì, e tutti possono vederlo.", feedback: "Un fiore lasciato lì fa felici tutte le persone che passano. Che cosa sarebbe il giardino se ognuno cogliesse il suo?" },
-        { text: "Lo colgo di nascosto.", feedback: "Un fiore colto appassisce in un giorno. Lì nel giardino, invece, resta bello per tante persone." },
-        { text: "Lo colgo per la mamma, tanto è un regalo.", feedback: "Un regalo fatto con il cuore è bello. Ma la mamma sarebbe felice anche di un disegno del fiore, senza rovinare il giardino." }
+        { text: "Chiedo alla mamma: «Posso coglierne uno per lei?»", feedback: "Chiedere è meglio che nascondersi. Ma il giardino è di tutti: la risposta può essere no." },
+        { text: "Lo colgo: è per la mamma, e sarà un regalo bellissimo.", feedback: "Un regalo fatto con il cuore è bello. Ma la mamma sarebbe felice anche di un disegno del fiore, senza rovinare il giardino." }
       ]
     },
     {
@@ -87,7 +87,7 @@
       options: [
         { text: "Le allaccio subito le scarpe, senza dire niente.", feedback: "Farlo in un attimo aiuta, ma decidere per lei non è la stessa cosa che chiedere. Forse lei vuole provare da sola." },
         { text: "Aspetto e le chiedo: «Vuoi una mano?»", feedback: "Chiedere prima lascia a lei la scelta: se dice sì la aiuti, se dice no rispetti la sua voglia di fare da sola." },
-        { text: "La spingo a fare in fretta: ci sta mettendo troppo.", feedback: "La fretta mette ansia. Lei sta imparando: guardarla senza premere è già un modo di starle vicino." }
+        { text: "Resto vicino e aspetto che finisca: poi le sorrido.", feedback: "Stare vicino senza premere è rispettoso. Chiedere «vuoi una mano?» lascia a lei l’ultima parola." }
       ]
     },
     {
@@ -97,8 +97,8 @@
       why: { q: "Perché si aiuta chi è più piccolo?", a: "Perché chi è più piccolo ha bisogno di più aiuto. Prendersi cura dei più piccoli si chiama «solidarietà». Una comunità è giusta quando protegge i più deboli." },
       options: [
         { text: "Mi avvicino, lo aiuto ad alzarsi e chiedo se sta bene.", feedback: "Avvicinarsi e chiedere se sta bene: il bambino capisce di non essere solo. Ed è un gesto che puoi fare anche quando i tuoi amici ridono." },
-        { text: "Rido insieme ai miei amici.", feedback: "Ridere di chi è caduto fa male: come ti sentiresti tu al posto suo?" },
-        { text: "Vado via e faccio finta di non vedere.", feedback: "Non ridi, e va già bene. Ma il bambino è ancora a terra: basta una mano per fare la differenza." }
+        { text: "Resto con i miei amici: non rido, ma non mi muovo.", feedback: "Non ridere è già qualcosa. Il bambino però è a terra: basta una mano per fare la differenza." },
+        { text: "Vado a chiamare un adulto e torno dal bambino.", feedback: "Chiamare un adulto è utile, e tornare dal bambino gli mostra che non è solo." }
       ]
     },
     {
@@ -109,7 +109,7 @@
       options: [
         { text: "Gli vado vicino e gli dico: «Ciao, giochiamo insieme?»", feedback: "Con un sorriso il bambino nuovo si sente meno solo. Un invito è una piccola porta aperta." },
         { text: "Lo guardo da lontano, senza dire niente.", feedback: "Aspettare va bene. Il primo passo però è il più importante: il bambino nuovo ha più paura di te." },
-        { text: "Rido perché parla in modo strano.", feedback: "Parlare in modo diverso non è strano: è un’altra lingua. Chiedigli come si dice «ciao» nella sua lingua." }
+        { text: "Non rido, ma resto con i miei amici: non so che cosa dirgli.", feedback: "Anche la timidezza è normale. Un sorriso o un «ciao» costa poco e apre una porta." }
       ]
     },
     {
@@ -120,7 +120,7 @@
       options: [
         { text: "Lo regalo alla nonna: le farà tanta festa!", feedback: "Regalare una cosa che ami è un gesto grande: la nonna lo metterà in un posto speciale." },
         { text: "Lo tengo per me: è troppo bello per darlo via.", feedback: "Ti piace tanto, si capisce. A volte regalare una cosa che ci piace fa ancora più felici." },
-        { text: "Lo regalo, ma prima lo straccio un po’ perché mi dispiace.", feedback: "Il dispiacere si capisce. Prova a farne un altro per te: così il disegno è per la nonna e tu ne hai uno tutto tuo." }
+        { text: "Ne faccio una copia per me e regalo l’originale.", feedback: "Così il disegno resta alla nonna e tu ne hai uno tuo. Si può fare anche con un altro foglio e un po’ di tempo." }
       ]
     },
     {
@@ -131,7 +131,7 @@
       options: [
         { text: "Prima riordino, poi vado a giocare.", feedback: "Mantieni la parola data: l’amico ti aspetta e sa di potersi fidare di te." },
         { text: "Vado a giocare: i giochi li riordino stasera.", feedback: "L’amico ti aspetta, ma la promessa? Mantenere la parola è ciò che fa crescere la fiducia." },
-        { text: "Spingo tutto sotto il letto e vado.", feedback: "Il letto è pieno, ma la mamma se ne accorge. Meglio riordinare davvero, anche in fretta." }
+        { text: "Chiedo all’amico di aspettarmi cinque minuti: intanto riordino di corsa.", feedback: "Chiedere cinque minuti è un modo per tenere insieme amico e promessa. Purché i giochi si riordinino davvero!" }
       ]
     },
     {
@@ -141,19 +141,19 @@
       why: { q: "Perché si divide in parti uguali?", a: "Dividere a metà è un modo semplice per trattare entrambi allo stesso modo. Ma la giustizia non è sempre soltanto fare parti uguali: a volte bisogna capire che cosa serve a ciascuno." },
       options: [
         { text: "La divido a metà con l’amico.", feedback: "Dividere a metà è la prima regola di giustizia che si impara da piccoli: per me e per te lo stesso." },
-        { text: "Me la mangio tutta davanti a lui.", feedback: "Ti piace, si capisce. Ma mangiarla davanti a lui senza dargli niente non è gentile: come si sente?" },
+        { text: "Me la mangio tutta: è la mia caramella.", feedback: "La caramella è tua, puoi mangiarla. Mangiarla davanti a lui senza dire niente, però, può farlo sentire poco importante." },
         { text: "Gliela do tutta e resto senza.", feedback: "Sei generoso. Ma non serve restare senza: basta dividerla a metà e sono contenti tutti e due." }
       ]
     },
     {
       id: "nonso", icon: "🙋", theme: "Imparare", title: "La domanda della maestra",
-      situation: "La maestra chiede: «Che cosa vuol dire questa parola?» Tu non lo sai. Un compagno ti sussurra la risposta, ma tu non sei sicuro che sia giusta.",
+      situation: "La maestra chiede: «Che cosa vuol dire questa parola?» Tu non lo sai. Un compagno ti sussurra una risposta, ma tu non sei sicuro che sia giusta.",
       question: "È una vergogna dire «non lo so»?",
       why: { q: "Perché dire «non lo so» non è una vergogna?", a: "Perché nessuno sa tutto. Chi dice «non lo so» può imparare; chi finge di sapere resta fermo. Anche il filosofo Socrate diceva: «So di non sapere»." },
       options: [
         { text: "Alzo la mano e dico: «Non lo so, ma voglio impararlo».", feedback: "Chi dice «non lo so» può imparare. È il segreto dei piccoli filosofi!" },
-        { text: "Ripeto la risposta del compagno, anche se non la capisco.", feedback: "Rispondere senza capire non ti fa crescere. La prossima volta chiedi: «Me lo spieghi?»" },
-        { text: "Sto zitto e spero che la maestra scelga un altro.", feedback: "Stare zitto è comodo, ma la domanda resta nella tua testa. Alzare la mano è un piccolo atto di coraggio." }
+        { text: "Rispondo: «Forse è così» e ripeto quello che ha detto il compagno.", feedback: "Rispondere senza capire non ti fa crescere. La prossima volta chiedi: «Me lo spieghi?»" },
+        { text: "Dico: «Non lo so ancora, ci penso».", feedback: "Dire che non lo sai ancora è già una risposta onesta. Il prossimo passo è chiedere come si può scoprire." }
       ]
     },
     {
@@ -164,7 +164,7 @@
       options: [
         { text: "Passo la palla al compagno che è libero.", feedback: "Passare la palla vuol dire fidarsi: l’amico ricorderà che ti sei fidato di lui." },
         { text: "Tiro io: voglio fare gol!", feedback: "Ti piace segnare, è normale. A volte però un gol fatto in due è ancora più bello." },
-        { text: "Tengo la palla e non la passo a nessuno.", feedback: "La palla è tua, ma anche gli altri sono in campo per giocare. Che cosa succede se nessuno passa mai?" }
+        { text: "Chiedo al compagno: «Ti va se tiro io? Ti passo dopo».", feedback: "Chiedere è meglio che decidere da soli. A volte lui dirà sì, altre no: anche questo è giocare in squadra." }
       ]
     },
     {
@@ -174,8 +174,8 @@
       why: { q: "Perché chiedere «come stai?» può aiutare?", a: "Perché a volte basta qualcuno che si accorga di noi. Ascoltare è un dono: non serve risolvere il problema, basta stare vicini. I filosofi chiamano «empatia» il sentire quello che sente l’altro." },
       options: [
         { text: "Mi siedo vicino a lui e chiedo: «Come stai? Ti va di parlarne?»", feedback: "A volte basta stare vicini e ascoltare: l’amico sente di non essere solo." },
-        { text: "Lo lascio solo: non è un mio problema.", feedback: "Forse non è un tuo problema, ma è un tuo amico. Un po’ di compagnia può cambiare la sua giornata." },
-        { text: "Gli dico: «Su, sorridi!» e vado a giocare.", feedback: "Vuoi tirarlo su, e va bene. Ma prima di giocare, prova a chiedergli che cosa ha." }
+        { text: "Gli porto un bicchiere d’acqua e mi siedo vicino, senza parlare.", feedback: "Stare vicini in silenzio può aiutare. A volte basta esserci: e se vuole, poi parlerà." },
+        { text: "Chiedo a un adulto che cosa posso fare per lui.", feedback: "Chiedere aiuto a un adulto è una buona idea. Anche tu, però, puoi stargli vicino: a volte basta la compagnia." }
       ]
     },
     {
@@ -196,8 +196,8 @@
       why: { q: "Perché si chiede il permesso prima di accarezzare un cane?", a: "Perché ogni cane ha il suo carattere, e sta a chi lo conosce decidere. Chiedere «posso?» è un segno di rispetto: per il cane, per il padrone e anche per te." },
       options: [
         { text: "Chiedo al padrone: «Posso accarezzarlo?»", feedback: "Chiedere il permesso è un segno di rispetto per il cane, per il padrone e anche per te." },
-        { text: "Corro ad abbracciarlo senza dire niente.", feedback: "Un abbraccio improvviso può spaventare un cane. Meglio chiedere prima: si fa amicizia con calma." },
-        { text: "Non lo tocco e scappo via.", feedback: "Non devi scappare: basta chiedere al padrone. Anche i cani timidi possono diventare amici." }
+        { text: "Mi avvicino piano e allungo la mano.", feedback: "Avvicinarsi piano è gentile, ma un cane che non conosci può avere paura. Chiedere al padrone è sempre il primo passo." },
+        { text: "Non lo tocco, ma resto lì a guardarlo: chiedo al padrone appena torna.", feedback: "Aspettare il padrone è rispettoso. Se il cane è con il guinzaglio, forse il padrone non è lontano: puoi cercarlo." }
       ]
     },
     {
@@ -218,8 +218,8 @@
       why: { q: "Perché le parole possono far male come un urto?", a: "Perché le parole entrano dentro e restano. Un livido guarisce in pochi giorni, una parola detta con rabbia può restare molto più a lungo. Possiamo scegliere parole che costruiscono invece di ferire." },
       options: [
         { text: "Mi fermo, respiro e dico: «Mi ha fatto male quello che hai detto».", feedback: "Dire cosa ti fa male, senza urlare, è un modo chiaro di farsi capire." },
-        { text: "Gli rispondo con una parola ancora più brutta.", feedback: "La rabbia ti fa dire cose che non pensi. Rispondere con un’altra parola brutta fa solo crescere il litigio." },
-        { text: "Non dico niente e vado via con il muso.", feedback: "Andare via va bene per calmarsi. Ma poi, con calma, puoi dirgli: «Quella parola mi ha ferito»." }
+        { text: "Gli dico: «Anche tu mi hai ferito!» e mi allontano.", feedback: "Dire che sei ferito è giusto. Allontanarti aiuta a non rispondere con un’altra parola brutta: poi, con calma, potete parlarne." },
+        { text: "Non dico niente e vado a giocare da solo.", feedback: "Allontanarsi per calmarsi va bene. Ma lui non sa che ti ha ferito: diglielo con calma, più tardi." }
       ]
     },
     {
@@ -251,8 +251,8 @@
       why: { q: "Perché aiutare chi è in difficoltà?", a: "Perché un giorno anche noi avremo bisogno di aiuto. Aiutare è un gesto di gentilezza che fa bene a chi riceve e a chi dona. I filosofi la chiamano «solidarietà»." },
       options: [
         { text: "Mi fermo e chiedo a mamma o papà di aiutarla a portare la busta.", feedback: "Un bambino da solo non deve aiutare un estraneo: chiamare un adulto è il modo sicuro per fare una cosa gentile." },
-        { text: "Passo avanti: ho fretta di andare al parco.", feedback: "Il parco ti aspetta, è vero. Ma la signora riposa lì: un minuto del tuo tempo le farebbe molto bene." },
-        { text: "La guardo e continuo per la mia strada.", feedback: "Magari è stanca e non chiede aiuto per timidezza. Provare a offrirlo è un bel gesto." }
+        { text: "Le sorrido e continuo verso il parco.", feedback: "Un sorriso è gentile. La signora, però, è ferma con la busta pesante: chiedere a un adulto di aiutarla è un passo in più." },
+        { text: "Mi fermo a farle compagnia mentre riposa.", feedback: "Starle vicino è gentile e sicuro: se la busta è troppo pesante, poi chiamate insieme un adulto." }
       ]
     },
     {
@@ -273,7 +273,7 @@
       why: { q: "Perché si può cambiare una regola senza romperla?", a: "Perché le regole servono a organizzare la vita insieme, ma non per questo sono tutte perfette. Possiamo chiederci a che cosa servono, chi proteggono e se trattano tutti in modo giusto. Discutere una regola è diverso dal ignorarla di nascosto." },
       options: [
         { text: "Rispetti la regola e disegni in classe, più tardi.", feedback: "Rispettare la regola aiuta tutti a giocare. Ma ti sei chiesto perché quella regola esiste?" },
-        { text: "Non rispetti la regola e disegni lo stesso.", feedback: "Fare come ti pare è più veloce, ma la regola c’è per tutti. Se ognuno la salta, il cortile diventa un caos." },
+        { text: "Disegni lo stesso: nessuno si fa male con il gesso.", feedback: "Forse nessuno si fa male, ma la regola è per tutti. Se ognuno la salta, il cortile diventa un caos." },
         { text: "Chiedi alla maestra perché c’è questa regola e proponi un tempo per disegnare.", feedback: "Prima cerchi di capire, poi proponi un cambiamento: si può essere giusti anche cambiando una regola, parlando." }
       ]
     },
@@ -284,8 +284,8 @@
       why: { q: "Perché a volte si è gelosi di un amico?", a: "Perché vedere qualcosa che desideriamo fa nascere un pizzico di invidia. È normale! I filosofi ci insegnano a guardare quello che abbiamo di nostro, invece di desiderare solo quello degli altri." },
       options: [
         { text: "Gli dico: «Che bel giocattolo! Posso giocarci con te?»", feedback: "Chiedere di giocare insieme è un modo per stare vicino all’amico e per far passare la gelosia." },
-        { text: "Gli dico: «Il tuo giocattolo è brutto!»", feedback: "La tristezza a volte fa dire cose che non pensi. Il giocattolo è bello: prova a giocarci insieme." },
-        { text: "Prendo il giocattolo senza chiedere e lo porto a casa.", feedback: "Prendere senza chiedere non è giusto: il giocattolo è del tuo amico. Chiedere «posso?» è più semplice e più bello." }
+        { text: "Gli chiedo: «Me lo presti per un po’?»", feedback: "Chiedere è giusto: il giocattolo è suo e può dirti sì o no. Se dice no, la gelosia passa lo stesso." },
+        { text: "Non dico niente: mi allontano e gioco da solo.", feedback: "Allontanarti ti fa stare meglio? Forse l’amico non capisce perché te ne vai: digli che sei un po’ invidioso." }
       ]
     },
     {
@@ -317,8 +317,8 @@
       why: { q: "Perché la rabbia si può imparare a gestire?", a: "Perché la rabbia è un’emozione forte che arriva a tutti. Non è sbagliata: può dirci che qualcosa ci dà fastidio. Ma si può esprimere con le parole invece che con le mani." },
       options: [
         { text: "Respiro e dico: «Mi è dispiaciuto».", feedback: "Respirare e dire la rabbia con le parole: è un modo di farla uscire senza fare male a nessuno." },
-        { text: "Spingo l’amico e gli urlo contro: mi ha rovinato il lavoro.", feedback: "La rabbia è forte. Ma spingere fa male all’amico e non ricostruisce il castello. Prova a dirlo con le parole." },
-        { text: "Sto zitto e tengo la rabbia dentro, ma poi mi passa.", feedback: "Tenere la rabbia dentro fa stare male. Meglio dirla con parole, o chiedere aiuto a un grande." }
+        { text: "Gli urlo: «Mi hai rovinato il castello!» e vado via.", feedback: "Urlare fa uscire la rabbia, ma spaventa l’amico. Respirare e dirlo con calma aiuta a farsi capire." },
+        { text: "Chiedo all’amico di aiutarmi a ricostruire il castello.", feedback: "Chiedere aiuto è un modo per usare le parole invece delle mani: insieme il castello può tornare in piedi." }
       ]
     },
     {
@@ -328,8 +328,8 @@
       why: { q: "Perché chiedere «perché?» fa crescere?", a: "Perché una domanda apre una strada: possiamo cercare una risposta, scoprire che non basta e fare un’altra domanda. Non dobbiamo sapere tutto; possiamo essere curiosi e imparare insieme." },
       options: [
         { text: "Chiedo ancora: «Perché le stelle si vedono solo di notte?»", feedback: "Continua a chiedere! Il filosofo è chi non smette mai di farsi domande." },
-        { text: "Smetto di chiedere: l’adulto si è arrabbiato.", feedback: "L’adulto era stanco, non cattivo. Le domande sono importanti: prova a farle in un altro momento, o a cercare in un libro." },
-        { text: "Dico: «Va bene, tanto non è importante sapere».", feedback: "Invece è importante! Ogni «perché» ti fa scoprire qualcosa di nuovo." }
+        { text: "Aspetto un momento migliore e poi chiedo di nuovo.", feedback: "L’adulto era stanco, non cattivo. Le domande sono importanti: scegliere il momento giusto è saggio." },
+        { text: "Cerco le risposte in un libro o con un’amica.", feedback: "Cercare è già un bel passo! E le domande più grandi, come perché si muore, si fanno anche con un adulto di cui ti fidi." }
       ]
     }
   ];
