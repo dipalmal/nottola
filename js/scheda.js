@@ -32,6 +32,7 @@
     "Pascal": "Blaise_Pascal",
     "Agostino": "Agostino_d%27Ippona",
     "Tommaso d’Aquino": "Tommaso_d%27Aquino",
+    "Tommaso": "Tommaso_d%27Aquino",
     "Locke": "John_Locke",
     "Hume": "David_Hume",
     "Kierkegaard": "S%C3%B8ren_Kierkegaard",
@@ -39,12 +40,18 @@
     "Sartre": "Jean-Paul_Sartre",
     "Hannah Arendt": "Hannah_Arendt",
     "Peter Singer": "Peter_Singer",
+    "Singer": "Peter_Singer",
     "Matthew Lipman": "Matthew_Lipman",
+    "Lipman": "Matthew_Lipman",
     "Ann Margaret Sharp": "Philosophy_for_Children",
     "Zygmunt Bauman": "Zygmunt_Bauman",
     "Bauman": "Zygmunt_Bauman",
     "Eraclito": "Eraclito",
     "Cesare Beccaria": "Cesare_Beccaria",
+    "Beccaria": "Cesare_Beccaria",
+    "Thoreau": "Henry_David_Thoreau",
+    "Gandhi": "Mahatma_Gandhi",
+    "Albert Camus": "Albert_Camus",
     "Sofocle": "Sofocle",
     "Thomas Hobbes": "Thomas_Hobbes",
     "Hobbes": "Thomas_Hobbes",
@@ -218,12 +225,12 @@
     var html = navHtml("miti") +
       '<h1 class="scheda-title">' + esc(M.title || "I miti della filosofia") + '</h1>' +
       '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
-      list.length + ' miti</p>' +
+      list.length + ' domande</p>' +
       '<p class="scheda-legend">' + esc(M.legend || "") + '</p>' +
       '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
       mitiCardsHtml() + footHtml();
     root.innerHTML = html;
-    document.title = "Scheda didattica — I miti della filosofia — Il Gufo Perché";
+    document.title = "Scheda didattica — " + (M.title || "I miti della filosofia") + " — Il Gufo Perché";
     var btn = document.getElementById("printBtn");
     if (btn) btn.addEventListener("click", function () { window.print(); });
   }
