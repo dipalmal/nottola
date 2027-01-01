@@ -83,7 +83,8 @@ window.GUFO_I18N.en = {
         "What would have to happen for your answer to not work?",
         "Who might disagree with you? What would they say?",
         "Does the owl's why change your mind? Why yes or why no?",
-        "What do you learn from this story for our class?aways lets others decide. Sometimes though shouting is the way someone expresses anger." },
+        "What do you learn from this story for our class?"
+      ],
       rulesTitle: "Rules for dialogue",
       rules: [
         "One person speaks at a time.",
@@ -131,7 +132,7 @@ window.GUFO_I18N.en = {
       { band: "media", label: "Middle school" },
       { band: "famiglia", label: "Family" }
     ],
-    license: "The Owl Why is a free educational project with no profit aim. Content and images are under Creative Commons Attribution - Non commercial - Share alike 4.0 (CC BY-NC-SA 4.0); the code under MIT License.",
+    license: "The Owl Why is a free educational project with no profit aim. Content and images are under Creative Commons Attribution - Non commercial - Share alike 4.0 (CC BY-NC-SA 4.0); the code under MIT license.",
     licenseLink: "Read the full license",
     credit: ""
   },
