@@ -8,7 +8,7 @@
       why: { q: "Why is listening like opening a door?", a: "Because whoever listens opens a door: the other can come in with their story. Socrates spent his days asking questions and listening to answers. At the table, without screens, the same happens: you discover things you didn't know." },
       options: [
         { text: "I propose: let's put the phones in a basket for the whole dinner.", feedback: "A rule proposed together gives each their moment to speak. What changes at the table when someone tells a story and finds eyes looking at them?" },
-        { text: "I Keep my phone nearby, but answer whoever speaks.", feedback: "You can follow the conversation even with a phone in hand. Whoever speaks, though, notices if your gaze is elsewhere: what do they see?" },
+        { text: "I keep my phone nearby, but answer whoever speaks.", feedback: "You can follow the conversation even with a phone in hand. Whoever speaks, though, notices if your gaze is elsewhere: what do they see?" },
         { text: "I leave things as they are: everyone does what they want.", feedback: "Everyone is free to choose. What is lost, though, when nobody raises their eyes? And what is gained?" }
       ] },
     { id: "orari", icon: "🏠", theme: "Rules", title: "House rules",
@@ -44,14 +44,15 @@
       why: { q: "How do you stay close to someone who is sad?", a: "Sadness sometimes doesn't ask for solutions, it asks for company. Staying there, without insisting, can tell the other: «you're not alone». That's what the ancients called friendship: a good shared even in silence. Sometimes though you also need to know how to say a word." },
       options: [
         { text: "I sit next to him and say: «I'm here».", feedback: "You offer an open door without forcing: it's a kind way to stay close. Even silence, next to someone, can say something." },
-        { text: "I say something cheerful to distract him.", feedback: "Changing the air can help breathe. Sometimes, though, saying « the other not knowing when. Adding a time turns it into an appointment." }
+        { text: "I say something cheerful to distract him.", feedback: "Changing the air can help breathe. Sometimes, though, saying «it's nothing» switches off what he feels: asking what he needs is another path." },
+        { text: "I leave him alone and text him later.", feedback: "A bit of space can help. What does a message later tell him? And what does today's silence tell him?" }
       ] },
-    { id: "dieci", icon: "⃳", theme: "Time", title: "Ten minutes",
-      situation: "Your little brother asks you to play. You answer: «Not now, I'e busy» He comes back three times.",
+    { id: "dieci", icon: "⏳", theme: "Time", title: "Ten minutes",
+      situation: "Your little brother asks you to play. You answer: «Not now, I'm busy». He comes back three times.",
       question: "How much is the time you give to others worth?",
       why: { q: "How much is the time you give to others worth?", a: "It can't be made or bought: when you give it to someone, you give them a piece of your life. That's why ten attentive minutes can be worth more than an hour distracted. But there are those who think time for others should be longer." },
       options: [
-        { text: "I tell him: «In ten minutes we'll play together: promise»", feedback: "You give him a precise time and keep it: this way he feels important. A short but true time is worth more than a long time promised and not given." },
+        { text: "I tell him: «In ten minutes we'll play together: promise».", feedback: "You give him a precise time and keep it: this way he feels important. A short but true time is worth more than a long time promised and not given." },
         { text: "I say yes, but meanwhile I keep doing other things.", feedback: "Can you be present while doing other things? He notices, though, and risks being disappointed." },
         { text: "I say «not now» and go back to my things, as always.", feedback: "A closed «no» leaves the other not knowing when. Adding a time turns it into an appointment." }
       ] },
