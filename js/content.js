@@ -4,7 +4,7 @@
    Tutto si registra dentro window.GUFO_I18N. */
 window.GUFO_I18N = window.GUFO_I18N || {};
 
-window.GUFO_LANGS = ["it"];
+window.GUFO_LANGS = ["it", "en"];
 
 /* Fasce d'età, dalla più piccola alla più grande, più il sentiero Famiglia. */
 window.GUFO_BANDS = ["5-7", "8-10", "media", "famiglia"];
