@@ -62,11 +62,39 @@ window.GUFO_I18N.it = {
     progressSaveLost: "Non è stato possibile salvare i progressi e nemmeno ripristinare quelli di prima. Ricarica la pagina e controlla i progressi.",
     sheetFeedbackLabel: "Il gufo commenta",
     sheetReflectionTitle: "La mia riflessione",
-    version: "Versione 1.7.43"
+    version: "Versione 1.7.44"
   },
   about: {
     p1: "Il Gufo Perché è un gioco educativo di filosofia ed etica per la scuola. Offre tre sentieri — 5–7 anni, 8–10 anni e scuola media — con 30 domande ciascuno, più un sentiero Famiglia di 10 domande da giocare con un adulto. C’è anche la sezione «I miti della filosofia»: dodici miti antichi con un racconto, un’idea, il perché del gufo e una domanda aperta. Il tono, i dilemmi e le spiegazioni cambiano con l’età: si va dalla condivisione e dalla sincerità dei più piccoli fino a libertà, giustizia, ambiente, social media e identità per i ragazzi.",
     p2: "Non ci sono risposte da imparare a memoria. In ogni tappa si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge «Il perché del gufo»: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Così si allenano ascolto, empatia e pensiero critico.",
+    teacherGuide: {
+      title: "Guida per l’insegnante: una tappa in classe",
+      intro: "Questa è una traccia breve, di circa 30 minuti. Il Gufo Perché non è una comunità di ricerca secondo il metodo Philosophy for Children: è uno stimolo da cui partire. La discussione la conduce l’insegnante, che non spiega la filosofia ma aiuta il gruppo a dire le proprie ragioni.",
+      steps: [
+        { time: "5 min", text: "Scegliete una tappa o un tema. Leggete la situazione ad alta voce e controllate che tutti l’abbiano capita." },
+        { time: "5 min", text: "Ognuno sceglie tra le tre possibilità, anche in silenzio. Poi leggete il commento del gufo e «Il perché del gufo»." },
+        { time: "15 min", text: "Aprite la discussione con le domande qui sotto. L’insegnante fa da facilitatore: dà la parola, chiede «perché?», riporta le idee di chi ha già parlato. Non dice quale risposta è giusta." },
+        { time: "5 min", text: "Chiudete con una domanda aperta: «Che cosa pensate adesso?». Chi vuole può scrivere la sua riflessione sulla scheda stampabile." }
+      ],
+      questionsTitle: "Domande per il gruppo",
+      questions: [
+        "Perché hai scelto questa possibilità? Qual è la tua ragione?",
+        "Qualcuno ha scelto una possibilità diversa? Che cosa l’ha convinto?",
+        "Che cosa dovrebbe succedere perché la tua risposta non vada bene?",
+        "Chi potrebbe essere in disaccordo con te? Che cosa direbbe?",
+        "Il perché del gufo ti fa cambiare idea? Perché sì o perché no?",
+        "Che cosa impari da questa storia per la nostra classe?"
+      ],
+      rulesTitle: "Regole per il dialogo",
+      rules: [
+        "Si parla una persona alla volta.",
+        "Si ascolta fino alla fine, senza interrompere.",
+        "Si chiede «perché?» prima di dire «non sono d’accordo».",
+        "Si può cambiare idea.",
+        "Non ci sono risposte da indovinare: si cercano ragioni."
+      ],
+      note: "Con i più piccoli (5–7 anni) bastano due domande e un tempo più breve. Il sentiero Famiglia propone la stessa traccia con un adulto, a tavola o in macchina."
+    },
     pfcTitle: "Verso la Philosophy for Children",
     pfcIntro: "Vorrei portare il Gufo Perché verso un modello di Philosophy for Children, ispirato al lavoro di Matthew Lipman e Ann Margaret Sharp. Non significa semplicemente aggiungere citazioni filosofiche. Significa costruire un’esperienza nella quale:",
     pfcSteps: [

@@ -185,6 +185,27 @@
   function renderAbout() {
     var a = content.about;
     var html = '<p>' + linkify(a.p1) + '</p><p>' + linkify(a.p2) + '</p>';
+    if (a.teacherGuide && a.teacherGuide.steps) {
+      var g = a.teacherGuide;
+      html += '<h3 class="about-whys-title">' + linkify(g.title || "") + '</h3>';
+      if (g.intro) html += '<p>' + linkify(g.intro) + '</p>';
+      html += '<ol class="about-pfc-steps">';
+      g.steps.forEach(function (step) {
+        html += '<li>' + (step.time ? '<strong>' + escapeHtml(step.time) + '</strong> — ' : '') + linkify(step.text) + '</li>';
+      });
+      html += '</ol>';
+      if (g.questions && g.questions.length) {
+        html += '<p class="about-sheets"><strong>' + escapeHtml(g.questionsTitle || "") + '</strong></p><ul class="about-tips">';
+        g.questions.forEach(function (q) { html += '<li>' + linkify(q) + '</li>'; });
+        html += '</ul>';
+      }
+      if (g.rules && g.rules.length) {
+        html += '<p class="about-sheets"><strong>' + escapeHtml(g.rulesTitle || "") + '</strong></p><ul class="about-tips">';
+        g.rules.forEach(function (r) { html += '<li>' + linkify(r) + '</li>'; });
+        html += '</ul>';
+      }
+      if (g.note) html += '<p>' + linkify(g.note) + '</p>';
+    }
     if (a.pfcSteps && a.pfcSteps.length) {
       html += '<h3 class="about-whys-title">' + linkify(a.pfcTitle || "") + '</h3>' +
         '<p>' + linkify(a.pfcIntro || "") + '</p><ol class="about-pfc-steps">';
