@@ -4,8 +4,14 @@
   "use strict";
 
   var I18N = window.GUFO_I18N || {};
-  var C = I18N.it || {};
-  var M = C.miti || { cards: [] };
+  var STORE_LANG = "gufo-perche-v2";
+  var lang = "it";
+  try {
+    var raw = localStorage.getItem(STORE_LANG);
+    if (raw) { var d = JSON.parse(raw); if (d && d.lang && I18N[d.lang]) lang = d.lang; }
+  } catch (e) { }
+  var C = I18N[lang] || I18N.it || {};
+  var M = C.miti || (I18N.it && I18N.it.miti) || { cards: [] };
   var STORE = "gufo-perche-miti-v1";
   var root = document.getElementById("miti");
   var read = {};
@@ -55,7 +61,52 @@
     "Camus": "Albert_Camus",
     "Omero": "Omero"
   };
-  var NAMES = Object.keys(PHILOSOPHERS).sort(function (a, b) { return b.length - a.length; });
+
+  var PHILOSOPHERS_EN = {
+    "Socrates": "Socrates",
+    "Plato": "Plato",
+    "Aristotle": "Aristotle",
+    "Descartes": "Ren%C3%A9_Descartes",
+    "Kant": "Immanuel_Kant",
+    "Hegel": "Georg_Wilhelm_Friedrich_Hegel",
+    "Leibniz": "Gottfried_Wilhelm_Leibniz",
+    "Epicurus": "Epicurus",
+    "Seneca": "Seneca",
+    "Pascal": "Blaise_Pascal",
+    "Augustine": "Augustine_of_Hippo",
+    "Thomas Aquinas": "Thomas_Aquinas",
+    "Aquinas": "Thomas_Aquinas",
+    "Locke": "John_Locke",
+    "Hume": "David_Hume",
+    "Kierkegaard": "S%C3%B8ren_Kierkegaard",
+    "Simone de Beauvoir": "Simone_de_Beauvoir",
+    "Sartre": "Jean-Paul_Sartre",
+    "Hannah Arendt": "Hannah_Arendt",
+    "Peter Singer": "Peter_Singer",
+    "Singer": "Peter_Singer",
+    "Matthew Lipman": "Matthew_Lipman",
+    "Lipman": "Matthew_Lipman",
+    "Ann Margaret Sharp": "Philosophy_for_Children",
+    "Zygmunt Bauman": "Zygmunt_Bauman",
+    "Bauman": "Zygmunt_Bauman",
+    "Heraclitus": "Heraclitus",
+    "Beccaria": "Cesare_Beccaria",
+    "Cesare Beccaria": "Cesare_Beccaria",
+    "Thoreau": "Henry_David_Thoreau",
+    "Gandhi": "Mahatma_Gandhi",
+    "Albert Camus": "Albert_Camus",
+    "Camus": "Albert_Camus",
+    "Sophocles": "Sophocles",
+    "Thomas Hobbes": "Thomas_Hobbes",
+    "Hobbes": "Thomas_Hobbes",
+    "Ovid": "Ovid",
+    "Protagoras": "Protagoras",
+    "Aeschylus": "Aeschylus",
+    "Hesiod": "Hesiod",
+    "Plutarch": "Plutarch",
+    "Homer": "Homer"
+  };
+  var NAMES = Object.keys(PHILOSOPHERS).concat(Object.keys(PHILOSOPHERS_EN)).sort(function (a, b) { return b.length - a.length; });
   var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
 
   function esc(s) {
@@ -66,10 +117,12 @@
 
   function linkify(text) {
     var safe = esc(text);
+    var map = (lang === "en") ? PHILOSOPHERS_EN : PHILOSOPHERS;
+    var base = (lang === "en") ? "https://en.wikipedia.org/wiki/" : "https://it.wikipedia.org/wiki/";
     return safe.replace(PHILO_RE, function (match, before, name) {
-      if (!Object.prototype.hasOwnProperty.call(PHILOSOPHERS, name)) return match;
-      return before + '<a class="wiki-link" href="https://it.wikipedia.org/wiki/' + PHILOSOPHERS[name] +
-        '" target="_blank" rel="noopener noreferrer" title="' + esc(name) + ' su Wikipedia">' + name + '</a>';
+      if (!Object.prototype.hasOwnProperty.call(map, name)) return match;
+      return before + '<a class="wiki-link" href="' + base + map[name] +
+        '" target="_blank" rel="noopener noreferrer" title="' + esc(name) + ' on Wikipedia">' + name + '</a>';
     });
   }
 
