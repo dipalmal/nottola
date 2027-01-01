@@ -837,6 +837,7 @@
 
     $("replayBtn").addEventListener("click", function () {
       state.choices[state.band] = {};
+      state.reflections[state.band] = {};
       state.current = 0;
       save();
       renderHome();
