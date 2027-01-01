@@ -23,7 +23,7 @@ Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambien
 
 ## Far pensare, non dare voti
 
-I contenuti sono scritti per far riflettere e per esercitare il pensiero, non per verificare risposte. **Che cosa vuol dire «neutro».** La neutralità del gioco è una regola di scrittura, non la promessa che tutte le posizioni si equivalgano. Riguarda il modo in cui il gufo commenta e rilancia: non dà voti, non loda e non boccia. Dove «Il perché del gufo» espone l’idea di un filosofo, la attribuisce e non la presenta come risposta definitiva; in alcune tappe la spiegazione favorisce comunque una risposta, e questo limite è dichiarato nella tabella più sotto. Anche l’idea di un mito è una lettura possibile, non l’unica. Per questo:
+I contenuti sono scritti per far riflettere e per esercitare il pensiero, non per verificare risposte. **Che cosa vuol dire «neutro».** La neutralità del gioco è una regola di scrittura, non la promessa che tutte le posizioni si equivalgano. Riguarda il modo in cui il gufo commenta e rilancia: non dà voti, non loda e non boccia. Dove «Il perché del gufo» espone l’idea di un filosofo, la attribuisce e non la presenta come risposta definitiva. La domanda del perché resta aperta e la spiegazione presenta più di una lettura: anche quando un’idea è condivisa da molti, dice che altri la pensano diversamente e lascia l’ultima parola a chi legge. Anche l’idea di un mito è una lettura possibile, non l’unica. Per questo:
 
 - **Nessuna risposta è bocciata.** Ogni possibilità riceve un commento neutro (`feedback`): spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non ci sono lodi, rimproveri né verdetti.
 - **Almeno due possibilità sono sostenibili.** Nei dilemmi importanti almeno due opzioni sono posizioni difendibili, di lunghezza simile; nessuna è scritta come caricatura da scartare subito. «Il perché del gufo» resta aperto e non chiude la domanda.
@@ -62,7 +62,7 @@ La P4C è il metodo messo a punto da Lipman e Sharp: la classe diventa una «com
 | Cosa il gioco riprende | Cosa non riprende |
 |---|---|
 | **Lo stimolo concreto.** Si parte da situazioni e dilemmi vicini alla vita dei bambini, non da definizioni astratte. | **L’agenda degli alunni.** Le 30 domande di ogni sentiero sono scritte dagli autori e si scelgono per tema. Il bambino non formula la sua domanda filosofica. |
-| **La filosofia come domanda.** «Non ci sono risposte da imparare a memoria»; al centro ci sono il «perché?» e le buone ragioni. Ogni scelta riceve una spiegazione. | **La ricerca aperta.** Si sceglie tra tre opzioni: la struttura resta da quiz. La domanda è già data, e in varie tappe la spiegazione favorisce una risposta. |
+| **La filosofia come domanda.** «Non ci sono risposte da imparare a memoria»; al centro ci sono il «perché?» e le buone ragioni. Ogni scelta riceve una spiegazione. | **La ricerca aperta.** Si sceglie tra tre opzioni: la struttura resta da quiz. La domanda è già data. |
 | **Le dimensioni del pensare.** Il gioco tocca il pensiero critico (ragioni, punti di vista) e quello «curante» (empatia, rispetto, cura); i miti aggiungono un po’ di immaginazione. | **La comunità di ricerca.** Si gioca da soli su un dispositivo: nessun dialogo tra pari, nessuno costruisce sulle idee dell’altro, nessuna regola del dialogo costruita insieme. «Ascolto» ed «empatia» sono temi, non esperienze vissute. |
 | **La progressione per età** (5–7, 8–10, media) e l’uso di storie (i miti), come nei materiali P4C. | **Il ruolo del facilitatore.** L’adulto ha solo una traccia breve (tempi, domande per il gruppo, regole del dialogo), non una formazione né una guida completa per condurre la discussione. Nessun romanzo con personaggi che dialogano, nessun esercizio di logica (esempi e controesempi). |
 | **Il bambino al centro.** La riflessione personale finale («E tu, cosa ne pensi adesso?») e la consegna di non dover cambiare idea. Il sentiero «Insieme» e i consigli a genitori e insegnanti suggeriscono l’adulto come compagno di ricerca. | **Il pensiero che nasce dal gruppo.** «Il perché del gufo» porta l’idea di un filosofo dall’alto; in P4C i concetti nascono dalla discussione. La stella di partecipazione e il finale sono un piccolo premio estraneo alla P4C. La riflessione resta privata e non c’è autovalutazione del percorso. |
@@ -132,13 +132,14 @@ I miti stanno in `js/content.it.miti.js`: ogni voce ha `id`, `icon`, `theme`, `b
 Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
 
 - `id` (unico nella fascia), `icon`, `theme`, `title`, `situation`, `question`;
-- `why`: `{ q, a }`, la domanda del perché e la sua spiegazione (deve iniziare con «Perché»);
+- `why`: `{ q, a }`, la domanda del perché e la sua spiegazione: la domanda è aperta e non contiene già la risposta; la spiegazione non chiude la questione;
 - `options`: tre voci con `text` e `feedback` (senza campo `stars`).
 
 Regole per i testi:
 
 - Ogni `feedback` resta neutro: spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non mettere lodi, rimproveri, verdetti né «giusto»/«sbagliato», e non bocciare una scelta.
 - In ogni dilemma almeno due possibilità devono essere davvero difendibili: niente opzioni scritte per essere scartate subito.
+- «Il perché del gufo» non favorisce una risposta: la domanda del perché resta aperta e la spiegazione presenta più di una lettura, senza verdetto. Se un’idea è condivisa da molti, dillo e aggiungi che altri la pensano diversamente.
 - Ogni filosofo citato in `why.a` o in un `feedback` deve contribuire al ragionamento con la sua idea: se il nome si può togliere senza cambiare nulla, va tolto.
 - **Ogni filosofo o pensatore citato nei testi deve avere un link a Wikipedia in italiano.** I nomi sono nella mappa `PHILOSOPHERS` di `js/app.js` (gioco e finestra informativa), di `js/miti.js` (sezione Miti) e di `js/scheda.js` (schede stampabili). Se aggiungi un nome, aggiungilo in tutte e tre le mappe e controlla che la voce di `it.wikipedia.org` esista. Ann Margaret Sharp rimanda a `Philosophy_for_Children` perché non ha una voce propria. I personaggi dei miti (Teseo, Arianna, Icaro, Dedalo, Pandora, Narciso, Cassandra, Sisifo, Gige) e i titoli delle opere non si linkano.
 - Non aggiungere a un’opzione il campo `stars`: la stella segna solo che la tappa è stata fatta e la assegna il gioco. Non ci sono stelle per la riflessione né ranghi.
