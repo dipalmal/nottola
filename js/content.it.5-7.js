@@ -6,7 +6,7 @@
       id: "gioco", icon: "🧸", theme: "Condividere", title: "Il camioncino",
       situation: "Stai giocando con il tuo camioncino. Un bambino si avvicina e dice: «Posso giocare anch’io?»",
       question: "Si può giocare insieme con un solo giocattolo?",
-      why: { q: "Che cosa vuol dire condividere?", a: "A volte giocare insieme rende il gioco più divertente; altre volte si può avere voglia di giocare da soli. Aristotele pensava che l’amicizia fosse importante perché con un amico condividiamo esperienze e impariamo a conoscerci. Anche rispettare il desiderio dell’altro può far parte dell’amicizia. Che cosa cambia per te?" },
+      why: { q: "Che cosa vuol dire condividere?", a: "A volte giocare insieme rende il gioco più divertente; altre volte si può avere voglia di giocare da soli. Aristotele pensava che l’amicizia fosse importante perché con un amico condividiamo esperienze e impariamo a conoscerci. Anche rispettare il desiderio dell’altro può far parte dell’amicizia." },
       options: [
         { text: "Sì, giochiamo insieme.", feedback: "Giocare insieme è una scelta: si sta in due e il gioco può diventare un altro gioco. Che cosa cambia per te?" },
         { text: "No, adesso gioco da solo: il camioncino è mio.", feedback: "Il camioncino è tuo, e puoi dirlo. Che cosa fa il bambino che resta lì? Come si sente?" },
@@ -17,7 +17,7 @@
       id: "scusa", icon: "🩹", theme: "Scusa", title: "Senza volere",
       situation: "Correndo in cortile spingi Marco senza volere. Marco cade e si fa male al ginocchio.",
       question: "Che cosa fa un buon amico quando sbaglia?",
-      why: { q: "Che cosa cambia quando diciamo «scusa»?", a: "Dire «scusa» può dire all’altro: «mi dispiace per te». Non cancella il male, ma fa sapere che ci tieni. Una ferita può guarire meglio se qualcuno si ferma accanto. A volte, però, una parola da sola non basta: contano anche i gesti. Che cosa pensi?" },
+      why: { q: "Che cosa cambia quando diciamo «scusa»?", a: "Dire «scusa» può dire all’altro: «mi dispiace per te». Non cancella il male, ma fa sapere che ci tieni. Una ferita può guarire meglio se qualcuno si ferma accanto. A volte, però, una parola da sola non basta: contano anche i gesti." },
       options: [
         { text: "Vado da Marco, lo aiuto ad alzarsi e dico: «Scusa, non volevo».", feedback: "Fermarsi, aiutare e dire «scusa»: Marco capisce che ti dispiace. La parola ripara un pezzo del male." },
         { text: "Lo aiuto ad alzarsi, ma non dico «scusa»: non l’ho fatto apposta.", feedback: "Aiutarlo è già un gesto. Dire «scusa» non è ammettere una colpa: è dire che ti dispiace per lui." },
@@ -28,7 +28,7 @@
       id: "verita", icon: "🍵", theme: "Verità", title: "La tazza rotta",
       situation: "Sei in cucina e la tazza preferita della nonna cade dal tavolo. Si rompe. Nessuno ti ha visto.",
       question: "Si può dire sempre la verità?",
-      why: { q: "Che cosa succede quando si dice la verità?", a: "Chi dice la verità può aiutare gli altri a vedere chiaro. Una bugia è come una tenda tirata: sembra comoda, ma dentro resta buio. Però dire la verità può essere difficile, e a volte si ha paura delle conseguenze. Che cosa faresti tu?" },
+      why: { q: "Che cosa succede quando si dice la verità?", a: "Chi dice la verità può aiutare gli altri a vedere chiaro. Una bugia è come una tenda tirata: sembra comoda, ma dentro resta buio. Però dire la verità può essere difficile, e a volte si ha paura delle conseguenze." },
       options: [
         { text: "Vado dalla nonna e dico: «Scusa, ho rotto io la tazza».", feedback: "Dire la verità è coraggioso. La nonna sarà triste per la tazza, ma saprà che può fidarsi di te." },
         { text: "Metto i pezzi in un cassetto: non lo dico e aspetto.", feedback: "La tazza rotta resta un segreto. Che cosa succede quando la nonna la cerca?" },
@@ -39,7 +39,7 @@
       id: "fila", icon: "🛝", theme: "Pazienza", title: "La fila all’altalena",
       situation: "C’è una fila per l’altalena. Tu sei l’ultimo e vorresti tanto andare per primo. Un amico ti dice: «Passa davanti, tanto non ti vede nessuno».",
       question: "Perché si deve aspettare il proprio turno?",
-      why: { q: "La fila è giusta? Per chi?", a: "La fila dà a tutti lo stesso tempo: chi arriva prima passa prima. Se tutti passassero davanti, nessuno arriverebbe mai. Per qualcuno, però, aspettare è più difficile che per altri. Aspettare può essere un modo di pensare anche agli altri. Che cosa ne pensi?" },
+      why: { q: "La fila è giusta? Per chi?", a: "La fila dà a tutti lo stesso tempo: chi arriva prima passa prima. Se tutti passassero davanti, nessuno arriverebbe mai. Per qualcuno, però, aspettare è più difficile che per altri. Aspettare può essere un modo di pensare anche agli altri." },
       options: [
         { text: "Rispetto la fila e aspetto il mio turno.", feedback: "Aspettare è difficile, ma la fila dà a tutti lo stesso tempo. Quando tocca a te, l’altalena è ancora più bella." },
         { text: "Chiedo a chi è davanti: «Posso passare un attimo? Poi torno al mio posto».", feedback: "Chiedere è diverso dal passare di nascosto. Forse ti dicono sì, forse no: la risposta fa parte del gioco." },
@@ -50,7 +50,7 @@
       id: "buio", icon: "🌙", theme: "Coraggio", title: "La luce accesa",
       situation: "È sera e devi andare in camera tua. Il corridoio è buio e tu hai un po’ paura.",
       question: "Che cosa aiuta a essere coraggiosi?",
-      why: { q: "Che cosa aiuta ad affrontare la paura?", a: "Avere coraggio non significa non provare paura. A volte significa affrontarla; altre volte significa chiedere aiuto o fermarsi perché c’è un pericolo. Il coraggio non è fare finta di niente: è capire che cosa vale la pena fare. Per te, che cosa aiuta?" },
+      why: { q: "Che cosa aiuta ad affrontare la paura?", a: "Avere coraggio non significa non provare paura. A volte significa affrontarla; altre volte significa chiedere aiuto o fermarsi perché c’è un pericolo. Il coraggio non è fare finta di niente: è capire che cosa vale la pena fare." },
       options: [
         { text: "Chiedo: «Mamma, puoi lasciare la luce del corridoio accesa?»", feedback: "Chiedere aiuto non toglie il coraggio: è un modo di affrontare la paura. Così il buio fa meno paura." },
         { text: "Vado nel buio e non dico niente a nessuno.", feedback: "Andare nel buio senza dirlo è un piccolo atto di coraggio. Ma tenere la paura dentro non è bello: parlarne aiuta." },
@@ -61,7 +61,7 @@
       id: "gattino", icon: "🐱", theme: "Cura", title: "Il gattino al parco",
       situation: "Al parco trovi un gattino piccolo, solo, che miagola. Non si vede nessuno intorno.",
       question: "Che cosa si fa per un animale solo?",
-      why: { q: "Che cosa serve a un animale piccolo?", a: "Un gattino solo non sa trovare da mangiare e ha paura. Prendersi cura di chi è più piccolo si chiama «cura». Anche gli animali provano sentimenti, come noi. C’è chi pensa che occuparsene sia un dovere e chi lo fa per affetto: tu che cosa pensi?" },
+      why: { q: "Che cosa serve a un animale piccolo?", a: "Un gattino solo non sa trovare da mangiare e ha paura. Prendersi cura di chi è più piccolo si chiama «cura». Anche gli animali provano sentimenti, come noi. C’è chi pensa che occuparsene sia un dovere e chi lo fa per affetto." },
       options: [
         { text: "Chiamo un adulto e resto vicino al gattino finché arriva.", feedback: "Chiamare un adulto aiuta il gattino e protegge anche te. Restare vicini gli fa sentire che non è solo." },
         { text: "Lo porto a casa senza dire niente.", feedback: "Vuoi bene al gattino, si vede. Ma un gattino ha bisogno di cure e di cibo: parla con i tuoi genitori." },
@@ -72,7 +72,7 @@
       id: "fiore", icon: "🌷", theme: "Natura", title: "Il fiore del giardino",
       situation: "Passeggi in un giardino pieno di fiori bellissimi. Vorresti portarne uno a casa.",
       question: "I fiori del giardino si possono cogliere?",
-      why: { q: "Di chi sono i fiori di un giardino?", a: "Un giardino pubblico è un regalo per tutti: chi lo cura e chi lo guarda. Se ognuno cogliesse un fiore, in un giorno il giardino sarebbe vuoto. Ma c’è chi pensa che un fiore colto possa fare piacere a qualcuno. Anche le piante sono vive. Tu che cosa faresti?" },
+      why: { q: "Di chi sono i fiori di un giardino?", a: "Un giardino pubblico è un regalo per tutti: chi lo cura e chi lo guarda. Se ognuno cogliesse un fiore, in un giorno il giardino sarebbe vuoto. Ma c’è chi pensa che un fiore colto possa fare piacere a qualcuno. Anche le piante sono vive." },
       options: [
         { text: "Lascio il fiore: è bello lì, e tutti possono vederlo.", feedback: "Un fiore lasciato lì fa felici tutte le persone che passano. Che cosa sarebbe il giardino se ognuno cogliesse il suo?" },
         { text: "Chiedo alla mamma: «Posso coglierne uno per lei?»", feedback: "Chiedere è meglio che nascondersi. Ma il giardino è di tutti: la risposta può essere no." },
@@ -83,7 +83,7 @@
       id: "aiutare", icon: "👟", theme: "Rispetto", title: "La compagna che vuole fare da sola",
       situation: "Una compagna ha un piede fasciato e sta provando ad allacciarsi le scarpe. Ci mette tanto. Tu potresti farlo in un attimo.",
       question: "Si può aiutare qualcuno senza chiedergli se vuole?",
-      why: { q: "Aiutare subito o chiedere prima? Che cosa cambia?", a: "Aiutare può essere gentile, ma decidere al posto dell’altro è diverso. Chiedere lascia all’altro la scelta di dire sì o no: questa si chiama «autonomia». La gentilezza aiuta, il rispetto chiede prima. A volte, però, l’altro ha fretta o non può rispondere: che cosa fai allora?" },
+      why: { q: "Aiutare subito o chiedere prima? Che cosa cambia?", a: "Aiutare può essere gentile, ma decidere al posto dell’altro è diverso. Chiedere lascia all’altro la scelta di dire sì o no: questa si chiama «autonomia». La gentilezza aiuta, il rispetto chiede prima. A volte, però, l’altro ha fretta o non può rispondere." },
       options: [
         { text: "Le allaccio subito le scarpe, senza dire niente.", feedback: "Farlo in un attimo aiuta, ma decidere per lei non è la stessa cosa che chiedere. Forse lei vuole provare da sola." },
         { text: "Aspetto e le chiedo: «Vuoi una mano?»", feedback: "Chiedere prima lascia a lei la scelta: se dice sì la aiuti, se dice no rispetti la sua voglia di fare da sola." },
@@ -94,7 +94,7 @@
       id: "piccolo", icon: "🚲", theme: "Solidarietà", title: "Il bambino al parco",
       situation: "Un bambino più piccolo di te cade dalla bicicletta e piange. I tuoi amici ridono.",
       question: "Che cosa fai quando qualcuno più piccolo ha bisogno?",
-      why: { q: "Che cosa vuol dire prendersi cura di chi è più piccolo?", a: "Chi è più piccolo ha bisogno di più aiuto. Prendersi cura dei più piccoli si chiama «solidarietà». Una comunità può essere giusta quando protegge i più deboli, ma anche chiedere aiuto a volte è difficile. Che cosa pensi?" },
+      why: { q: "Che cosa vuol dire prendersi cura di chi è più piccolo?", a: "Chi è più piccolo ha bisogno di più aiuto. Prendersi cura dei più piccoli si chiama «solidarietà». Una comunità può essere giusta quando protegge i più deboli, ma anche chiedere aiuto a volte è difficile." },
       options: [
         { text: "Mi avvicino, lo aiuto ad alzarsi e chiedo se sta bene.", feedback: "Avvicinarsi e chiedere se sta bene: il bambino capisce di non essere solo. Ed è un gesto che puoi fare anche quando i tuoi amici ridono." },
         { text: "Resto con i miei amici: non rido, ma non mi muovo.", feedback: "Non ridere è già qualcosa. Il bambino però è a terra: basta una mano per fare la differenza." },
@@ -105,7 +105,7 @@
       id: "nuovo", icon: "👋", theme: "Accogliere", title: "Il bambino nuovo",
       situation: "In classe arriva un bambino che parla un po’ diversamente e non conosce nessuno.",
       question: "Che cosa fa nascere un’amicizia nuova?",
-      why: { q: "Che cosa porta un amico nuovo?", a: "Ogni persona porta un mondo: parole, giochi, sapori che non conosci. Chi arriva nuovo ha un po’ di paura. Un sorriso è il primo passo per diventare amici. A volte anche stare da soli va bene: che cosa ne pensi tu?" },
+      why: { q: "Che cosa porta un amico nuovo?", a: "Ogni persona porta un mondo: parole, giochi, sapori che non conosci. Chi arriva nuovo ha un po’ di paura. Un sorriso è il primo passo per diventare amici. A volte anche stare da soli va bene." },
       options: [
         { text: "Gli vado vicino e gli dico: «Ciao, giochiamo insieme?»", feedback: "Con un sorriso il bambino nuovo si sente meno solo. Un invito è una piccola porta aperta." },
         { text: "Lo guardo da lontano, senza dire niente.", feedback: "Aspettare va bene. Il primo passo però è il più importante: il bambino nuovo ha più paura di te." },
@@ -116,7 +116,7 @@
       id: "regalo", icon: "🎁", theme: "Generosità", title: "Il disegno per la nonna",
       situation: "Hai fatto un disegno bellissimo. È il tuo preferito, e domani è il compleanno della nonna.",
       question: "Che cosa rende bello un regalo?",
-      why: { q: "Che cosa rende speciale un regalo?", a: "Un regalo può dire all’altro: «ho pensato a te». Non conta quanto costa: conta il cuore. I filosofi chiamano «generosità» la gioia di dare qualcosa di proprio. Ma a volte un regalo fatto in fretta dice meno di un gesto semplice. Che cosa ne pensi?" },
+      why: { q: "Che cosa rende speciale un regalo?", a: "Un regalo può dire all’altro: «ho pensato a te». Non conta quanto costa: conta il cuore. I filosofi chiamano «generosità» la gioia di dare qualcosa di proprio. Ma a volte un regalo fatto in fretta dice meno di un gesto semplice." },
       options: [
         { text: "Lo regalo alla nonna: le farà tanta festa!", feedback: "Regalare una cosa che ami è un gesto grande: la nonna lo metterà in un posto speciale." },
         { text: "Lo tengo per me: è troppo bello per darlo via.", feedback: "Ti piace tanto, si capisce. A volte regalare una cosa che ci piace fa ancora più felici." },
@@ -138,7 +138,7 @@
       id: "torta", icon: "🍬", theme: "Giustizia", title: "La caramella divisa",
       situation: "Hai una caramella grande e un amico ne vorrebbe un pezzo. Non ce n’è un’altra.",
       question: "Come si divide una cosa buona?",
-      why: { q: "Come si divide una cosa buona?", a: "Dividere a metà è un modo semplice per trattare entrambi allo stesso modo. Ma la giustizia non è sempre soltanto fare parti uguali: a volte bisogna capire che cosa serve a ciascuno. Per te qual è il modo migliore?" },
+      why: { q: "Come si divide una cosa buona?", a: "Dividere a metà è un modo semplice per trattare entrambi allo stesso modo. Ma la giustizia non è sempre soltanto fare parti uguali: a volte bisogna capire che cosa serve a ciascuno." },
       options: [
         { text: "La divido a metà con l’amico.", feedback: "Dividere a metà è la prima regola di giustizia che si impara da piccoli: per me e per te lo stesso." },
         { text: "Me la mangio tutta: è la mia caramella.", feedback: "La caramella è tua, puoi mangiarla. Mangiarla davanti a lui senza dire niente, però, può farlo sentire poco importante." },
@@ -149,7 +149,7 @@
       id: "nonso", icon: "🙋", theme: "Imparare", title: "La domanda della maestra",
       situation: "La maestra chiede: «Che cosa vuol dire questa parola?» Tu non lo sai. Un compagno ti sussurra una risposta, ma tu non sei sicuro che sia giusta.",
       question: "È una vergogna dire «non lo so»?",
-      why: { q: "Che cosa succede quando diciamo «non lo so»?", a: "Nessuno sa tutto. Chi dice «non lo so» può imparare; chi finge di sapere resta fermo. Anche il filosofo Socrate diceva: «So di non sapere». Però a volte dire «non lo so» può imbarazzare. A te che cosa fa sentire?" },
+      why: { q: "Che cosa succede quando diciamo «non lo so»?", a: "Nessuno sa tutto. Chi dice «non lo so» può imparare; chi finge di sapere resta fermo. Anche il filosofo Socrate diceva: «So di non sapere». Però a volte dire «non lo so» può imbarazzare." },
       options: [
         { text: "Alzo la mano e dico: «Non lo so, ma voglio impararlo».", feedback: "Chi dice «non lo so» può imparare. È il segreto dei piccoli filosofi!" },
         { text: "Rispondo: «Forse è così» e ripeto quello che ha detto il compagno.", feedback: "Rispondere senza capire non ti fa crescere. La prossima volta chiedi: «Me lo spieghi?»" },
@@ -160,7 +160,7 @@
       id: "squadra", icon: "⚽", theme: "Squadra", title: "Passare la palla",
       situation: "State giocando a calcio. Il compagno di squadra è libero e tu hai la palla. Se tiri tu, forse fai gol.",
       question: "Perché si passa la palla ai compagni?",
-      why: { q: "Perché si passa la palla ai compagni?", a: "In una squadra si vince insieme: nessuno è più importante degli altri. Passare la palla vuol dire fidarsi degli altri. Ma a volte si vuole fare da soli per essere protagonisti. Che cosa pensi?" },
+      why: { q: "Perché si passa la palla ai compagni?", a: "In una squadra si vince insieme: nessuno è più importante degli altri. Passare la palla vuol dire fidarsi degli altri. Ma a volte si vuole fare da soli per essere protagonisti." },
       options: [
         { text: "Passo la palla al compagno che è libero.", feedback: "Passare la palla vuol dire fidarsi: l’amico ricorderà che ti sei fidato di lui." },
         { text: "Tiro io: voglio fare gol!", feedback: "Ti piace segnare, è normale. A volte però un gol fatto in due è ancora più bello." },
@@ -193,7 +193,7 @@
       id: "cane", icon: "🐶", theme: "Rispetto", title: "Il cane al guinzaglio",
       situation: "Al parco vedi un cane con il guinzaglio. È tanto carino e vorresti accarezzarlo, ma il padrone è lontano.",
       question: "Si può accarezzare un cane senza chiedere?",
-      why: { q: "Che cosa serve per accarezzare un cane?", a: "Ogni cane ha il suo carattere, e sta a chi lo conosce decidere. Chiedere «posso?» è un segno di rispetto: per il cane, per il padrone e anche per te. A volte, però, un cane conosciuto è felice di una carezza senza tante domande. Che cosa ne pensi?" },
+      why: { q: "Che cosa serve per accarezzare un cane?", a: "Ogni cane ha il suo carattere, e sta a chi lo conosce decidere. Chiedere «posso?» è un segno di rispetto: per il cane, per il padrone e anche per te. A volte, però, un cane conosciuto è felice di una carezza senza tante domande." },
       options: [
         { text: "Chiedo al padrone: «Posso accarezzarlo?»", feedback: "Chiedere il permesso è un segno di rispetto per il cane, per il padrone e anche per te." },
         { text: "Mi avvicino piano e allungo la mano.", feedback: "Avvicinarsi piano è gentile, ma un cane che non conosci può avere paura. Chiedere al padrone è sempre il primo passo." },
@@ -237,7 +237,7 @@
       id: "disegno", icon: "🎨", theme: "Sincerità", title: "Il disegno dell’amico",
       situation: "Un tuo amico ti mostra un disegno a cui tiene molto. A te non piace.",
       question: "È sempre giusto dire quello che si pensa?",
-      why: { q: "Sincerità e gentilezza vanno sempre d’accordo?", a: "Dire la verità non vuol dire dirla nel modo più duro. La sincerità dice quello che pensi; la gentilezza sceglie come dirlo; il rispetto guarda l’altra persona. Kant diceva di trattare ogni persona come un fine, non come un mezzo: avere cura di chi ascolta, anche quando la verità è scomoda. Per te, quando è meglio dire tutto e quando è meglio aspettare?" },
+      why: { q: "Sincerità e gentilezza vanno sempre d’accordo?", a: "Dire la verità non vuol dire dirla nel modo più duro. La sincerità dice quello che pensi; la gentilezza sceglie come dirlo; il rispetto guarda l’altra persona. Kant diceva di trattare ogni persona come un fine, non come un mezzo: avere cura di chi ascolta, anche quando la verità è scomoda." },
       options: [
         { text: "Gli dici: «È bellissimo!»", feedback: "Vuoi fargli piacere, e la gentilezza conta. Ma lui non sa che cosa pensi davvero: che cosa succede se lo scopre?" },
         { text: "Gli dici sinceramente che non ti piace.", feedback: "La sincerità è un valore: dici quello che pensi. A volte però la verità detta così fa male: come si sente lui?" },
@@ -248,7 +248,7 @@
       id: "spesa", icon: "🛍️", theme: "Gentilezza", title: "La busta della signora",
       situation: "Una signora anziana cammina con una busta pesante della spesa e si ferma a riposare. Tu stai andando al parco.",
       question: "Che cosa si fa quando qualcuno è in difficoltà?",
-      why: { q: "Che cosa spinge ad aiutare chi è in difficoltà?", a: "Aiutare è un gesto di gentilezza che può fare bene a chi riceve e a chi dona. Chi aiuta può pensare che un giorno anche noi avremo bisogno di aiuto. I filosofi chiamano «solidarietà» questo legame. Ma si può anche scegliere di non aiutare: che cosa pensi?" },
+      why: { q: "Che cosa spinge ad aiutare chi è in difficoltà?", a: "Aiutare è un gesto di gentilezza che può fare bene a chi riceve e a chi dona. Chi aiuta può pensare che un giorno anche noi avremo bisogno di aiuto. I filosofi chiamano «solidarietà» questo legame. Ma si può anche scegliere di non aiutare." },
       options: [
         { text: "Mi fermo e chiedo a mamma o papà di aiutarla a portare la busta.", feedback: "Un bambino da solo non deve aiutare un estraneo: chiamare un adulto è il modo sicuro per fare una cosa gentile." },
         { text: "Le sorrido e continuo verso il parco.", feedback: "Un sorriso è gentile. La signora, però, è ferma con la busta pesante: chiedere a un adulto di aiutarla è un passo in più." },
@@ -270,7 +270,7 @@
       id: "regola", icon: "🏫", theme: "Regole", title: "La regola del cortile",
       situation: "Nel cortile della scuola c’è una regola nuova: «Dopo il campanello si usano solo i palloni». Tu vorresti disegnare con il gesso.",
       question: "Le regole si possono cambiare?",
-      why: { q: "Si può cambiare una regola? Come?", a: "Le regole servono a organizzare la vita insieme, ma non per questo sono tutte perfette. Possiamo chiederci a che cosa servono, chi proteggono e se trattano tutti in modo giusto. Discutere una regola è diverso dall’ignorarla di nascosto. Per te, quando una regola va cambiata?" },
+      why: { q: "Si può cambiare una regola? Come?", a: "Le regole servono a organizzare la vita insieme, ma non per questo sono tutte perfette. Possiamo chiederci a che cosa servono, chi proteggono e se trattano tutti in modo giusto. Discutere una regola è diverso dall’ignorarla di nascosto." },
       options: [
         { text: "Rispetti la regola e disegni in classe, più tardi.", feedback: "Rispettare la regola aiuta tutti a giocare. Ma ti sei chiesto perché quella regola esiste?" },
         { text: "Disegni lo stesso: nessuno si fa male con il gesso.", feedback: "Forse nessuno si fa male, ma la regola è per tutti. Se ognuno la salta, il cortile diventa un caos." },
@@ -303,7 +303,7 @@
       id: "gol", icon: "🥅", theme: "Lealtà", title: "Il gol dell’arbitro",
       situation: "Durante la partita l’arbitro sbaglia e dà un gol alla tua squadra, anche se il pallone non è entrato. I tuoi compagni esultano.",
       question: "Quando si vince ingiustamente, che cosa si fa?",
-      why: { q: "Vincere in modo onesto: che cosa cambia?", a: "Una vittoria ingiusta può lasciare un sapore amaro: forse non è vera. La lealtà e l’onestà sono due valori: a volte si scontrano, e bisogna scegliere. Proprio questo è un dilemma. Tu che cosa faresti?" },
+      why: { q: "Vincere in modo onesto: che cosa cambia?", a: "Una vittoria ingiusta può lasciare un sapore amaro: forse non è vera. La lealtà e l’onestà sono due valori: a volte si scontrano, e bisogna scegliere. Proprio questo è un dilemma." },
       options: [
         { text: "Lo dici all’arbitro: il gol non c’è.", feedback: "Dici la verità e rinunci a un vantaggio: sei onesto. Forse perdi la partita, ma i compagni sanno che possono fidarsi di te." },
         { text: "Stai zitto: il gol è a nostro favore.", feedback: "Tieni il vantaggio per la squadra: la lealtà conta. Ma sai che quella vittoria non è vera." },
@@ -314,7 +314,7 @@
       id: "rabbia", icon: "🧱", theme: "Emozioni", title: "La rabbia",
       situation: "Il tuo castello di mattoncini crolla perché un amico lo tocca. Ti senti esplodere dalla rabbia.",
       question: "Che cosa si può fare quando arriva la rabbia?",
-      why: { q: "Che cosa si può fare quando arriva la rabbia?", a: "La rabbia è un’emozione forte che arriva a tutti. Non è sbagliata: può dirci che qualcosa ci dà fastidio. Si può esprimere con le parole invece che con le mani. C’è chi preferisce aspettare che passi e chi vuole parlarne subito: tu che cosa fai?" },
+      why: { q: "Che cosa si può fare quando arriva la rabbia?", a: "La rabbia è un’emozione forte che arriva a tutti. Non è sbagliata: può dirci che qualcosa ci dà fastidio. Si può esprimere con le parole invece che con le mani. C’è chi preferisce aspettare che passi e chi vuole parlarne subito." },
       options: [
         { text: "Respiro e dico: «Mi è dispiaciuto».", feedback: "Respirare e dire la rabbia con le parole: è un modo di farla uscire senza fare male a nessuno." },
         { text: "Gli urlo: «Mi hai rovinato il castello!» e vado via.", feedback: "Urlare fa uscire la rabbia, ma spaventa l’amico. Respirare e dirlo con calma aiuta a farsi capire." },
@@ -325,7 +325,7 @@
       id: "perche", icon: "✨", theme: "Curiosità", title: "I perché",
       situation: "Stai guardando il cielo e chiedi: «Perché il cielo è azzurro? Perché le stelle si vedono di notte? Perché si muore?» Un adulto ti dice: «Basta domande!»",
       question: "Perché le domande sono così importanti?",
-      why: { q: "Che cosa succede quando facciamo una domanda?", a: "Una domanda apre una strada: possiamo cercare una risposta, scoprire che non basta e fare un’altra domanda. A volte le domande restano senza risposta, e va bene così. Non dobbiamo sapere tutto; possiamo essere curiosi e imparare insieme. Qual è una domanda che ti piace fare?" },
+      why: { q: "Che cosa succede quando facciamo una domanda?", a: "Una domanda apre una strada: possiamo cercare una risposta, scoprire che non basta e fare un’altra domanda. A volte le domande restano senza risposta, e va bene così. Non dobbiamo sapere tutto; possiamo essere curiosi e imparare insieme." },
       options: [
         { text: "Chiedo ancora: «Perché le stelle si vedono solo di notte?»", feedback: "Continua a chiedere! Il filosofo è chi non smette mai di farsi domande." },
         { text: "Aspetto un momento migliore e poi chiedo di nuovo.", feedback: "L’adulto era stanco, non cattivo. Le domande sono importanti: scegliere il momento giusto è saggio." },
