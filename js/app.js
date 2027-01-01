@@ -11,10 +11,10 @@
   var state = {
     lang: DEFAULT_LANG,
     sound: true,
-    band: null,
-    theme: null,
-    choices: {},
-    reflections: {},
+    band: null,    // fascia scelta: "5-7" | "8-10" | "media" | "famiglia"
+    theme: null,   // tema scelto dentro la fascia (null = tutte le domande)
+    choices: {},   // { fascia: { cardId: optionIndex } }
+    reflections: {}, // { fascia: { cardId: testo } }
     current: 0,
     deferredPrompt: null
   };
@@ -22,22 +22,33 @@
   var content = null;
   var audioCtx = null;
 
+  /* ---------- utilità ---------- */
+
   function $(id) { return document.getElementById(id); }
 
   function t(key) {
     return (content && content.ui && content.ui[key]) || I18N[DEFAULT_LANG].ui[key] || key;
   }
 
-  function bandMeta(key) { return (content.bands && content.bands[key]) || {}; }
-  function isBand(key) { return BANDS.indexOf(key) !== -1 && content.bands && content.bands[key]; }
+  function bandMeta(key) {
+    return (content.bands && content.bands[key]) || {};
+  }
+
+  function isBand(key) {
+    return BANDS.indexOf(key) !== -1 && content.bands && content.bands[key];
+  }
 
   function save() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
-        lang: state.lang, sound: state.sound, band: state.band, theme: state.theme,
-        choices: state.choices, reflections: state.reflections
+        lang: state.lang,
+        sound: state.sound,
+        band: state.band,
+        theme: state.theme,
+        choices: state.choices,
+        reflections: state.reflections
       }));
-    } catch (e) { }
+    } catch (e) { /* localStorage non disponibile: si gioca comunque */ }
   }
 
   function load() {
@@ -61,14 +72,21 @@
           });
         }
       }
-    } catch (e) { }
+    } catch (e) { /* dati corrotti: si riparte da zero */ }
   }
 
-  function detectLang() { return DEFAULT_LANG; }
+  function detectLang() {
+    if (state.lang && LANGS.indexOf(state.lang) !== -1) return state.lang;
+    return DEFAULT_LANG;
+  }
 
   function setLang(lang) {
     state.lang = lang;
     content = I18N[lang] || I18N[DEFAULT_LANG];
+    var ls = $("langSwitch");
+    if (ls) ls.querySelectorAll("button[data-lang]").forEach(function (b) {
+      b.classList.toggle("active", b.getAttribute("data-lang") === lang);
+    });
     document.documentElement.lang = lang;
     save();
     applyI18n();
@@ -79,6 +97,8 @@
     if (!$("gameScreen").hidden && state.band) renderCard(state.current, false);
     if (!$("finaleScreen").hidden && state.band) renderFinale();
   }
+
+  /* ---------- gufo (SVG) ---------- */
 
   function owlSVG() {
     return '' +
@@ -113,6 +133,8 @@
     });
   }
 
+  /* ---------- suoni (Web Audio, nessun file) ---------- */
+
   function tone(freq, start, dur, type, gainValue) {
     if (!state.sound) return;
     try {
@@ -131,19 +153,30 @@
       osc.connect(gain).connect(audioCtx.destination);
       osc.start(now);
       osc.stop(now + dur + 0.02);
-    } catch (e) { }
+    } catch (e) { /* audio non disponibile */ }
   }
 
   function playClick() { tone(520, 0, 0.09, "triangle", 0.06); }
   function playGood() { tone(660, 0, 0.12, "triangle", 0.07); }
-  function playGreat() { tone(660, 0, 0.13, "triangle", 0.07); tone(880, 0.11, 0.16, "triangle", 0.07); }
-  function playFinale() { [523, 659, 784, 1047].forEach(function (f, i) { tone(f, i * 0.13, 0.28, "triangle", 0.07); }); }
+  function playGreat() {
+    tone(660, 0, 0.13, "triangle", 0.07);
+    tone(880, 0.11, 0.16, "triangle", 0.07);
+  }
+  function playFinale() {
+    [523, 659, 784, 1047].forEach(function (f, i) { tone(f, i * 0.13, 0.28, "triangle", 0.07); });
+  }
+
+  /* ---------- interfaccia statica ---------- */
 
   function applyI18n() {
     var nodes = document.querySelectorAll("[data-i18n]");
-    for (var i = 0; i < nodes.length; i++) nodes[i].innerHTML = linkify(t(nodes[i].getAttribute("data-i18n")));
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].innerHTML = linkify(t(nodes[i].getAttribute("data-i18n")));
+    }
     var titles = document.querySelectorAll("[data-i18n-title]");
-    for (var j = 0; j < titles.length; j++) titles[j].title = t(titles[j].getAttribute("data-i18n-title"));
+    for (var j = 0; j < titles.length; j++) {
+      titles[j].title = t(titles[j].getAttribute("data-i18n-title"));
+    }
     $("soundBtn").title = state.sound ? t("soundOn") : t("soundOff");
     $("soundBtn").setAttribute("aria-pressed", state.sound ? "true" : "false");
     $("soundBtn").setAttribute("aria-label", state.sound ? t("soundOn") : t("soundOff"));
@@ -161,14 +194,25 @@
       html += '<h3 class="about-whys-title">' + linkify(g.title || "") + '</h3>';
       if (g.intro) html += '<p>' + linkify(g.intro) + '</p>';
       html += '<ol class="about-pfc-steps">';
-      g.steps.forEach(function (step) { html += '<li>' + (step.time ? '<strong>' + escapeHtml(step.time) + '</strong> — ' : '') + linkify(step.text) + '</li>'; });
+      g.steps.forEach(function (step) {
+        html += '<li>' + (step.time ? '<strong>' + escapeHtml(step.time) + '</strong> — ' : '') + linkify(step.text) + '</li>';
+      });
       html += '</ol>';
-      if (g.questions && g.questions.length) { html += '<h4 class="about-guide-sub">' + escapeHtml(g.questionsTitle || "") + '</h4><ul class="about-tips">'; g.questions.forEach(function (q) { html += '<li>' + linkify(q) + '</li>'; }); html += '</ul>'; }
-      if (g.rules && g.rules.length) { html += '<h4 class="about-guide-sub">' + escapeHtml(g.rulesTitle || "") + '</h4><ul class="about-tips">'; g.rules.forEach(function (r) { html += '<li>' + linkify(r) + '</li>'; }); html += '</ul>'; }
+      if (g.questions && g.questions.length) {
+        html += '<h4 class="about-guide-sub">' + escapeHtml(g.questionsTitle || "") + '</h4><ul class="about-tips">';
+        g.questions.forEach(function (q) { html += '<li>' + linkify(q) + '</li>'; });
+        html += '</ul>';
+      }
+      if (g.rules && g.rules.length) {
+        html += '<h4 class="about-guide-sub">' + escapeHtml(g.rulesTitle || "") + '</h4><ul class="about-tips">';
+        g.rules.forEach(function (r) { html += '<li>' + linkify(r) + '</li>'; });
+        html += '</ul>';
+      }
       if (g.note) html += '<p>' + linkify(g.note) + '</p>';
     }
     if (a.pfcSteps && a.pfcSteps.length) {
-      html += '<h3 class="about-whys-title">' + linkify(a.pfcTitle || "") + '</h3>' + '<p>' + linkify(a.pfcIntro || "") + '</p><ol class="about-pfc-steps">';
+      html += '<h3 class="about-whys-title">' + linkify(a.pfcTitle || "") + '</h3>' +
+        '<p>' + linkify(a.pfcIntro || "") + '</p><ol class="about-pfc-steps">';
       a.pfcSteps.forEach(function (step) { html += '<li>' + linkify(step) + '</li>'; });
       html += '</ol>';
       if (a.pfcOutro) html += '<p>' + linkify(a.pfcOutro) + '</p>';
@@ -176,57 +220,194 @@
     }
     if (a.whys && a.whys.length) {
       html += '<h3 class="about-whys-title">' + linkify(a.whysTitle || "") + '</h3><div class="about-whys">';
-      a.whys.forEach(function (w) { html += '<div class="about-why"><p class="why-q">' + linkify(w.q) + '</p>' + '<p class="why-a">' + linkify(w.a) + '</p></div>'; });
+      a.whys.forEach(function (w) {
+        html += '<div class="about-why"><p class="why-q">' + linkify(w.q) + '</p>' +
+          '<p class="why-a">' + linkify(w.a) + '</p></div>';
+      });
       html += '</div>';
     }
     html += '<p>' + linkify(a.p3);
-    if (a.privacyLink) html += ' <a class="wiki-link" href="privacy.html" target="_blank" rel="noopener noreferrer">' + escapeHtml(a.privacyLink) + '</a>';
+    if (a.privacyLink) {
+      html += ' <a class="wiki-link" href="privacy.html" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(a.privacyLink) + '</a>';
+    }
     if (a.p3More) html += ' ' + linkify(a.p3More);
     html += '</p>';
-    html += '<ul class="about-tips">'; a.tips.forEach(function (tip) { html += '<li>' + linkify(tip) + '</li>'; }); html += '</ul>';
+    html += '<ul class="about-tips">';
+    a.tips.forEach(function (tip) { html += '<li>' + linkify(tip) + '</li>'; });
+    html += '</ul>';
     if (a.sheets && a.sheets.length) {
       html += '<p class="about-sheets"><strong>' + escapeHtml(a.sheetsTitle || "") + '</strong><br>';
-      a.sheets.forEach(function (s, i) { html += (i ? ' · ' : '') + '<a class="wiki-link" href="scheda.html?band=' + encodeURIComponent(s.band) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(s.label) + '</a>'; });
+      a.sheets.forEach(function (s, i) {
+        html += (i ? ' · ' : '') + '<a class="wiki-link" href="scheda.html?band=' + encodeURIComponent(s.band) +
+          '" target="_blank" rel="noopener noreferrer">' + escapeHtml(s.label) + '</a>';
+      });
       html += '</p>';
     }
-    if (a.mythsLink) html += '<p class="about-sheets"><strong>' + escapeHtml(a.mythsTitle || "") + '</strong><br>' + '<a class="wiki-link" href="miti.html" target="_blank" rel="noopener noreferrer">' + escapeHtml(a.mythsLink) + '</a></p>';
-    if (a.license) html += '<p class="about-license">' + linkify(a.license) + ' <a class="wiki-link" href="licenza.html" target="_blank" rel="noopener noreferrer">' + escapeHtml(a.licenseLink || "Licenza") + '</a></p>';
+    if (a.mythsLink) {
+      html += '<p class="about-sheets"><strong>' + escapeHtml(a.mythsTitle || "") + '</strong><br>' +
+        '<a class="wiki-link" href="miti.html" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(a.mythsLink) + '</a></p>';
+    }
+    if (a.license) {
+      html += '<p class="about-license">' + linkify(a.license) +
+        ' <a class="wiki-link" href="licenza.html" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(a.licenseLink || "Licenza") + '</a></p>';
+    }
     if (a.credit) html += '<p class="about-credit">' + linkify(a.credit) + '</p>';
     $("aboutBody").innerHTML = html;
   }
 
   function escapeHtml(s) {
-    return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
-  }
-
-  var PHILOSOPHERS = {
-    "Socrate": "Socrate", "Platone": "Platone", "Aristotele": "Aristotele", "Cartesio": "Cartesio",
-    "Kant": "Immanuel_Kant", "Hegel": "Georg_Wilhelm_Friedrich_Hegel", "Leibniz": "Gottfried_Wilhelm_Leibniz",
-    "Epicuro": "Epicuro", "Seneca": "Seneca", "Pascal": "Blaise_Pascal", "Agostino": "Agostino_d%27Ippona",
-    "Tommaso d’Aquino": "Tommaso_d%27Aquino", "Tommaso": "Tommaso_d%27Aquino", "Locke": "John_Locke",
-    "Hume": "David_Hume", "Kierkegaard": "S%C3%B8ren_Kierkegaard", "Simone de Beauvoir": "Simone_de_Beauvoir",
-    "Sartre": "Jean-Paul_Sartre", "Hannah Arendt": "Hannah_Arendt", "Peter Singer": "Peter_Singer",
-    "Singer": "Peter_Singer", "Matthew Lipman": "Matthew_Lipman", "Lipman": "Matthew_Lipman",
-    "Ann Margaret Sharp": "Philosophy_for_Children", "Zygmunt Bauman": "Zygmunt_Bauman", "Bauman": "Zygmunt_Bauman",
-    "Eraclito": "Eraclito", "Cesare Beccaria": "Cesare_Beccaria", "Beccaria": "Cesare_Beccaria",
-    "Thoreau": "Henry_David_Thoreau", "Gandhi": "Mahatma_Gandhi", "Albert Camus": "Albert_Camus",
-    "Sofocle": "Sofocle", "Thomas Hobbes": "Thomas_Hobbes", "Hobbes": "Thomas_Hobbes", "Ovidio": "Ovidio",
-    "Protagora": "Protagora", "Eschilo": "Eschilo", "Esiodo": "Esiodo", "Plutarco": "Plutarco",
-    "Camus": "Albert_Camus", "Omero": "Omero"
-  };
-  var PHILO_NAMES = Object.keys(PHILOSOPHERS).sort(function (a, b) { return b.length - a.length; });
-  var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + PHILO_NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
-  function linkify(text) {
-    var safe = escapeHtml(text);
-    return safe.replace(PHILO_RE, function (match, before, name) {
-      if (!Object.prototype.hasOwnProperty.call(PHILOSOPHERS, name)) return match;
-      return before + '<a class="wiki-link" href="https://it.wikipedia.org/wiki/' + PHILOSOPHERS[name] + '" target="_blank" rel="noopener noreferrer" title="' + escapeHtml(name) + ' su Wikipedia">' + name + '</a>';
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
 
-  function bandData(key) { return content.bands[key]; }
-  function bandChoices(key) { if (!state.choices[key]) state.choices[key] = {}; return state.choices[key]; }
-  function themeFor(b, theme) { return theme !== undefined ? theme : (b === state.band ? state.theme : null); }
+  /* ---------- filosofi: link a Wikipedia (in una nuova scheda) ---------- */
+
+  /* Nome come compare nei testi -> voce di it.wikipedia.org.
+     Ann Margaret Sharp non ha una voce propria: rimanda alla pagina
+     sulla Philosophy for Children, che ne parla insieme a Lipman. */
+  var PHILOSOPHERS = {
+    "Socrate": "Socrate",
+    "Platone": "Platone",
+    "Aristotele": "Aristotele",
+    "Cartesio": "Cartesio",
+    "Kant": "Immanuel_Kant",
+    "Hegel": "Georg_Wilhelm_Friedrich_Hegel",
+    "Leibniz": "Gottfried_Wilhelm_Leibniz",
+    "Epicuro": "Epicuro",
+    "Seneca": "Seneca",
+    "Pascal": "Blaise_Pascal",
+    "Agostino": "Agostino_d%27Ippona",
+    "Tommaso d’Aquino": "Tommaso_d%27Aquino",
+    "Tommaso": "Tommaso_d%27Aquino",
+    "Locke": "John_Locke",
+    "Hume": "David_Hume",
+    "Kierkegaard": "S%C3%B8ren_Kierkegaard",
+    "Simone de Beauvoir": "Simone_de_Beauvoir",
+    "Sartre": "Jean-Paul_Sartre",
+    "Hannah Arendt": "Hannah_Arendt",
+    "Peter Singer": "Peter_Singer",
+    "Singer": "Peter_Singer",
+    "Matthew Lipman": "Matthew_Lipman",
+    "Lipman": "Matthew_Lipman",
+    "Ann Margaret Sharp": "Philosophy_for_Children",
+    "Zygmunt Bauman": "Zygmunt_Bauman",
+    "Bauman": "Zygmunt_Bauman",
+    "Eraclito": "Eraclito",
+    "Cesare Beccaria": "Cesare_Beccaria",
+    "Beccaria": "Cesare_Beccaria",
+    "Thoreau": "Henry_David_Thoreau",
+    "Gandhi": "Mahatma_Gandhi",
+    "Albert Camus": "Albert_Camus",
+    "Sofocle": "Sofocle",
+    "Thomas Hobbes": "Thomas_Hobbes",
+    "Hobbes": "Thomas_Hobbes",
+    "Ovidio": "Ovidio",
+    "Protagora": "Protagora",
+    "Eschilo": "Eschilo",
+    "Esiodo": "Esiodo",
+    "Plutarco": "Plutarco",
+    "Camus": "Albert_Camus",
+    "Omero": "Omero"
+  };
+
+  /* English names as they appear in the English content -> English Wikipedia.
+     Used only when the game is in English, so Italian content keeps Italian links. */
+  var PHILOSOPHERS_EN = {
+    "Socrates": "Socrates",
+    "Plato": "Plato",
+    "Aristotle": "Aristotle",
+    "Descartes": "Ren%C3%A9_Descartes",
+    "Kant": "Immanuel_Kant",
+    "Hegel": "Georg_Wilhelm_Friedrich_Hegel",
+    "Leibniz": "Gottfried_Wilhelm_Leibniz",
+    "Epicurus": "Epicurus",
+    "Seneca": "Seneca",
+    "Pascal": "Blaise_Pascal",
+    "Augustine": "Augustine_of_Hippo",
+    "Thomas Aquinas": "Thomas_Aquinas",
+    "Aquinas": "Thomas_Aquinas",
+    "Locke": "John_Locke",
+    "Hume": "David_Hume",
+    "Kierkegaard": "S%C3%B8ren_Kierkegaard",
+    "Simone de Beauvoir": "Simone_de_Beauvoir",
+    "Sartre": "Jean-Paul_Sartre",
+    "Hannah Arendt": "Hannah_Arendt",
+    "Peter Singer": "Peter_Singer",
+    "Singer": "Peter_Singer",
+    "Matthew Lipman": "Matthew_Lipman",
+    "Lipman": "Matthew_Lipman",
+    "Ann Margaret Sharp": "Philosophy_for_Children",
+    "Zygmunt Bauman": "Zygmunt_Bauman",
+    "Bauman": "Zygmunt_Bauman",
+    "Heraclitus": "Heraclitus",
+    "Beccaria": "Cesare_Beccaria",
+    "Cesare Beccaria": "Cesare_Beccaria",
+    "Thoreau": "Henry_David_Thoreau",
+    "Gandhi": "Mahatma_Gandhi",
+    "Albert Camus": "Albert_Camus",
+    "Camus": "Albert_Camus",
+    "Sophocles": "Sophocles",
+    "Thomas Hobbes": "Thomas_Hobbes",
+    "Hobbes": "Thomas_Hobbes",
+    "Ovid": "Ovid",
+    "Protagoras": "Protagoras",
+    "Aeschylus": "Aeschylus",
+    "Hesiod": "Hesiod",
+    "Plutarch": "Plutarch",
+    "Homer": "Homer"
+  };
+
+  /* Regex unica: i nomi più lunghi vengono prima, così «Simone de Beauvoir»
+     non viene spezzato in due link. */
+  var PHILO_NAMES = Object.keys(PHILOSOPHERS).concat(Object.keys(PHILOSOPHERS_EN)).sort(function (a, b) { return b.length - a.length; });
+  var PHILO_RE = new RegExp("(^|[^A-Za-zÀ-ÿ])(" + PHILO_NAMES.join("|") + ")(?![A-Za-zÀ-ÿ])", "g");
+
+  /* Trasforma il testo semplice in HTML sicuro, con i link ai filosofi. */
+  function linkify(text) {
+    var safe = escapeHtml(text);
+    var map = (state.lang === "en") ? PHILOSOPHERS_EN : PHILOSOPHERS;
+    var base = (state.lang === "en") ? "https://en.wikipedia.org/wiki/" : "https://it.wikipedia.org/wiki/";
+    return safe.replace(PHILO_RE, function (match, before, name) {
+      if (!Object.prototype.hasOwnProperty.call(map, name)) return match;
+      return before + '<a class="wiki-link" href="' + base + map[name] +
+        '" target="_blank" rel="noopener noreferrer" title="' + escapeHtml(name) + ' on Wikipedia">' + name + '</a>';
+    });
+  }
+
+  /* ---------- stato del gioco ---------- */
+
+  function bandData(key) {
+    var b = content.bands && content.bands[key];
+    if (b && b.cards) return b;
+    /* Fallback alla lingua predefinita se la fascia non è ancora tradotta (senza mutare content.bands). */
+    var fb = I18N[DEFAULT_LANG] && I18N[DEFAULT_LANG].bands && I18N[DEFAULT_LANG].bands[key];
+    if (fb) {
+      var out = {};
+      /* Copia le proprietà della fascia corrente, se presenti. */
+      if (b) Object.keys(b).forEach(function (k) { out[k] = b[k]; });
+      /* Riempie i campi mancanti con quelli della lingua predefinita. */
+      ["cards", "reflection", "whyOpen", "quote", "label", "name", "desc"].forEach(function (k) {
+        if (out[k] == null && fb[k] != null) out[k] = fb[k];
+      });
+      return out;
+    }
+    return b;
+  }
+
+  function bandChoices(key) {
+    if (!state.choices[key]) state.choices[key] = {};
+    return state.choices[key];
+  }
+
+  /* Tema attivo: se non viene indicato, vale quello della fascia aperta. */
+  function themeFor(b, theme) {
+    return theme !== undefined ? theme : (b === state.band ? state.theme : null);
+  }
+
   function cards(key, theme) {
     var b = key || state.band;
     var list = (b && bandData(b) && bandData(b).cards) || [];
@@ -234,18 +415,26 @@
     if (th) list = list.filter(function (c) { return c.theme === th; });
     return list;
   }
+
+  /* Etichette dei temi della fascia, nell’ordine in cui compaiono. */
   function themesOfBand(key) {
     var seen = [];
-    cards(key, null).forEach(function (c) { if (c.theme && seen.indexOf(c.theme) === -1) seen.push(c.theme); });
+    cards(key, null).forEach(function (c) {
+      if (c.theme && seen.indexOf(c.theme) === -1) seen.push(c.theme);
+    });
     return seen;
   }
+
   function firstOpenIndex(key, theme) {
     var b = key || state.band;
     var list = cards(b, themeFor(b, theme));
     var chosen = state.choices[b] || {};
-    for (var i = 0; i < list.length; i++) if (chosen[list[i].id] === undefined) return i;
+    for (var i = 0; i < list.length; i++) {
+      if (chosen[list[i].id] === undefined) return i;
+    }
     return -1;
   }
+
   function doneCount(key, theme) {
     var b = key || state.band;
     var chosen = state.choices[b] || {};
@@ -253,10 +442,19 @@
     cards(b, themeFor(b, theme)).forEach(function (c) { if (chosen[c.id] !== undefined) n++; });
     return n;
   }
-  function allDone() { var n = 0; BANDS.forEach(function (b) { n += doneCount(b, null); }); return n; }
+
+  function allDone() {
+    var n = 0;
+    BANDS.forEach(function (b) { n += doneCount(b, null); });
+    return n;
+  }
+
+  /* ---------- schermate ---------- */
 
   function show(screenId) {
-    ["homeScreen", "gameScreen", "finaleScreen"].forEach(function (id) { $(id).hidden = id !== screenId; });
+    ["homeScreen", "gameScreen", "finaleScreen"].forEach(function (id) {
+      $(id).hidden = id !== screenId;
+    });
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
@@ -265,9 +463,13 @@
     $("homeStats").hidden = done === 0;
     $("resetBtn").hidden = done === 0;
     var finishedBands = 0;
-    BANDS.forEach(function (b) { var list = cards(b, null); if (list.length > 0 && doneCount(b, null) === list.length) finishedBands++; });
+    BANDS.forEach(function (b) {
+      var list = cards(b, null);
+      if (list.length > 0 && doneCount(b, null) === list.length) finishedBands++;
+    });
     $("statBands").textContent = finishedBands;
     $("statDone").textContent = done + " / " + BANDS.reduce(function (n, b) { return n + cards(b, null).length; }, 0);
+
     var chooser = $("bandChooser");
     chooser.innerHTML = "";
     BANDS.forEach(function (b, idx) {
@@ -281,39 +483,56 @@
       btn.setAttribute("data-band", b);
       var metaText = d + " / " + list.length;
       var go = finished ? t("toMap") : (d > 0 ? t("continue") : t("start"));
-      btn.innerHTML = '<span class="band-badge"></span>' + '<span class="band-name"></span>' + '<span class="band-desc"></span>' + '<span class="band-foot">' + '<span class="band-meta"></span>' + '<span class="band-go">' + escapeHtml(go) + ' <span aria-hidden="true">→</span></span>' + '</span>';
+      btn.innerHTML =
+        '<span class="band-badge"></span>' +
+        '<span class="band-name"></span>' +
+        '<span class="band-desc"></span>' +
+        '<span class="band-foot">' +
+          '<span class="band-meta"></span>' +
+          '<span class="band-go">' + escapeHtml(go) + ' <span aria-hidden="true">→</span></span>' +
+        '</span>';
       btn.querySelector(".band-badge").textContent = meta.label || b;
       btn.querySelector(".band-name").textContent = meta.name || "";
       btn.querySelector(".band-desc").textContent = meta.desc || "";
       btn.querySelector(".band-meta").textContent = metaText;
-      btn.addEventListener("click", function () { playClick(); openBand(b); });
+      btn.addEventListener("click", function () {
+        playClick();
+        openBand(b);
+      });
       chooser.appendChild(btn);
     });
   }
 
+  /* Apre un percorso: se è già finito mostra il finale, altrimenti la prima tappa aperta. */
   function openBand(b) {
     if (!isBand(b)) return;
-    state.band = b; state.theme = null; state.current = 0; save();
+    state.band = b;
+    state.theme = null;
+    state.current = 0;
+    save();
     var open = firstOpenIndex(b);
-    if (open === -1) { renderTrail(); renderFinale(); show("finaleScreen"); }
-    else goTo(open);
+    if (open === -1) {
+      renderTrail();
+      renderFinale();
+      show("finaleScreen");
+    } else {
+      goTo(open);
+    }
   }
 
-  function openBandTheme(b, theme) {
-    if (!isBand(b)) return;
-    state.band = b; state.theme = theme || null; state.current = 0; save();
-    var open = firstOpenIndex(b, theme);
-    if (open === -1) { renderTrail(); renderFinale(); show("finaleScreen"); }
-    else goTo(open);
-  }
-
+  /* Etichette dei temi: scegliendo un tema si gioca solo con le domande di quel tema. */
   function addThemeChip(bar, theme, text) {
     var chip = document.createElement("button");
-    chip.type = "button"; chip.className = "theme-chip"; chip.textContent = text;
+    chip.type = "button";
+    chip.className = "theme-chip";
+    chip.textContent = text;
     var active = (theme || null) === (state.theme || null);
     if (active) chip.classList.add("active");
     chip.setAttribute("aria-pressed", active ? "true" : "false");
-    chip.addEventListener("click", function () { playClick(); setTheme(theme); });
+    chip.addEventListener("click", function () {
+      playClick();
+      setTheme(theme);
+    });
     bar.appendChild(chip);
   }
 
@@ -326,18 +545,24 @@
     if (themes.length < 2) { bar.hidden = true; return; }
     bar.hidden = false;
     var label = document.createElement("span");
-    label.className = "theme-label"; label.textContent = t("chooseTheme");
+    label.className = "theme-label";
+    label.textContent = t("chooseTheme");
     bar.appendChild(label);
     addThemeChip(bar, null, t("allThemes"));
     themes.forEach(function (th) { addThemeChip(bar, th, th); });
   }
 
   function setTheme(theme) {
-    state.theme = theme || null; save();
+    state.theme = theme || null;
+    save();
     renderTrail();
     var open = firstOpenIndex();
-    if (open === -1) { renderFinale(); show("finaleScreen"); }
-    else goTo(open);
+    if (open === -1) {
+      renderFinale();
+      show("finaleScreen");
+    } else {
+      goTo(open);
+    }
   }
 
   function renderTrail() {
@@ -350,32 +575,46 @@
     var reach = open === -1 ? list.length - 1 : open;
     list.forEach(function (c, i) {
       var b = document.createElement("button");
-      b.type = "button"; b.className = "trail-dot";
+      b.type = "button";
+      b.className = "trail-dot";
       var isDone = state.choices[state.band] && state.choices[state.band][c.id] !== undefined;
       if (isDone) b.classList.add("done");
-      if (i === state.current && !$("gameScreen").hidden) { b.classList.add("current"); b.setAttribute("aria-current", "step"); } else b.removeAttribute("aria-current");
+      if (i === state.current && !$("gameScreen").hidden) { b.classList.add("current"); b.setAttribute("aria-current", "step"); } else { b.removeAttribute("aria-current"); }
       if (i > reach) {
-        b.classList.add("locked"); b.disabled = true; b.textContent = "🔒";
+        b.classList.add("locked");
+        b.disabled = true;
+        b.textContent = "🔒";
         b.setAttribute("aria-label", c.title + " (bloccata)");
       } else {
         b.textContent = isDone ? "★" : String(i + 1);
         b.setAttribute("aria-label", c.title);
-        b.addEventListener("click", function () { playClick(); goTo(i, true); });
+        b.addEventListener("click", function () {
+          playClick();
+          goTo(i, true);
+        });
       }
       nav.appendChild(b);
     });
   }
 
-  function goTo(i) { state.current = i; show("gameScreen"); renderCard(i, true); renderTrail(); }
+  function goTo(i) {
+    state.current = i;
+    show("gameScreen");
+    renderCard(i, true);
+    renderTrail();
+  }
 
   var optionOrders = {};
+
   function optionOrder(band, c) {
     var key = band + ":" + c.id;
     if (!optionOrders[key]) {
       var order = c.options.map(function (_, idx) { return idx; });
       for (var k = order.length - 1; k > 0; k--) {
         var j = Math.floor(Math.random() * (k + 1));
-        var tmp = order[k]; order[k] = order[j]; order[j] = tmp;
+        var tmp = order[k];
+        order[k] = order[j];
+        order[j] = tmp;
       }
       optionOrders[key] = order;
     }
@@ -393,30 +632,49 @@
     $("cardTitle").textContent = c.title;
     $("cardSituation").textContent = c.situation;
     $("owlQuestion").textContent = c.question;
+
     $("progressLabel").textContent = (i + 1) + " / " + total;
     $("progressFill").style.width = Math.round(((i + 1) / total) * 100) + "%";
+
     var chosen = state.choices[state.band] ? state.choices[state.band][c.id] : undefined;
     var optionsEl = $("options");
     optionsEl.innerHTML = "";
     optionOrder(state.band, c).forEach(function (oi, pos) {
       var opt = c.options[oi];
       var btn = document.createElement("button");
-      btn.type = "button"; btn.className = "option";
+      btn.type = "button";
+      btn.className = "option";
       var letter = String.fromCharCode(65 + pos);
-      btn.innerHTML = '<span class="option-letter" aria-hidden="true">' + letter + "</span>" + '<span class="option-text"></span>';
+      btn.innerHTML = '<span class="option-letter" aria-hidden="true">' + letter + "</span>" +
+        '<span class="option-text"></span>';
       btn.querySelector(".option-text").textContent = opt.text;
       if (chosen !== undefined) {
         btn.disabled = true;
-        if (oi === chosen) btn.classList.add("chosen"); else btn.classList.add("dimmed");
-      } else btn.addEventListener("click", function () { choose(i, oi); });
+        if (oi === chosen) {
+          btn.classList.add("chosen");
+        } else {
+          btn.classList.add("dimmed");
+        }
+      } else {
+        btn.addEventListener("click", function () { choose(i, oi); });
+      }
       optionsEl.appendChild(btn);
     });
+
     var feedback = $("feedback");
-    if (chosen !== undefined) showFeedback(c, chosen, false); else feedback.hidden = true;
+    if (chosen !== undefined) {
+      showFeedback(c, chosen, false);
+    } else {
+      feedback.hidden = true;
+    }
+
     var nextLabel = $("nextLabel");
     nextLabel.setAttribute("data-i18n", i === total - 1 ? "finish" : "next");
     nextLabel.textContent = i === total - 1 ? t("finish") : t("next");
-    if (scrollToCard && window.innerWidth < 900) $("card").scrollIntoView({ behavior: "smooth", block: "start" });
+
+    if (scrollToCard && window.innerWidth < 900) {
+      $("card").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
 
   function showFeedback(c, oi, animate) {
@@ -433,7 +691,11 @@
       var whyOpen = $("feedbackWhyOpen");
       if (whyOpen) whyOpen.textContent = bandMeta(state.band).whyOpen || t("whyOpen");
       whyBox.hidden = false;
-    } else if (whyBox) whyBox.hidden = true;
+    } else if (whyBox) {
+      whyBox.hidden = true;
+    }
+
+    /* Riflessione finale: il gufo chiede un pensiero. */
     var refl = $("reflection");
     if (refl) {
       refl.hidden = false;
@@ -450,7 +712,11 @@
         save();
       };
     }
-    if (animate) { fb.classList.remove("pop"); void fb.offsetWidth; fb.classList.add("pop"); }
+    if (animate) {
+      fb.classList.remove("pop");
+      void fb.offsetWidth;
+      fb.classList.add("pop");
+    }
   }
 
   function choose(i, oi) {
@@ -458,10 +724,17 @@
     if (!c) return;
     var chosen = bandChoices(state.band);
     if (chosen[c.id] !== undefined) return;
-    chosen[c.id] = oi; save();
-    renderCard(i, false); renderTrail(); playGood();
+    chosen[c.id] = oi;
+    save();
+    renderCard(i, false);
+    renderTrail();
+
+    playGood();
+
     var fb = $("feedback");
-    if (window.innerWidth < 900) fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    if (window.innerWidth < 900) {
+      fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
     var nextBtn = $("nextBtn");
     try { nextBtn.focus({ preventScroll: true }); } catch (e) { nextBtn.focus(); }
   }
@@ -470,8 +743,14 @@
     playClick();
     var list = cards();
     var open = firstOpenIndex();
-    if (doneCount() >= list.length) { renderFinale(); show("finaleScreen"); playFinale(); }
-    else if (open !== -1) goTo(open);
+    /* Se tutte le tappe sono state fatte, si va al finale. Altrimenti alla prossima aperta. */
+    if (doneCount() >= list.length) {
+      renderFinale();
+      show("finaleScreen");
+      playFinale();
+    } else if (open !== -1) {
+      goTo(open);
+    }
   }
 
   function renderFinale() {
@@ -483,12 +762,35 @@
     $("finaleQuote").innerHTML = linkify(meta.quote || "");
   }
 
+  /* ---------- modale e toast ---------- */
+
   var toastTimer = null;
   function toast(msg) {
     var el = $("toast");
-    el.textContent = msg; el.hidden = false; el.classList.add("show");
+    el.textContent = msg;
+    el.hidden = false;
+    el.classList.add("show");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { el.classList.remove("show"); setTimeout(function () { el.hidden = true; }, 300); }, 3800);
+    toastTimer = setTimeout(function () {
+      el.classList.remove("show");
+      setTimeout(function () { el.hidden = true; }, 300);
+    }, 3800);
+  }
+
+  function openBandTheme(b, theme) {
+    if (!isBand(b)) return;
+    state.band = b;
+    state.theme = theme || null;
+    state.current = 0;
+    save();
+    var open = firstOpenIndex(b, theme);
+    if (open === -1) {
+      renderTrail();
+      renderFinale();
+      show("finaleScreen");
+    } else {
+      goTo(open);
+    }
   }
 
   function openThemes() {
@@ -524,7 +826,8 @@
     var m = $("reflectionsModal");
     var body = $("reflectionsBody");
     if (!body) return;
-    var html = ""; var hasAny = false;
+    var html = "";
+    var hasAny = false;
     BANDS.forEach(function (b) {
       var chosen = state.reflections[b] || {};
       var ids = Object.keys(chosen);
@@ -538,7 +841,8 @@
         if (!txt || !txt.trim()) return;
         hasAny = true;
         var c = byId[id];
-        html += '<div class="about-why"><p class="why-q">' + escapeHtml((meta.label || b) + " · " + (c ? c.title : id)) + '</p>' + '<p class="why-a">' + escapeHtml(txt) + '</p></div>';
+        html += '<div class="about-why"><p class="why-q">' + escapeHtml((meta.label || b) + " · " + (c ? c.title : id)) + '</p>' +
+          '<p class="why-a">' + escapeHtml(txt) + '</p></div>';
       });
     });
     if (!hasAny) html = '<p>Nessuna riflessione salvata finora.</p>';
@@ -549,37 +853,86 @@
     if (closeBtn) closeBtn.focus();
   }
 
-  function openModal(id) { var m = $(id); m.hidden = false; document.body.classList.add("modal-open"); var closeBtn = m.querySelector(".modal-close"); if (closeBtn) closeBtn.focus(); }
-  function closeModal(id) { var m = $(id); m.hidden = true; document.body.classList.remove("modal-open"); $("aboutBtn").focus(); }
+  function openModal(id) {
+    var m = $(id);
+    m.hidden = false;
+    document.body.classList.add("modal-open");
+    var closeBtn = m.querySelector(".modal-close");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeModal(id) {
+    var m = $(id);
+    m.hidden = true;
+    document.body.classList.remove("modal-open");
+    $("aboutBtn").focus();
+  }
+
+  /* Tiene il focus dentro la finestra aperta: Tab e Maiuscole+Tab girano
+     solo tra i suoi elementi, senza uscire verso la pagina sotto. */
   function trapModalFocus(m, e) {
     var box = m.querySelector(".modal-box");
     if (!box) return;
     var nodes = box.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
     var list = [];
-    for (var i = 0; i < nodes.length; i++) if (nodes[i].getClientRects().length) list.push(nodes[i]);
+    for (var i = 0; i < nodes.length; i++) {
+      if (nodes[i].getClientRects().length) list.push(nodes[i]);
+    }
     if (!list.length) { e.preventDefault(); box.focus(); return; }
-    var first = list[0], last = list[list.length - 1];
+    var first = list[0];
+    var last = list[list.length - 1];
     var active = document.activeElement;
     var inside = box.contains(active);
-    if (e.shiftKey) { if (!inside || active === first) { e.preventDefault(); last.focus(); } }
-    else { if (!inside || active === last) { e.preventDefault(); first.focus(); } }
+    if (e.shiftKey) {
+      if (!inside || active === first) { e.preventDefault(); last.focus(); }
+    } else {
+      if (!inside || active === last) { e.preventDefault(); first.focus(); }
+    }
   }
 
-  function isStandalone() { return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true; }
-  function isIos() { return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); }
+  /* ---------- PWA ---------- */
+
+  function isStandalone() {
+    return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+      window.navigator.standalone === true;
+  }
+
+  function isIos() {
+    return /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+
   function setupInstall() {
     var btn = $("installBtn");
     if (isStandalone()) { btn.hidden = true; return; }
+
     if (isIos()) btn.hidden = false;
-    window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); state.deferredPrompt = e; btn.hidden = false; });
-    window.addEventListener("appinstalled", function () { state.deferredPrompt = null; btn.hidden = true; toast(t("installed")); });
+
+    window.addEventListener("beforeinstallprompt", function (e) {
+      e.preventDefault();
+      state.deferredPrompt = e;
+      btn.hidden = false;
+    });
+
+    window.addEventListener("appinstalled", function () {
+      state.deferredPrompt = null;
+      btn.hidden = true;
+      toast(t("installed"));
+    });
+
     btn.addEventListener("click", function () {
       if (state.deferredPrompt) {
         state.deferredPrompt.prompt();
-        state.deferredPrompt.userChoice.then(function () { state.deferredPrompt = null; if (isStandalone()) btn.hidden = true; });
-      } else toast(t("installHint"));
+        state.deferredPrompt.userChoice.then(function () {
+          state.deferredPrompt = null;
+          if (isStandalone()) btn.hidden = true;
+        });
+      } else {
+        toast(t("installHint"));
+      }
     });
   }
+
   function setupServiceWorker() {
     if (!("serviceWorker" in navigator)) return;
     var secure = location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
@@ -594,24 +947,74 @@
         };
         if (reg.active) { announce(); return; }
         var worker = reg.installing || reg.waiting;
-        if (worker) worker.addEventListener("statechange", function () { if (worker.state === "activated") announce(); });
-      }).catch(function () { });
+        if (worker) worker.addEventListener("statechange", function () {
+          if (worker.state === "activated") announce();
+        });
+      }).catch(function () { /* niente service worker: il gioco funziona lo stesso */ });
     });
   }
+
+  /* ---------- eventi ---------- */
 
   function bindEvents() {
     $("resetBtn").addEventListener("click", function () {
       if (!window.confirm(t("confirmReset"))) return;
-      state.choices = {}; state.reflections = {}; state.current = 0; save(); renderHome(); toast(t("resetDone"));
+      state.choices = {};
+      state.reflections = {};
+      state.current = 0;
+      save();
+      renderHome();
+      toast(t("resetDone"));
     });
-    $("backHomeBtn").addEventListener("click", function () { playClick(); renderHome(); show("homeScreen"); });
+
+    $("backHomeBtn").addEventListener("click", function () {
+      playClick();
+      renderHome();
+      show("homeScreen");
+    });
+
     $("nextBtn").addEventListener("click", next);
+
     $("replayBtn").addEventListener("click", function () {
-      state.choices[state.band] = {}; state.reflections[state.band] = {}; state.current = 0; save(); renderHome(); renderTrail(); goTo(0);
+      state.choices[state.band] = {};
+      state.reflections[state.band] = {};
+      state.current = 0;
+      save();
+      renderHome();
+      renderTrail();
+      goTo(0);
     });
-    $("finaleHomeBtn").addEventListener("click", function () { playClick(); renderHome(); show("homeScreen"); });
-    $("soundBtn").addEventListener("click", function () { state.sound = !state.sound; save(); applyI18n(); if (state.sound) playClick(); });
+
+    $("finaleHomeBtn").addEventListener("click", function () {
+      playClick();
+      renderHome();
+      show("homeScreen");
+    });
+
+    $("soundBtn").addEventListener("click", function () {
+      state.sound = !state.sound;
+      save();
+      applyI18n();
+      if (state.sound) playClick();
+    });
+
     $("aboutBtn").addEventListener("click", function () { openModal("aboutModal"); });
+
+    var langSwitch = $("langSwitch");
+    if (langSwitch) {
+      langSwitch.querySelectorAll("button[data-lang]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var lang = btn.getAttribute("data-lang");
+          if (lang && LANGS.indexOf(lang) !== -1 && lang !== state.lang) {
+            setLang(lang);
+            langSwitch.querySelectorAll("button[data-lang]").forEach(function (b) {
+              b.classList.toggle("active", b.getAttribute("data-lang") === lang);
+            });
+          }
+        });
+      });
+    }
+
     var readAloudBtn = $("readAloudBtn");
     if (readAloudBtn) {
       readAloudBtn.addEventListener("click", function () {
@@ -627,13 +1030,22 @@
         }
       });
     }
+
     var reflectionsBtn = $("reflectionsBtn");
-    if (reflectionsBtn) reflectionsBtn.addEventListener("click", function () { openReflections(); });
+    if (reflectionsBtn) {
+      reflectionsBtn.addEventListener("click", function () { openReflections(); });
+    }
     var themesBtn = $("themesBtn");
-    if (themesBtn) themesBtn.addEventListener("click", function () { openThemes(); });
-    document.querySelectorAll("[data-close]").forEach(function (el) { el.addEventListener("click", function () { closeModal(el.getAttribute("data-close")); }); });
+    if (themesBtn) {
+      themesBtn.addEventListener("click", function () { openThemes(); });
+    }
+    document.querySelectorAll("[data-close]").forEach(function (el) {
+      el.addEventListener("click", function () { closeModal(el.getAttribute("data-close")); });
+    });
     document.addEventListener("keydown", function (e) {
-      var m = $("aboutModal"); var r = $("reflectionsModal"); var t = $("themesModal");
+      var m = $("aboutModal");
+      var r = $("reflectionsModal");
+      var t = $("themesModal");
       if (m.hidden && r.hidden && t.hidden) return;
       if (e.key === "Escape") {
         if (!m.hidden) closeModal("aboutModal");
@@ -647,6 +1059,8 @@
     });
   }
 
+  /* ---------- avvio ---------- */
+
   function init() {
     load();
     state.lang = detectLang();
@@ -658,6 +1072,10 @@
       if (!themeExists) state.theme = null;
     }
     bindEvents();
+    var ls0 = $("langSwitch");
+    if (ls0) ls0.querySelectorAll("button[data-lang]").forEach(function (b) {
+      b.classList.toggle("active", b.getAttribute("data-lang") === state.lang);
+    });
     applyI18n();
     renderOwlAll();
     renderAbout();
@@ -668,6 +1086,9 @@
     setupServiceWorker();
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-  else init();
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
 })();
