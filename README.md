@@ -15,7 +15,7 @@ Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il to
 - **5–7 anni — «Primi perché»**: condividere, dire la verità, chiedere scusa, aspettare il proprio turno, avere coraggio, aiutare, prendersi cura. Frasi brevi e situazioni quotidiane.
 - **8–10 anni — «Piccoli filosofi»**: amicizia, verità, giustizia, regole, coraggio, diversità, natura, promesse, conoscenza, felicità, privacy, errore, inclusione, sogni.
 - **Scuola media — «Giovani pensatori»**: identità, social media, fake news, intelligenza artificiale, cyberbullismo, libertà, disobbedienza civile, punizione, guerra e pace, ambiente, diritti animali, felicità, potere, fede, dilemma del carrello, futuro.
-- **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura.
+- **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura. Anche qui le tre possibilità sono posizioni sostenibili e i commenti sono neutri.
 
 A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono la parte «Verso la Philosophy for Children» e tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: si guadagnano due stelle per ogni domanda, una per la risposta e una per la riflessione. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
 
@@ -26,6 +26,8 @@ Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambien
 I contenuti sono scritti per far riflettere e per esercitare il pensiero, non per verificare risposte. Per questo:
 
 - **Nessuna risposta è «giusta» o «sbagliata».** Ogni possibilità riceve un commento neutro (`feedback`): spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non ci sono lodi, rimproveri né verdetti.
+- **Tutte e tre le possibilità sono sostenibili.** Soprattutto nella scuola media e nel sentiero Famiglia nessuna opzione è scritta per essere scartata subito: le tre voci sono posizioni difendibili, di lunghezza simile. Anche «Il perché del gufo» resta aperto e non chiude la domanda.
+- **I miti seguono la stessa regola.** L’idea e «Il perché del gufo» presentano il punto di vista del mito senza verdetto, e la domanda per pensare resta aperta.
 - **Nessun punteggio sulle scelte.** Le opzioni non hanno stelle e non hanno il campo `stars`: scegliere non dà punti e non toglie punti. La stella compare solo quando la tappa è stata fatta.
 - **Dopo il commento arriva «Il perché del gufo»**: la domanda del perché e l’idea di un filosofo, raccontata con parole adatte all’età.
 - **Poi il gufo chiede una riflessione personale.** La domanda cambia con la fascia d’età: «E se il bambino fossi tu? Che cosa proveresti?» (5–7 anni), «Hai pensato anche all’altro punto di vista? Quale?» (8–10 anni), «Quale valore hai messo al primo posto, e perché?» (scuola media), «Che cosa hai imparato di te e degli altri?» (Famiglia). Il testo scritto resta nel dispositivo.
@@ -105,7 +107,7 @@ Non ci sono dipendenze né passaggi di build: è un sito statico puro.
 
 Per ogni sentiero c’è una scheda pronta da stampare che segue il metodo del gioco:
 
-- la situazione, la domanda e le tre possibilità, mescolate a ogni apertura come nel gioco;
+- la situazione, la domanda e le tre possibilità (tutte sostenibili), mescolate a ogni apertura come nel gioco;
 - per ogni possibilità il **commento neutro del gufo**: spiega un punto di vista e non dà verdetti, e nessuna scelta viene bocciata;
 - **«Il perché del gufo»** con la domanda del perché e l’idea del filosofo;
 - un riquadro **«La mia riflessione»** con la domanda di riflessione della fascia e tre righe per scrivere il proprio pensiero.

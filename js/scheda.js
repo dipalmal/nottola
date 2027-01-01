@@ -1,6 +1,7 @@
 /* Il Gufo Perché — scheda didattica stampabile (scheda.html?band=5-7).
-   Mostra le domande di un sentiero con le tre possibilità, il commento neutro
-   del gufo per ogni possibilità, «Il perché del gufo» e uno spazio per la riflessione. */
+   Mostra le domande di un sentiero con le tre possibilità (tutte sostenibili),
+   il commento neutro del gufo per ogni possibilità, «Il perché del gufo»
+   e uno spazio per la riflessione. */
 (function () {
   "use strict";
 
@@ -102,7 +103,7 @@
     var html = '<nav class="scheda-nav" aria-label="Sentieri">' +
       '<a class="scheda-tab scheda-back" href="./">← Torna al gioco</a></nav>' +
       '<h1 class="scheda-title">Schede didattiche stampabili</h1>' +
-      '<p class="scheda-intro">Scegli un sentiero: si apre una scheda pronta da stampare con le domande, le tre possibilità con il commento neutro del gufo, «Il perché del gufo» e uno spazio per la riflessione personale. ' +
+      '<p class="scheda-intro">Scegli un sentiero: si apre una scheda pronta da stampare con le domande, le tre possibilità (tutte sostenibili) con il commento neutro del gufo, «Il perché del gufo» e uno spazio per la riflessione personale. ' +
       'Ogni scheda si può usare a scuola o a casa; per giocare online torna al <a href="./">gioco</a>.</p><ul class="scheda-intro">';
     BANDS.forEach(function (b) {
       var m = meta(b);
@@ -125,8 +126,8 @@
       '<h1 class="scheda-title">' + esc(m.label || band) + (m.name ? ' — ' + esc(m.name) : '') + '</h1>' +
       '<p class="scheda-lead">' + esc(ui("aboutTitle", "Per genitori e insegnanti")) + ' · scheda didattica stampabile · ' +
       list.length + ' domande</p>' +
-      '<p class="scheda-legend">Leggete la situazione e la domanda. Ognuno sceglie una possibilità, poi si leggono i commenti del gufo: sono neutri, nessuno è un verdetto e nessuna scelta viene bocciata. ' +
-      'Ogni commento apre un punto di vista diverso: confrontate le ragioni. Poi c’è «Il perché del gufo» e, alla fine, la riflessione personale da scrivere nello spazio apposito.' +
+      '<p class="scheda-legend">Leggete la situazione e la domanda. Ognuno sceglie la possibilità che gli sembra migliore, poi si leggono i commenti del gufo: sono neutri, nessuno è un verdetto e nessuna scelta viene bocciata. ' +
+      'Ogni possibilità è una posizione che si può sostenere: confrontate le ragioni e provate a dire che cosa vi farebbe cambiare idea. Poi c’è «Il perché del gufo» e, alla fine, la riflessione personale da scrivere nello spazio apposito.' +
       (band === "famiglia" ? ' Questo sentiero è pensato per giocare insieme, bambini e adulti.' : '') + '</p>' +
       '<div class="scheda-actions"><button type="button" class="scheda-print" id="printBtn">Stampa questa scheda</button></div>' +
       cardsHtml(band) + footHtml();
