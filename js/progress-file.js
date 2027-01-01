@@ -168,6 +168,10 @@
 
     importBtn.addEventListener("click", function (ev) {
       ev.preventDefault();
+      /* Toglie il messaggio di un'operazione precedente: se si annulla
+         la scelta del file, non resta un avviso che non vale più. */
+      var msg = el("progressMsg");
+      if (msg) { msg.hidden = true; msg.textContent = ""; }
       input.value = "";
       input.click();
     });
