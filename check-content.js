@@ -123,6 +123,18 @@ for (const name of allNames) {
   }
 }
 
+// English content philosopher names must be in all three English maps
+const enTexts = collectStrings(E);
+const enAllNames = new Set([...Object.keys(enMaps.app), ...Object.keys(enMaps.scheda), ...Object.keys(enMaps.miti)]);
+for (const name of enAllNames) {
+  const inContent = enTexts.some(t => t.includes(name));
+  if (inContent) {
+    if (!(name in enMaps.app)) err(`en: philosopher ${name} in content but missing in app`);
+    if (!(name in enMaps.scheda)) err(`en: philosopher ${name} in content but missing in scheda`);
+    if (!(name in enMaps.miti)) err(`en: philosopher ${name} in content but missing in miti`);
+  }
+}
+
 // ---------- English locale validation ----------
 const enCardFields = cardFields;
 const enBandMetaFields = ["label", "name", "desc", "reflection", "whyOpen", "quote"];
