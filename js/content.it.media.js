@@ -270,10 +270,10 @@
       id: "compromesso", icon: "🚋", theme: "Etica", title: "Il dilemma del carrello",
       situation: "Immagina un carrello che rotola senza freni verso cinque persone. Puoi azionare una leva per deviarlo su un altro binario, dove c’è una sola persona. Che cosa fai?",
       question: "Si può fare un male per evitare un male più grande?",
-      why: { q: "Perché il dilemma del carrello divide i filosofi?", a: "Perché mette in tensione due principi: «non fare mai del male a un innocente» e «salva il maggior numero di persone». Gli utilitaristi scelgono la leva, Kant direbbe che non si può usare una persona come mezzo. Non c’è una risposta facile: il valore del dilemma è obbligarci a pensare." },
+      why: { q: "Perché il dilemma del carrello divide i filosofi?", a: "Perché mette in tensione due principi: «non fare mai del male a un innocente» e «salva il maggior numero di persone». Un approccio utilitarista tende a privilegiare la scelta che salva più vite; per Kant, invece, non si deve trattare mai una persona soltanto come mezzo. Non c’è una risposta facile: il valore del dilemma è obbligarci a pensare." },
       options: [
-        { text: "Dico: «Tiro la leva: salvare cinque vite vale più di una».", feedback: "È la posizione utilitarista: il bene vale più per il numero di persone salvate. Chiede di accettare che una vita innocente sia stata usata come mezzo." },
-        { text: "Dico: «Non tiro la leva: non posso usare una persona come mezzo».", feedback: "È la posizione kantiana: non si usa una persona, anche per salvarne altre. Si può obiettare che non scegliere lascia morire cinque persone." },
+        { text: "Dico: «Tiro la leva: salvare cinque vite vale più di una».", feedback: "Un approccio utilitarista guarda alle conseguenze: salvare cinque vite vale più di una. Resta da chiedere se una persona innocente possa essere trattata come strumento per un fine più grande." },
+        { text: "Dico: «Non tiro la leva: non posso usare una persona come mezzo».", feedback: "Un approccio kantiano chiede di non trattare mai una persona soltanto come mezzo, nemmeno per salvarne altre. Si può obiettare che non scegliere lascia morire cinque persone." },
         { text: "Dico: «Non tiro la leva: non sono stato io a legare quelle persone ai binari».", feedback: "C’è chi sostiene che senza un’azione non ci sia colpa. Altri rispondono che anche non agire ha conseguenze: non scegliere è ancora una scelta." }
       ]
     },
