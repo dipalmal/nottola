@@ -8,18 +8,21 @@ Il nome nasce da **Atena**, dea greca della sapienza, e dalla **civetta di Miner
 
 Il gioco è online, gratis e senza pubblicità, su **https://dipalmal.github.io/nottola/**. Non ha scopi di lucro. I nomi dei filosofi nei testi aprono la voce corrispondente di Wikipedia in italiano in una nuova scheda: vale nel gioco, nelle schede stampabili e nei miti. Ann Margaret Sharp non ha una voce propria e rimanda alla pagina sulla Philosophy for Children.
 
-## Come si gioca
+## Traduzione in inglese e cambio di lingua
 
-Il giocatore sceglie il sentiero adatto alla sua età e percorre 30 tappe. Il tono, i dilemmi e le spiegazioni cambiano con l’età:
+Il gioco ha ora una **traduzione completa in inglese** di interfaccia, descrizione dei percorsi, domande, spiegazioni, «Il perché del gufo» e sezione Miti. È stato di seguito il principio della neutralità: le domande, i commenti e i perché sono tradotti con la stessa attenzione, senza aggiungere voti, lodi o verdetti che non c’erano in italiano.
 
-- **5–7 anni — «Primi perché»**: condividere, dire la verità, chiedere scusa, aspettare il proprio turno, avere coraggio, aiutare, prendersi cura. Frasi brevi e situazioni quotidiane.
-- **8–10 anni — «Piccoli filosofi»**: amicizia, verità, giustizia, regole, coraggio, diversità, natura, promesse, conoscenza, felicità, privacy, errore, inclusione, sogni.
-- **Scuola media — «Giovani pensatori»**: identità, social media, fake news, intelligenza artificiale, cyberbullismo, libertà, disobbedienza civile, punizione, guerra e pace, ambiente, diritti animali, felicità, potere, fede, dilemma del carrello, futuro.
-- **Famiglia — «Insieme»**: 10 domande da fare con un adulto, a tavola o in macchina: ascolto, regole, perdono, gratitudine, tempo, fiducia, verità, coraggio, cura. Anche qui le tre possibilità sono posizioni sostenibili e i commenti sono neutri.
+**Come passare dall’italiano all’inglese e viceversa.** In alto a destra del gioco c’è un interruttore IT/EN. Lo stato (italiano o inglese) viene salvato nel browser del dispositivo e rimane ripristinato alla successiva apertura; per cambiare lingua basta usare di nuovo l’interruttore.
 
-A ogni tappa si legge una situazione, si sceglie tra tre possibilità e si riceve una spiegazione che apre una nuova domanda. Poi il gufo aggiunge **«Il perché del gufo»**: la filosofia spiegata a partire da un perché, con un’idea dei grandi filosofi raccontata con parole adatte all’età. Nella finestra «Per genitori e insegnanti» ci sono la parte «Verso la Philosophy for Children» e tre perché dedicati a filosofia, etica e morale. Non esistono risposte da imparare a memoria: ogni tappa fatta vale una stella di partecipazione e la riflessione personale è facoltativa, senza stelle. I progressi restano solo sul dispositivo (localStorage), senza account e senza raccolta di dati personali.
+**Cosa cambia.** In inglese si leggono lo stesso insieme di domande e miti, con i loro temi, icone, commenti e spiegazioni. I nomi dei filosofi e i miti aprono ancora i link di Wikipedia: per un contenuto in italiano si apre la voce di `it.wikipedia.org`, per un contenuto in inglese la voce di `en.wikipedia.org`. Ann Margaret Sharp, che non ha voce propria, rimanda in entrambi i casi a `Philosophy_for_Children`.
 
-Ogni domanda ha un’**etichetta di tema** (Giustizia, Amicizia, Ascolto, Ambiente…). Durante il gioco, sopra la mappa del sentiero, le etichette si possono toccare per giocare solo le domande di un tema; «Tutti i temi» riporta al sentiero completo.
+**Lingua di default.** Di default il gioco parte in italiano. L’interruttore serve a passare a volontà; non c’è una lingua impostata da remoto né una preferenza dell’account (non esiste account).
+
+**Cosa non cambia.** La struttura del gioco, il numero di domande per fascia (30, più 10 per Famiglia), le icone, i temi, le schede stampabili e la regola della neutralità restano gli stessi in entrambe le lingue. In inglese vale la stessa regola: nessuna risposta è bocciata, almeno due possibilità sono sostenibili, «Il perché del gufo» non chiude la domanda.
+
+**Verifica del contenuto.** Il progetto include un controllo in `check-content.js` che legge sia l’italiano che l’inglese, verifica che ogni filosofo citato abbia un link su Wikipedia (it per il contenuto in italiano, en per il contenuto in inglese), controlla la corrispondenza delle chiavi dell’interfaccia tra le due lingue e segnala le domande generiche finali. Il controllo stampa `CONTENT CHECK PASSED` quando tutto è coerente.
+
+I file del contenuto inglese sono nelle stesse cartelle dei file italiani, con nome `content.en.*`: `js/content.en.js` (interfaccia, informativa e descrizione dei percorsi), `js/content.en.5-7.js`, `js/content.en.8-10.js`, `js/content.en.media.js`, `js/content.en.famiglia.js` e `js/content.en.miti.js`.
 
 ## Far pensare, non dare voti
 
@@ -83,21 +86,27 @@ Il file si crea e si legge solo nel browser del dispositivo: il gioco non lo inv
 ## Struttura del progetto
 
 ```
-index.html                    pagina unica del gioco
+index.html                    pagina unica del gioco (con interruttore IT/EN)
 css/style.css                 stile
-js/content.js                 registro della lingua e delle tre fasce d’età
-js/content.it.js              interfaccia, informativa e descrizione dei percorsi
+js/content.js                 registro della lingua (it di default, en disponibile) e delle tre fasce d’età
+js/content.it.js              interfaccia, informativa e descrizione dei percorsi (italiano)
 js/content.it.5-7.js          30 domande per 5–7 anni
 js/content.it.8-10.js         30 domande per 8–10 anni
 js/content.it.media.js        30 domande per la scuola media
 js/content.it.famiglia.js     10 domande del sentiero Famiglia
 js/content.it.miti.js         12 miti della filosofia (racconto, idea, perché, domanda)
-js/app.js                     logica del gioco, temi, suoni, PWA
+js/content.en.js              interfaccia, informativa e descrizione dei percorsi (inglese)
+js/content.en.5-7.js          30 domande per 5–7 anni (inglese)
+js/content.en.8-10.js         30 domande per 8–10 anni (inglese)
+js/content.en.media.js        30 domande per la scuola media (inglese)
+js/content.en.famiglia.js     10 domande del sentiero Famiglia (inglese)
+js/content.en.miti.js         12 miti della filosofia (inglese)
+js/app.js                     logica del gioco, temi, suoni, PWA, mappa dei filosofi e link Wikipedia (it/en)
 js/progress-file.js           salvataggio e caricamento dei progressi su file
-miti.html                     sezione «I miti della filosofia»
-js/miti.js                    costruisce la sezione dei miti e ricorda i miti letti
-scheda.html                   scheda didattica stampabile (una per sentiero, più i miti)
-js/scheda.js                  costruisce la scheda didattica da stampare
+miti.html                     sezione «I miti della filosofia» (ha script inglesi e interruttore lingua)
+js/miti.js                    costruisce la sezione dei miti e ricorda i miti letti (con mappa filosofi it/en)
+scheda.html                   scheda didattica stampabile (una per sentiero, più i miti; ha script inglesi)
+js/scheda.js                  costruisce la scheda didattica da stampare (con mappa filosofi it/en)
 manifest.webmanifest          manifest PWA
 sw.js                         service worker (funzionamento offline)
 icons/                        icone dell’app
@@ -106,6 +115,7 @@ licenza.html                  licenze del progetto (CC BY-NC-SA 4.0 per i conten
 privacy.html                  nota sui dati e sulla privacy (nessun dato personale, nessun cookie, statistiche con GoatCounter)
 LICENSE.md                    testo delle licenze in formato Markdown (copia per il repository)
 PRIVACY.md                    nota privacy in formato Markdown (copia per il repository)
+check-content.js              controllo automatico: contenuto italiano/inglese, mappe filosofi, chiavi UI, domande generiche finali
 ```
 
 Non ci sono dipendenze né passaggi di build: è un sito statico puro.
@@ -125,11 +135,11 @@ Si apre dalla finestra «Per genitori e insegnanti» oppure da `scheda.html` (pe
 
 La pagina `miti.html` raccoglie dodici miti antichi: Pandora, il labirinto e il filo di Arianna, Icaro e Dedalo, Prometeo, Narciso, il carro alato, il mito della caverna, l’anello di Gige, la nave di Teseo, Cassandra, il mito di Er e Sisifo. Er e Sisifo sono consigliati per la scuola media. Ogni mito ha un racconto, l’idea in una riga, «Il perché del gufo» e una domanda aperta, con il tema e la fascia d’età consigliata. Si apre dalla home o dalla finestra «Per genitori e insegnanti». Nel browser si può segnare ogni mito come letto; la scheda stampabile è in `scheda.html?band=miti`.
 
-I miti stanno in `js/content.it.miti.js`: ogni voce ha `id`, `icon`, `theme`, `band` (fascia consigliata), `source`, `title`, `story`, `idea`, `why` (`{ q, a }`) e `question`.
+I miti stanno in `js/content.it.miti.js` (italiano) e `js/content.en.miti.js` (inglese): ogni voce ha `id`, `icon`, `theme`, `band` (fascia consigliata), `source`, `title`, `story`, `idea`, `why` (`{ q, a }`) e `question`.
 
 ## Modificare le domande
 
-Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
+Le domande stanno nei file `js/content.it.<fascia>.js` e `js/content.en.<fascia>.js`. Ogni domanda ha:
 
 - `id` (unico nella fascia), `icon`, `theme`, `title`, `situation`, `question`;
 - `why`: `{ q, a }`, la domanda del perché e la sua spiegazione: la domanda è aperta e non contiene già la risposta; la spiegazione non chiude la questione;
@@ -137,11 +147,11 @@ Le domande stanno nei file `js/content.it.<fascia>.js`. Ogni domanda ha:
 
 Regole per i testi:
 
-- Ogni `feedback` resta neutro: spiega un punto di vista, fa notare una conseguenza o apre una domanda. Non mettere lodi, rimproveri, verdetti né «giusto»/«sbagliato», e non bocciare una scelta.
+- Ogni `feedback` resta neutro: spiega un punto di vista, fa notare una conseguenza o apra una domanda. Non mettere lodi, rimproveri, verdetti né «giusto»/«sbagliato», e non bocciare una scelta.
 - In ogni dilemma almeno due possibilità devono essere davvero difendibili: niente opzioni scritte per essere scartate subito.
 - «Il perché del gufo» non favorisce una risposta: la domanda del perché resta aperta e la spiegazione presenta più di una lettura, senza verdetto. Se un’idea è condivisa da molti, dillo e aggiungi che altri la pensano diversamente.
 - Ogni filosofo citato in `why.a` o in un `feedback` deve contribuire al ragionamento con la sua idea: se il nome si può togliere senza cambiare nulla, va tolto.
-- **Ogni filosofo o pensatore citato nei testi deve avere un link a Wikipedia in italiano.** I nomi sono nella mappa `PHILOSOPHERS` di `js/app.js` (gioco e finestra informativa), di `js/miti.js` (sezione Miti) e di `js/scheda.js` (schede stampabili). Se aggiungi un nome, aggiungilo in tutte e tre le mappe e controlla che la voce di `it.wikipedia.org` esista. Ann Margaret Sharp rimanda a `Philosophy_for_Children` perché non ha una voce propria. I personaggi dei miti (Teseo, Arianna, Icaro, Dedalo, Pandora, Narciso, Cassandra, Sisifo, Gige) e i titoli delle opere non si linkano.
+- **Ogni filosofo o pensatore citato nei testi deve avere un link a Wikipedia.** In italiano il link è `it.wikipedia.org`, in inglese `en.wikipedia.org`. I nomi sono nella mappa `PHILOSOPHERS` (it) e `PHILOSOPHERS_EN` (en) di `js/app.js` (gioco e finestra informativa), di `js/miti.js` (sezione Miti) e di `js/scheda.js` (schede stampabili). Se aggiungi un nome, aggiungilo in tutte e tre le mappe e in entrambe le lingue, e controlla che le voci su `it.wikipedia.org` e `en.wikipedia.org` esistano. Ann Margaret Sharp rimanda a `Philosophy_for_Children` perché non ha voce propria. I personaggi dei miti (Teseo, Arianna, Icaro, Dedalo, Pandora, Narciso, Cassandra, Sisifo, Gige) e i titoli delle opere non si linkano.
 - Non aggiungere a un’opzione il campo `stars`: la stella segna solo che la tappa è stata fatta e la assegna il gioco. Non ci sono stelle per la riflessione né ranghi.
 - Ogni fascia ha 30 domande (10 per Famiglia). Se ne aggiungi o togli, aggiorna il numero nei testi e nella scheda.
 - La domanda di riflessione della fascia sta in `bands.<fascia>.reflection` in `js/content.it.js`.
@@ -184,6 +194,6 @@ Il progetto usa due licenze, secondo il tipo di materiale:
 - **Contenuti e immagini** — Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale (**CC BY-NC-SA 4.0**): <https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it>. Si possono copiare e adattare per scuola, casa e divulgazione, citando l’autore, senza uso commerciale e con la stessa licenza per le opere derivate.
 - **Codice sorgente** — licenza **MIT** (permissiva, standard per il software libero).
 
-I nomi dei filosofi aprono voci di Wikipedia in italiano: quei testi restano degli autori di Wikipedia e sono sotto licenza CC BY-SA 4.0.
+I nomi dei filosofi aprono voci di Wikipedia in italiano e in inglese: quei testi restano degli autori di Wikipedia e sono sotto licenza CC BY-SA 4.0.
 
 Il testo completo delle licenze è in [`licenza.html`](licenza.html) (e in [`LICENSE.md`](LICENSE.md)).
