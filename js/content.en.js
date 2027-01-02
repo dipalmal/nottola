@@ -62,7 +62,7 @@ window.GUFO_I18N.en = {
     progressSaveLost: "Could not save progress and could not restore the earlier one. Reload the page and check your progress.",
     sheetFeedbackLabel: "The owl comments",
     sheetReflectionTitle: "My reflection",
-    version: "Version 1.7.48"
+    version: "Version 1.7.49"
   },
   about: {
     p1: "The Owl Why is an educational philosophy and ethics game for school. It offers three paths — 5-7 years, 8-10 years, and middle school — with 30 questions each, plus a Family path of 10 questions to play with an adult. There is also the section «The myths of philosophy»: twelve ancient myths with a story, an idea, the owl's why, and an open question. The tone, the dilemmas, and the explanations change with age: from sharing and honesty for the youngest to freedom, justice, environment, social media, and identity for the older ones.",
